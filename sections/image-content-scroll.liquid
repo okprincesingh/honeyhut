@@ -1,0 +1,153 @@
+<section class="c-hotels">
+  <h1 class="c-hotels__title">{{ section.settings.heading }}</h1>
+
+  <ul class="c-hotels__list">
+    {% for block in section.blocks %}
+    <article class="c-hotels__item">
+
+      <figure class="c-hotels__item-figure">
+        <img src="{{ block.settings.image | img_url: '900x' }}" alt="">
+      </figure>
+
+      <div class="c-hotels__item-info">
+        <h2 class="c-hotels__item-title">{{ block.settings.title }}</h2>
+        <p class="c-hotels__item-subtitle">{{ block.settings.year }}</p>
+        <p class="c-hotels__item-excerpt">{{ block.settings.description }}</p>
+      </div>
+
+    </article>
+    {% endfor %}
+  </ul>
+</section>
+
+<style>
+@import url('https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700');
+
+:root {
+  --color-light: #fff;
+  --color-dark: #202330;
+}
+
+/* outer wrapper */
+.c-hotels {
+  width: min(1200px, 90%);
+  margin: 0 auto;
+}
+
+/* heading */
+.c-hotels__title {
+  padding: 60px 20px;
+  text-align: center;
+  font-size: 40px;
+  color: #ffeba7;
+}
+
+/* cards list */
+.c-hotels__list {
+  display: grid;
+  grid-gap: 40px;
+}
+
+/* each card (sticky!) */
+.c-hotels__item {
+  position: sticky;
+  top: 60px;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 220px auto;
+  background: var(--color-light);
+  overflow: hidden;
+  border-radius: 12px;
+
+  /* SCROLL DRIVEN ANIMATION */
+  view-timeline-name: --card;
+  view-timeline-axis: block;
+  animation-timeline: --card;
+  animation-name: shrink;
+  animation-range: entry 90% cover 50%;
+  animation-fill-mode: both;
+}
+
+/* ANIMATION */
+@keyframes shrink {
+  0%, 75% { scale: 100%; }
+  100% { scale: 85%; }
+}
+
+/* image block */
+.c-hotels__item-figure {
+  grid-column: 1 / -1;
+  grid-row: 1 / 2;
+}
+
+.c-hotels__item-figure img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* info block */
+.c-hotels__item-info {
+  padding: 40px;
+  grid-column: 1 / -1;
+}
+
+.c-hotels__item-title {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.c-hotels__item-subtitle {
+  text-transform: uppercase;
+  margin: 10px 0;
+}
+
+.c-hotels__item-excerpt {
+  margin-top: 10px;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* desktop layout */
+@media(min-width:768px) {
+  .c-hotels__item {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: minmax(420px, 70vh);
+  }
+
+  .c-hotels__item-figure {
+    grid-column: 1/2;
+    grid-row: 1/-1;
+  }
+
+  .c-hotels__item-info {
+    grid-column: 2/3;
+    grid-row: 1/-1;
+  }
+}
+</style>
+
+{% schema %}
+{
+  "name": "Scroll Stacked Animation",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Our Story" }
+  ],
+  "blocks": [
+    {
+      "type": "card",
+      "name": "Story Block",
+      "settings": [
+        { "type": "image_picker", "id": "image", "label": "Image" },
+        { "type": "text", "id": "title", "label": "Title" },
+        { "type": "text", "id": "year", "label": "Year" },
+        { "type": "textarea", "id": "description", "label": "Description" }
+      ]
+    }
+  ],
+  "max_blocks": 10,
+  "presets": [
+    { "name": "Scroll Stacked Animation" }
+  ]
+}
+{% endschema %}

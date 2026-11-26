@@ -1,0 +1,104 @@
+<div id="NavDrawer" class="drawer drawer--left">
+  <div class="drawer__inner">
+    <div class="modal-header js-drawer-close px-0 py-2">
+      <img class="mobile_small_logo" src="https://www.honeyhut.in/cdn/shop/files/Frame_388-svg.svg?v=1733121700&width=200" alt="Honey Hut" width="175" height="42">
+        <button type="button" class="close" ></button>
+    </div>
+    {% comment %} <form action="/search" method="get" class="drawer__search mt-3 form-group" role="search">
+      <input type="search" name="q" placeholder="{{ 'general.search.placeholder' | t }}" aria-label="{{ 'general.search.placeholder' | t }}" autocomplete="off" class="drawer__search-input form-control">
+      <button type="submit" class="text-link drawer__search-submit">
+        {%- render 'icon-search' -%}
+        <span class="icon__fallback-text">{{ 'general.search.submit' | t }}
+        </span>
+      </button>
+    </form> {% endcomment %}
+    <ul class="drawer__nav">
+      {%- for link in linklists[settings.main_linklist].links -%}
+        {%- assign child_list_handle = link.title | handleize -%}
+        {%- if link.links != blank -%}
+          <li class="drawer__nav-item">
+            <div class="drawer__nav-has-sublist">
+              <a href="{{ link.url }}" class="drawer__nav-link drawer__nav-link--top-level drawer__nav-link--split" id="DrawerLabel-{{ child_list_handle }}" {% if link.active %} aria-current="page"{% endif %}>
+                {%- render 'processMenuTitle' , itemName: link.title -%}
+                {%- render 'processMenuLabel' , itemName: link.title -%}
+              </a>
+              <button data-toggle="collapse" data-target="#DrawerLinklist-{{ child_list_handle }}" for="DrawerLinklist-{{ child_list_handle }}" type="button" aria-controls="DrawerLinklist-{{ child_list_handle }}" class="text-link drawer__nav-toggle-btn collapsed" aria-label="{%- render 'processMenuTitle' , itemName: link.title -%}" aria-expanded="true">
+                <span class="drawer__nav-toggle--open">
+                  {%- render 'icon-plus' -%}
+                </span>
+                <span class="drawer__nav-toggle--close">
+                  {%- render 'icon-minus' -%}
+                </span>
+              </button>
+            </div>
+            <div class="collapse meganav meganav--drawer" id="DrawerLinklist-{{ child_list_handle }}" aria-labelledby="DrawerLabel-{{ child_list_handle }}" role="navigation">
+              <ul class="meganav__nav">
+                {%- render 'drawer-nav', link: link -%}
+              </ul>
+            </div>
+          </li>
+        {%- else -%}
+          <li class="drawer__nav-item">
+            <a href="{{ link.url }}" class="drawer__nav-link drawer__nav-link--top-level" {% if link.active %} aria-current="page"{% endif %}>
+              {%- render 'processMenuTitle' , itemName: link.title -%}
+              {%- render 'processMenuLabel' , itemName: link.title -%}
+            </a>
+          </li>
+        {%- endif -%}
+      {%- endfor -%}
+      <li class="drawer__nav-item drawer-nav__item--secondary">
+        <a href="/pages/wishlist" class="drawer__nav-link drawer__nav-link--top-level font-weight-normal d-flex align-items-center">
+          <span class="">Wishlist</span>
+        </a>
+      </li>
+      {%- if settings.login_enable -%}
+        {%- if shop.customer_accounts_optional or shop.customer_accounts_enabled -%}
+          {%- if customer -%}
+            <li class="drawer__nav-item drawer-nav__item--secondary">
+              <a href="/account" class="drawer__nav-link drawer__nav-link--top-level font-weight-normal">
+                {{ 'layout.customer.account' | t }}
+              </a>
+            </li>
+            <li class="drawer__nav-item drawer-nav__item--secondary">
+              <a href="/account/logout" class="drawer__nav-link drawer__nav-link--top-level font-weight-normal">
+                {{ 'layout.customer.log_out' | t }}
+              </a>
+            </li>
+          {%- else -%}
+            <li class="drawer__nav-item drawer-nav__item--secondary d-flex align-items-center">
+              <a href="/account" class="drawer__nav-link drawer__nav-link--top-level font-weight-normal pr-1">
+                <span class="account-text">{{ 'customer.login.sign_in' | t }}
+                </span>
+              </a> 
+              <span class="drawer__nav-link--top-level">/</span> 
+              <a href="/account/register" class="drawer__nav-link drawer__nav-link--top-level font-weight-normal pl-1">
+                {{ 'customer.register.title' | t }}
+              </a>
+            </li>
+          {%- endif -%}
+        {%- endif -%}
+      {%- endif -%}
+     
+    </ul>
+    <div class="mobile-menu-social">
+  
+      <a href="https://www.facebook.com/honeyhut.in/" target="_blank">
+          <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook">
+        </a>
+
+        <a href="https://www.instagram.com/honeyhut.in/" target="_blank">
+          <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram">
+        </a>
+
+        <a href="https://www.linkedin.com/company/cafe-honey-hut/" target="_blank">
+          <img src="https://cdn-icons-png.flaticon.com/512/3536/3536505.png" alt="LinkedIn">
+        </a>
+
+        <a href="https://www.youtube.com/channel/UCcBDkbai-a8LWjzNZ790IBg" target="_blank">
+          <img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" alt="YouTube">
+        </a>
+
+
+    </div>
+  </div>
+</div>

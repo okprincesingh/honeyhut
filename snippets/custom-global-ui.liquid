@@ -1,0 +1,58 @@
+{% if settings.ui_enable %}
+
+<div id="custom-global-ui" style="display:none;">
+  {{ settings.ui_code }}
+</div>
+
+<script>
+(function(){
+  if(!{{ settings.ui_enable | json }}) return;
+
+  /* ====== CONFIG ====== */
+  const excludedPaths = [
+         '/collections',
+    '/cart',
+    '/checkout',
+      '/products/bee-natural-giftbox'
+          // shop now redirect page
+  ];
+
+  /* ==================== */
+
+  const showEvery = {{ settings.ui_show_every_time | json }};
+  const storageKey = 'custom_global_ui_seen';
+  const currentPath = window.location.pathname;
+
+  function isExcluded(){
+    return excludedPaths.some(function(path){
+      return currentPath.startsWith(path);
+    });
+  }
+
+  function shouldShow(){
+    if(isExcluded()) return false;
+    if(showEvery) return true;
+    return !sessionStorage.getItem(storageKey);
+  }
+
+  function showUI(){
+    if(!shouldShow()) return;
+
+    var el = document.getElementById('custom-global-ui');
+    if(el){
+      el.style.display = 'block';
+      sessionStorage.setItem(storageKey, '1');
+    }
+  }
+
+  document.addEventListener('DOMContentLoaded', function(){
+    {% if settings.ui_show_on_load %}
+      showUI();
+    {% else %}
+      setTimeout(showUI, {{ settings.ui_delay | times: 1000 }});
+    {% endif %}
+  });
+})();
+</script>
+
+{% endif %}

@@ -1,0 +1,311 @@
+<!-- banner-singer.liquid -->
+<style>
+    .banner-singer-countdown ul{
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+    }
+    .banner-singer-countdown ul li{
+        padding: 15px;
+        background-color: var(--g-main);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 5px;
+        flex-direction: column;
+        min-width: 90px;
+    }
+    .banner-singer-countdown ul li .countdown-time{
+        font-size: 40px;
+        line-height: 1;
+        font-family: var(--g-font-3);
+        font-weight: 400;
+        color: #fff;
+    }
+    .countdown-text{
+        font-family: var(--g-font-2);
+        color: #fff;
+    }
+    @media (max-width:575px) {
+      .banner-singer-countdown ul li .countdown-time{
+        font-size: 25px;
+      }
+      .banner-singer-countdown ul li{
+        min-width: 60px;
+      }
+    }
+</style>
+<div class="customstyle{{ section.id }}  position-relative" >
+    {%- include 'style-section' -%}
+    <div class="{{ section.settings.setwidth }}">
+        <div class="banner-singer-text d-flex {%- if section.settings.item_align == 'top' -%}{{ 'justify-content-start' | prepend: ' ' }}{%- elsif section.settings.item_align == 'center' -%}{{ 'justify-content-center' | prepend: ' ' }}{%- elsif section.settings.item_align == 'bottom' -%}{{ 'justify-content-end' | prepend: ' ' }}{%- endif -%}
+            {%- if section.settings.text_align == 'left' -%}{{ 'text-start' | prepend: ' ' }}{%- elsif section.settings.text_align == 'center' -%}{{ 'text-center' | prepend: ' ' }}{%- elsif section.settings.text_align == 'right' -%}{{ 'text-end' | prepend: ' ' }}{%- endif -%}" {% if section.settings.bg_section != blank %} style="background: url({{  section.settings.bg_section | img_url:'master' }}) center center no-repeat;background-size:cover;" {%endif %}>
+            {%- if section.settings.image != blank -%}
+                <div class="image-content__image-wrapper" style="padding-top:{{ 1 | divided_by: section.settings.image.aspect_ratio | times: 100 }}%;">
+                {% assign img_url = section.settings.image | image_url: width: 1 | replace: 'width=1', 'width={width}' %}
+                <img class="image-content__image lazyload"
+                    src="{{ section.settings.image | image_url: width: 1, height: 1 }}"
+                    data-src="{{ img_url }}"
+                    data-widths="[180, 360, 540, 720, 900, 1080, 1296, 1512, 1728, 1944, 2048]"
+                    data-aspectratio="{{ section.settings.image.aspect_ratio }}"
+                    data-sizes="auto"
+                    alt="{{ section.settings.image.alt | escape }}"
+                    loading="lazy"
+                    width="{{ section.settings.image.width }}"
+                    height="{{ section.settings.image.height }}">
+                </div>
+            {% endif %}
+            <div class="banner-singer-box">
+              {% if section.settings.banner_title != blank %}
+              <div class="banner-singer-title section-title-1" style="color: {{ section.settings.color_title }};">{{ section.settings.banner_title }}</div>
+              {% endif %}
+              {% if section.settings.subtop != blank %}
+                  <div class="subtop">{{ section.settings.subtop }}</div>
+              {% endif %}
+              {% if section.settings.des_banner != blank %}
+                  <div class="des_bannersinger" style="color: {{ section.settings.color_des }};">{{ section.settings.des_banner }}</div>
+              {% endif %}
+              {%- if section.settings.countdown != blank -%}
+                  <div class="banner-singer-countdown mt-4">
+                      <div class="js-countdown" data-time="{{ section.settings.countdown }}"></div>
+                  </div>
+              {%- endif -%}
+               {% if section.settings.text_link != blank %}
+                <a href="{{ section.settings.link }}" class="button button--primary slideshow__btn-27b190f33-76f8-4625-b588-eafdb8c9772b btn-theme">
+                    <span class="button-text">{{ section.settings.text_link }}</span>
+                    <span class="button-icon"><img src="https://cdn.shopify.com/s/files/1/0752/3519/7243/files/chevron-left.png?v=1726653924"></span>
+                </a>
+              {% endif %}
+            </div>
+           
+        </div>
+    </div>
+</div>
+{% schema %}
+{
+    "name": "Banner singer Gif",
+    "class": "index-section",
+    "settings": [
+    {
+        "type": "select",
+        "id": "animation",
+        "options": [
+          { "value": "", "label": "None"},
+          { "value": "fade", "label": "Fade"},
+          { "value": "fade-up", "label": "Fade Up"},
+          { "value": "fade-down", "label": "Fade Down"},
+          { "value": "fade-left", "label": "Fade Left"},
+          { "value": "fade-right", "label": "Fade Right"},
+          { "value": "fade-up-right", "label": "Fade Up Right"},
+          { "value": "fade-up-left", "label": "Fade Up Left"},
+          { "value": "fade-down-right", "label": "Fade Down Right"},
+          { "value": "fade-down-left", "label": "Fade Down Left"},
+          { "value": "flip-up", "label": "Flip Up"},
+          { "value": "flip-down", "label": "Flip Down"},
+          { "value": "flip-left", "label": "Flip Left"},
+          { "value": "flip-right", "label": "Flip Right"},
+          { "value": "slide-up", "label": "Slide Up"},
+          { "value": "slide-down", "label": "Slide Down"},
+          { "value": "slide-left", "label": "Slide Left"},
+          { "value": "slide-right", "label": "Slide Right"},
+          { "value": "zoom-in", "label": "Zoom In"},
+          { "value": "zoom-in-up", "label": "Zoom In Up"},
+          { "value": "zoom-in-down", "label": "Zoom In Down"},
+          { "value": "zoom-in-left", "label": "Zoom In Left"},
+          { "value": "zoom-in-right", "label": "Zoom In Right"},
+          { "value": "zoom-out", "label": "Zoom Out"},
+          { "value": "zoom-out-up", "label": "Zoom Out Up"},
+          { "value": "zoom-out-down", "label": "Zoom Out Down"},
+          { "value": "zoom-out-left", "label": "Zoom Out Feft"},
+          { "value": "zoom-out-right", "label": "Zoom Out Right"}
+        ],
+        "label": "Select Animation"
+      },
+      {
+        "type": "select",
+        "id": "setwidth",
+        "label": "Full Width",
+        "default": "container",
+        "options": [
+          {
+            "value": "container",
+            "label": "Box"
+          },
+          {
+            "value": "container-fluid",
+            "label": "Container Fluid"
+          },
+          {
+            "value": "full",
+            "label": "Full"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "id": "paddingsection",
+        "label": "Padding Section",
+        "default": "0px 0px 0px 0px",
+        "info": "Padding: Top Right Bottom Left"
+      },
+      {
+        "type": "text",
+        "id": "paddingmobile",
+        "label": "Padding Section Mobile",
+        "default": "60px 0px 60px 0px",
+        "info": "Padding: Top Right Bottom Left"
+      },
+      {
+        "type": "text",
+        "id": "marginsection",
+        "label": "Margin Section",
+        "default": "0px 0px 0px 0px",
+        "info": "Margin: Top Right Bottom Left"
+      },
+      {
+        "type": "text",
+        "id": "marginmobile",
+        "label": "Margin Mobile",
+        "default": "0px 0px 0px 0px",
+        "info": "Margin: Top Right Bottom Left"
+      },
+      {
+        "type": "text",
+        "id": "zindex",
+        "label": "Z Index Section",
+        "default": "0"
+      },
+      {
+        "type": "color",
+        "id": "bgsection",
+          "label": "Background Section",
+          "default": "#ffffff"
+      },
+      {
+        "type": "image_picker",
+        "id": "bg_section",
+          "label": "Background Image"
+      },
+      {
+        "type": "image_picker",
+        "id": "image",
+          "label": "Image"
+        },
+        {
+            "type": "text",
+            "id": "subtop",
+              "label": "Sub top",
+              "default":"Sub top"
+            },
+        {
+          "type": "text",
+          "id": "banner_title",
+            "label": "Title banner",
+            "default":"Title"
+          },
+          {
+            "type": "color",
+            "id": "color_title",
+              "label": "Color title",
+              "default":"#000"
+            },
+            {
+                "type": "textarea",
+                "id":"des_banner",
+                "label": "Description banner",
+                "default":"Description"
+            },
+            {
+                "type": "color",
+                "id": "color_des",
+                  "label": "Color des",
+                  "default":"#000"
+            },
+            {
+                "type": "text",
+                "id": "countdown",
+                "label": "Countdown"
+            },
+          {
+            "type": "text",
+            "id": "text_link",
+              "label": "Text link",
+              "default":"Show more"
+            },
+            {
+              "type": "url",
+              "id": "link",
+                "label": "Link"
+              },
+              {
+                "type": "color",
+                "id": "color_link",
+                  "label": "Color link",
+                  "default":"#000"
+                },
+                {
+                    "type": "color",
+                    "id":"color_btn",
+                    "label":"Color text button",
+                    "default":"#000"
+                   },
+                   {
+                     "type": "color",
+                     "id":"border_btn",
+                     "label":"Color border button",
+                     "default":"#000"
+                    },
+                    {
+                     "type": "color",
+                     "id":"bg_btn",
+                     "label":"Background button",
+                     "default":"transparent"
+                    },
+              {
+                "type": "select",
+                "id": "text_align",
+                "label": "Text align",
+                "default": "center",
+                "options": [
+                  {
+                    "value": "left",
+                    "label": "Left"
+                  },
+                  {
+                    "value": "center",
+                    "label": "Center"
+                  },
+                  {
+                    "value": "right",
+                    "label": "Right"
+                  }
+                ]
+               },
+               {
+                "type": "select",
+                "id": "item_align",
+                "label": "Items align",
+                "default": "center",
+                "options": [
+                  {
+                    "value": "top",
+                    "label": "Top"
+                  },
+                  {
+                    "value": "center",
+                    "label": "Center"
+                  },
+                  {
+                    "value": "bottom",
+                    "label": "Bottom"
+                  }
+                ]
+               }
+    ],
+    "presets": [
+    {
+      "name": "Banner singer Gif"
+    }
+  ]
+}
+{% endschema %}

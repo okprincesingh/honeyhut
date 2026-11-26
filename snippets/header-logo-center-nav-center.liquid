@@ -1,0 +1,146 @@
+<div class="header-top__wrap d-flex py-md-3 py-1 align-items-center w-100">
+    <div class="d-flex d-lg-none toggle-menu-mobile align-items-center">
+        {%- render 'button-toggle-menu-mobile' -%}
+     
+       
+      </div>
+       <div class="d-flex align-items-center justify-content-center justify-content-lg-start col-logo ">
+          <div class="pl-lg-0 ml-lg-0">
+          {%- render 'site-logo' -%}
+          </div>
+      </div>
+    <!-- <div class="col_bottom__left d-flex align-items-center">
+        <div class="d-none d-lg-flex align-items-center">
+            {%- liquid
+              assign enable_image = section.settings.enable_image
+              assign enable_name = section.settings.enable_name
+              if section.settings.e_hd_currency and localization.available_countries.size > 1
+                render 'localization' id: 'HeaderCountryForm', enable_image: enable_image, header-left : 'header-left' , enable_name: enable_name
+              endif
+            if section.settings.enable_language_selector and localization.available_languages.size > 1
+                render 'localization-language', id: 'HeaderLanguageForm', enable_name: enable_name
+              endif
+            -%}
+          </div>
+             
+
+    </div> -->
+  <div class="mb-hide d-lg-flex desktop_menu">{%- liquid
+    assign main_linklist = section.settings.main_linklist
+    assign blocks = section.blocks
+-%}
+{%- render 'block-menu', main_linklist: main_linklist, blocks: blocks -%}</div>
+   <div class="top-right-menu">
+        <div class="mobilesubmenusearch search-modal-modal__content-b" role="dialog" aria-modal="true" aria-label="{{ 'general.search.search' | t }}">
+            <div class="modal-overlay"></div>
+            <div class="search-modal__content{% if settings.inputs_shadow_vertical_offset != 0 and settings.inputs_shadow_vertical_offset < 0 %} search-modal__content-top{% else %} search-modal__content-bottom{% endif %}" tabindex="-1">
+              {%- if settings.predictive_search_enabled -%}
+                 <predictive-search class="search-modal__form" data-loading-text="{{ 'accessibility.loading' | t }}">
+              {%- endif -%}
+                <form action="{{ routes.search_url }}" method="get" role="search" class=" search search-modal__form tes">
+                  <div class="field">
+                        <input type="hidden" name="type" value="product" />
+           
+                    <input class=" search__input field__input"
+                      id="Search-In-Modal"
+                      type="search"
+                      name="q"
+                      value=""
+                      {%- if settings.predictive_search_enabled -%}
+                        role="combobox"
+                        aria-expanded="false"
+                        aria-owns="predictive-search-results-list"
+                        aria-controls="predictive-search-results-list"
+                        aria-haspopup="listbox"
+                        aria-autocomplete="list"
+                        autocorrect="off"
+                        autocomplete="off"
+                        autocapitalize="off"
+                        spellcheck="false"
+                      {%- endif -%}
+                    >
+                    <label class="field__label" for="Search-In-Modal">{{ 'general.search.search' | t }}</label>
+                    <input type="hidden" name="options[prefix]" value="last">
+                    <button class="search__button field__button" aria-label="{{ 'general.search.search' | t }}">
+                     <svg xmlns="http://www.w3.org/2000/svg" id="search" width="43.427" height="45.839" viewBox="0 0 43.427 45.839">
+                        <rect id="Rectangle_1" data-name="Rectangle 1" width="43.427" height="45.839" fill="#371a16" opacity="0"></rect>
+                        <path id="Path_1" data-name="Path 1" d="M35.7,33.074l-6.277-6.259a14.622,14.622,0,0,0,3.12-9.046,14.77,14.77,0,1,0-14.77,14.77,14.622,14.622,0,0,0,9.046-3.12L33.074,35.7A1.854,1.854,0,1,0,35.7,33.074Zm-29-15.3A11.077,11.077,0,1,1,17.77,28.847,11.077,11.077,0,0,1,6.692,17.77Z" transform="translate(2.518 3.667)" fill="#371a16"></path>
+                      </svg>
+                    </button>
+                  </div>
+
+                  {%- if settings.predictive_search_enabled -%}
+                    <div class="predictive-search predictive-search--header" tabindex="-1" data-predictive-search>
+                      <div class="predictive-search__loading-state">
+                        <svg aria-hidden="true" focusable="false" role="presentation" class="spinner" viewBox="0 0 66 66" xmlns="http://www.w3.org/2000/svg">
+                          <circle class="path" fill="none" stroke-width="6" cx="33" cy="33" r="30"></circle>
+                        </svg>
+                      </div>
+                    </div>
+
+                    <span class="predictive-search-status visually-hidden" role="status" aria-hidden="true"></span>
+                  {%- endif -%}
+                </form>
+              {%- if settings.predictive_search_enabled -%}
+                </predictive-search>
+              {%- endif -%}
+            </div>
+          </div>
+        <a href="/collections" class="no_tab d-none"> <img src="https://cdn.shopify.com/s/files/1/0752/3519/7243/files/Group_13072.svg?v=1731567639" alt="Bee Nutual"></a>
+       <a href="/pages/cafe" class="no_tab"> <img src="https://cdn.shopify.com/s/files/1/0752/3519/7243/files/franchise-honey-hut.svg?v=1788418062" alt="Honey Hut Cafés" width="180" height="52" loading="eager" fetchpriority="high"></a>
+       {%- render 'header-search', link_list_search: section.settings.link_list_search, e_search: section.settings.sidebar_search -%}
+        <a href="{{ routes.cart_url }}" class="header__icon header__icon--cart link focus-inset" id="cart-icon-bubble">
+          {% if cart == empty %}
+            <span class="svg-wrapper"><img src="https://cdn.shopify.com/s/files/1/0752/3519/7243/files/shopping-bag_1.png?v=1771417666" alt="cart"></span>
+          {% else %}
+            <span class="svg-wrapper"><img src="https://cdn.shopify.com/s/files/1/0752/3519/7243/files/shopping-bag_1.png?v=1771417666" alt="cart"></span>
+          {% endif %}
+          <span class="js-cart-count {{ iconclass }}">{{ cart.item_count }}</span>
+          <span class="visually-hidden">{{ 'templates.cart.cart' | t }}</span>
+          {%- if cart != empty -%}
+            <div class="cart-count-bubble">
+              {%- if cart.item_count < 100 -%}
+                <span aria-hidden="true">{{ cart.item_count }}</span>
+              {%- endif -%}
+              <span class="visually-hidden">{{ 'sections.header.cart_count' | t: count: cart.item_count }}</span>
+            </div>
+          {%- endif -%}
+        </a>
+         {%- if shop.customer_accounts_enabled -%}
+          <a href="{%- if customer -%}{{ routes.account_url }}{%- else -%}{{ routes.account_login_url }}{%- endif -%}" class="header__icon header__icon--account link focus-inset{% if section.settings.menu != blank %} small-hide{% endif %}">
+            <span class="">
+              lOG IN
+            </span>
+          </a>
+        {%- endif -%}
+        {%- for block in section.blocks -%}
+          {%- case block.type -%}
+            {%- when '@app' -%}
+              {% render block %}
+          {%- endcase -%}
+        {%- endfor -%}
+        </div>
+        <div class="header-bottom__right col-bottom__right hide-desktop">
+             {%- render 'header-search', link_list_search: section.settings.link_list_search, e_search: section.settings.sidebar_search -%}
+             <span class="modal__toggle-search-mobile" aria-hidden="true" focusable="false" role="presentation">
+          {% render 'icon-search' %}
+        </span>
+            {%- render 'block-cart' -%}
+          {% comment %} {%- render 'header-login' -%} {% endcomment %}
+        </div>
+  </div>
+<script>
+  // Select all links with the class 'no_tab' that have target="_blank"
+document.querySelectorAll('a.no_tab[target="_blank"]').forEach(link => {
+  // Remove the target attribute
+  link.removeAttribute('target');
+});
+
+</script>
+<!-- <div class="d-none d-lg-flex col-menu">
+{%- liquid
+    assign main_linklist = section.settings.main_linklist
+    assign blocks = section.blocks
+-%}
+{%- render 'block-menu', main_linklist: main_linklist, blocks: blocks -%}
+</div> -->

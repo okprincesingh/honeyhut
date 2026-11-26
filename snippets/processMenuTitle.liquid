@@ -1,0 +1,14 @@
+{% comment %} {%- if itemName contains '[' and itemName contains ']' -%}{{ itemName | escape | split: '[' | first }}{%- else -%}{{itemName | escape}}{%- endif -%} {% endcomment %}
+
+{%- liquid
+  assign menu_title = itemName
+  if itemName contains '[' and itemName contains ']'
+    assign menu_title = itemName | split: '[' | first
+  endif
+  assign menu_title_key = menu_title | strip | downcase
+-%}
+{%- if menu_title_key == 'diwali gifts' -%}
+  <span class="diwali-menu-title">{{ menu_title | escape }}</span>
+{%- else -%}
+  {{- menu_title | escape -}}
+{%- endif -%}

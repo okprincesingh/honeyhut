@@ -1,0 +1,513 @@
+{% schema %}
+{
+  "name": "Honey Hut Reels Carousel",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Main Title",
+      "default": "Our Latest Reels"
+    },
+    {
+      "type": "text",
+      "id": "subtitle",
+      "label": "Subtitle",
+      "default": "Short & Sweet Moments"
+    },
+    {
+      "type": "range",
+      "id": "border_radius",
+      "min": 0,
+      "max": 40,
+      "step": 2,
+      "unit": "px",
+      "label": "Card Border Radius",
+      "default": 20
+    },
+    {
+      "type": "text",
+      "id": "global_btn_text",
+      "label": "Global Button Text",
+      "default": "Shop Now"
+    },
+    {
+      "type": "url",
+      "id": "global_btn_url",
+      "label": "Global Button Link"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "video",
+      "name": "Reel Video",
+      "limit": 20,
+      "settings": [
+        {
+          "type": "text",
+          "id": "youtube_url",
+          "label": "YouTube URL"
+        },
+        {
+          "type": "image_picker",
+          "id": "custom_thumbnail",
+          "label": "Custom Thumbnail"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title (shown over video)"
+        },
+        {
+          "type": "text",
+          "id": "subtitle",
+          "label": "Subtitle / Description"
+        },
+        {
+          "type": "text",
+          "id": "btn_text",
+          "label": "Button Text (optional)"
+        },
+        {
+          "type": "url",
+          "id": "btn_url",
+          "label": "Button Link (optional)"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Honey Hut Reels Carousel",
+      "category": "Media"
+    }
+  ]
+}
+{% endschema %}
+
+{%- liquid
+  assign radius = section.settings.border_radius | append: 'px'
+-%}
+
+<style>
+.honey-reels-section {
+  padding: 60px 20px;
+  max-width: 1600px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.honey-reels-section h2 {
+  font-size: 2rem;
+  margin-bottom: 25px;
+  color: #222;
+}
+
+.honey-reels-section .subtitle {
+  font-size: 1rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: red;
+  margin-bottom: 6px;
+}
+
+.reels-container {
+  position: relative;
+  overflow: hidden;
+}
+
+.reels-track {
+  display: flex;
+  transition: transform 0.85s cubic-bezier(0.23, 1, 0.32, 1);
+  will-change: transform;
+}
+
+.reel-item {
+  flex: 0 0 100%;
+  padding: 0 12px;
+  box-sizing: border-box;
+}
+
+@media (min-width: 768px) {
+  .reel-item { flex: 0 0 calc(100% / 3); }
+}
+
+@media (min-width: 1100px) {
+  .reel-item { flex: 0 0 calc(100% / 5); }
+}
+
+.reel-card {
+  position: relative;
+  width: 100%;
+  border-radius: {{ radius }};
+  overflow: hidden;
+  background: #000;
+  box-shadow: 0 8px 28px rgba(0,0,0,0.22);
+  aspect-ratio: 9 / 16;
+  cursor: pointer;
+}
+
+.reel-thumbnail {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.5s ease;
+}
+
+.reel-play-icon {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: clamp(3.5rem, 8vw, 6rem);
+  color: white;
+  text-shadow: 0 0 16px rgba(0,0,0,0.8);
+  transition: transform 0.35s ease;
+  pointer-events: none;
+}
+
+.reel-card:hover .reel-play-icon {
+  transform: scale(1.18);
+}
+
+.reel-iframe-wrapper {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.6s ease;
+}
+
+.reel-card.active .reel-iframe-wrapper {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.reel-card.active .reel-thumbnail,
+.reel-card.active .reel-play-icon,
+.reel-card.active .reel-info {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.reel-card iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.reel-info {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0,0,0,0.95) 0%,
+    rgba(0,0,0,0.72) 18%,
+    rgba(0,0,0,0.38) 40%,
+    rgba(0,0,0,0.08) 65%,
+    transparent 90%
+  );
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 42px 26px 34px;
+  pointer-events: none;
+  text-align: left;
+  transition: opacity 0.6s ease;
+}
+
+.reel-info h3 {
+  margin: 0 0 10px;
+  font-size: clamp(1.15rem, 3vw, 1.5rem);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.reel-info p {
+  margin: 0 0 18px;
+  font-size: clamp(0.9rem, 2.2vw, 1.05rem);
+  opacity: 0.92;
+  line-height: 1.4;
+}
+
+.reel-btn {
+  pointer-events: auto;
+  display: inline-flex;
+  padding: 10px 22px;
+  background: rgba(255,255,255,0.96);
+  color: #111;
+  font-weight: 600;
+  font-size: 0.95rem;
+  border-radius: 50px;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.reel-btn:hover {
+  background: white;
+  transform: translateY(-4px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+}
+
+/* Arrows */
+.reels-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.5);
+  color: white;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 10;
+  transition: all 0.3s ease;
+  font-size: 1.5rem;
+}
+
+.reels-arrow.prev { left: 12px; }
+.reels-arrow.next { right: 12px; }
+
+.reels-arrow:hover {
+  background: rgba(0,0,0,0.8);
+  transform: translateY(-50%) scale(1.12);
+}
+
+@media (max-width: 767px) {
+  .reels-arrow { width: 42px; height: 42px; font-size: 1.3rem; }
+}
+</style>
+
+<section class="honey-reels-section">
+
+   {%- if section.settings.subtitle != blank -%}
+    <p class="subtitle">{{ section.settings.subtitle }}</p>
+  {%- endif -%}
+
+  {%- if section.settings.title != blank -%}
+    <h2>{{ section.settings.title }}</h2>
+  {%- endif -%}
+
+ 
+
+  {%- if section.blocks.size > 0 -%}
+    <div class="reels-container">
+      <div class="reels-arrow prev" id="prevArrow">←</div>
+
+      <div class="reels-track" id="reelsTrack">
+        {%- for block in section.blocks -%}
+          {%- assign url = block.settings.youtube_url | strip -%}
+          {%- assign video_id = '' -%}
+
+          {%- if url contains 'youtube.com/watch' -%}
+            {%- assign video_id = url | split: 'v=' | last | split: '&' | first -%}
+          {%- elsif url contains 'youtu.be/' -%}
+            {%- assign video_id = url | split: 'youtu.be/' | last | split: '?' | first | split: '&' | first -%}
+          {%- elsif url contains 'youtube.com/shorts/' -%}
+            {%- assign video_id = url | split: 'shorts/' | last | split: '?' | first | split: '&' | first -%}
+          {%- endif -%}
+
+          {%- if video_id != blank -%}
+            {%- assign thumbnail_src = 'https://img.youtube.com/vi/' | append: video_id | append: '/maxresdefault.jpg' -%}
+            {%- if block.settings.custom_thumbnail -%}
+              {%- assign thumbnail_src = block.settings.custom_thumbnail | image_url: width: 1080 -%}
+            {%- endif -%}
+
+            <div class="reel-item" {{ block.shopify_attributes }}>
+              <div class="reel-card" data-video-id="{{ video_id }}">
+                <img 
+                  class="reel-thumbnail" 
+                  src="{{ thumbnail_src }}" 
+                  alt="{{ block.settings.title | default: 'Honey Hut Reel' }}" 
+                  loading="lazy"
+                >
+                <div class="reel-play-icon">▶</div>
+
+                <div class="reel-iframe-wrapper">
+                  <iframe
+                    loading="lazy"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen>
+                  </iframe>
+                </div>
+
+                <div class="reel-info">
+                  {%- if block.settings.title != blank -%}
+                    <h3>{{ block.settings.title }}</h3>
+                  {%- endif -%}
+
+                  {%- if block.settings.subtitle != blank -%}
+                    <p>{{ block.settings.subtitle }}</p>
+                  {%- endif -%}
+
+                  {%- assign btn_text = block.settings.btn_text | default: section.settings.global_btn_text -%}
+                  {%- assign btn_link = block.settings.btn_url | default: section.settings.global_btn_url -%}
+
+                  {%- if btn_text != blank and btn_link != blank -%}
+                    <a href="{{ btn_link }}" class="reel-btn" target="_blank">
+                      {{ btn_text }}
+                    </a>
+                  {%- endif -%}
+                </div>
+              </div>
+            </div>
+          {%- endif -%}
+        {%- endfor -%}
+      </div>
+
+      <div class="reels-arrow next" id="nextArrow">→</div>
+    </div>
+  {%- endif -%}
+</section>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const track = document.getElementById('reelsTrack');
+  if (!track) return;
+
+  const items = track.querySelectorAll('.reel-item');
+  if (items.length < 1) return;
+
+  const prevBtn = document.getElementById('prevArrow');
+  const nextBtn = document.getElementById('nextArrow');
+
+  // ── Infinite scroll clones ────────────────────────────────────────
+  const cloneCount = Math.min(8, items.length);
+  const firstClones = Array.from(items).slice(0, cloneCount).map(i => i.cloneNode(true));
+  const lastClones = Array.from(items).slice(-cloneCount).map(i => i.cloneNode(true));
+
+  firstClones.forEach(c => track.appendChild(c));
+  lastClones.forEach(c => track.insertBefore(c, items[0]));
+
+  let currentIndex = cloneCount;
+  let isAnimating = false;
+  let autoPlayInterval;
+
+  function getVisibleCount() {
+    if (window.innerWidth >= 1100) return 5;
+    if (window.innerWidth >= 768) return 3;
+    return 1;
+  }
+
+  function updatePosition(smooth = true) {
+    const visible = getVisibleCount();
+    const percent = (currentIndex * (100 / visible));
+    track.style.transition = smooth ? 'transform 0.85s cubic-bezier(0.23, 1, 0.32, 1)' : 'none';
+    track.style.transform = `translateX(-${percent}%)`;
+  }
+
+  function slide(direction = 1) {
+    if (isAnimating) return;
+    isAnimating = true;
+
+    currentIndex += direction;
+    updatePosition(true);
+
+    setTimeout(() => {
+      isAnimating = false;
+      const realItems = items.length;
+
+      if (currentIndex >= realItems + cloneCount) {
+        currentIndex = cloneCount;
+        updatePosition(false);
+      }
+      if (currentIndex < cloneCount) {
+        currentIndex = realItems;
+        updatePosition(false);
+      }
+    }, 950);
+  }
+
+  // Initial position
+  updatePosition(false);
+  autoPlayInterval = setInterval(() => slide(1), 5200);
+
+  // Navigation events
+  nextBtn.addEventListener('click', () => slide(1));
+  prevBtn.addEventListener('click', () => slide(-1));
+
+  const container = document.querySelector('.reels-container');
+  container.addEventListener('mouseenter', () => clearInterval(autoPlayInterval));
+  container.addEventListener('mouseleave', () => {
+    autoPlayInterval = setInterval(() => slide(1), 5200);
+  });
+
+  // Touch swipe
+  let touchStartX = 0;
+  container.addEventListener('touchstart', e => {
+    touchStartX = e.touches[0].clientX;
+    clearInterval(autoPlayInterval);
+  }, { passive: true });
+
+  container.addEventListener('touchend', e => {
+    const diff = touchStartX - e.changedTouches[0].clientX;
+    if (Math.abs(diff) > 60) slide(diff > 0 ? 1 : -1);
+    autoPlayInterval = setInterval(() => slide(1), 5200);
+  }, { passive: true });
+
+  // ── NEW: Muted Autoplay when card is mostly in view ───────────────
+  const cards = document.querySelectorAll('.reel-card');
+
+  const observerOptions = {
+    root: null,               // viewport
+    rootMargin: '-10% 0px',   // trigger a bit before/after
+    threshold: 0.65           // play when ≥65% of card is visible
+  };
+
+  const videoObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      const card = entry.target;
+      const iframeWrapper = card.querySelector('.reel-iframe-wrapper');
+      const iframe = iframeWrapper?.querySelector('iframe');
+
+      if (!iframe) return;
+
+      if (entry.isIntersecting && !card.classList.contains('active')) {
+        // First time → load + autoplay muted
+        if (!iframe.src) {
+          const videoId = card.dataset.videoId;
+          iframe.src = `https://www.youtube.com/embed/${videoId}?autoplay=1&mute=1&loop=1&playlist=${videoId}&controls=0&rel=0&modestbranding=1&playsinline=1&iv_load_policy=3&fs=0`;
+        }
+
+        // Make sure it's visible (in case user clicked before)
+        card.classList.add('active');
+      } 
+      else if (!entry.isIntersecting && card.classList.contains('active')) {
+        // Optional: pause when out of view
+        // iframe.contentWindow?.postMessage('{"event":"command","func":"pauseVideo","args":""}', '*');
+        // For simplicity we just keep it loaded → most social apps do this
+      }
+    });
+  }, observerOptions);
+
+  // Observe every card
+  cards.forEach(card => videoObserver.observe(card));
+
+  // ── Keep your click-to-activate-with-controls logic ───────────────
+  cards.forEach(card => {
+    card.addEventListener('click', function(e) {
+      // If already active → do nothing or toggle pause (optional)
+      if (this.classList.contains('active')) return;
+
+      const videoId = this.dataset.videoId;
+      const iframe = this.querySelector('iframe');
+
+      // Load with sound + controls if user clicks
+      iframe.src = `https://www.youtube.com/embed/${videoId}?autoplay=1&mute=0&controls=1&rel=0&modestbranding=1&playsinline=1`;
+
+      this.classList.add('active');
+    });
+  });
+
+  // Resize safety net
+  window.addEventListener('resize', () => {
+    updatePosition(false);
+  });
+});
+</script>

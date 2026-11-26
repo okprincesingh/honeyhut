@@ -1,0 +1,165 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "custom_video_section_JVGQ3K": {
+      "type": "custom-video-section",
+      "blocks": {
+        "video_q4TftR": {
+          "type": "video",
+          "settings": {
+            "youtube_url": "https://youtu.be/O_KTR2FeLxE?si=LYe09LhvULa0Y3z5",
+            "title": "",
+            "subtitle": "",
+            "btn_text": "",
+            "btn_url": ""
+          }
+        },
+        "video_LaGmUC": {
+          "type": "video",
+          "settings": {
+            "youtube_url": "https://youtu.be/m8oXkbsX0Zs?si=BdbnGKi9ekHMNwqb",
+            "title": "",
+            "subtitle": "",
+            "btn_text": "",
+            "btn_url": ""
+          }
+        },
+        "video_F7bWLU": {
+          "type": "video",
+          "settings": {
+            "youtube_url": "https://youtu.be/BZjMEgFD7ns?si=OSyJs35Msm3BFVYq",
+            "title": "",
+            "subtitle": "",
+            "btn_text": "",
+            "btn_url": ""
+          }
+        },
+        "video_Ytagj4": {
+          "type": "video",
+          "settings": {
+            "youtube_url": "https://youtu.be/tWyULk_FUKs?si=8bDd_dvDO7_3Xuh0",
+            "title": "",
+            "subtitle": "",
+            "btn_text": "",
+            "btn_url": ""
+          }
+        },
+        "video_NEPcBa": {
+          "type": "video",
+          "settings": {
+            "youtube_url": "https://youtu.be/IrmKrZAbNJ4?si=_2R6zfPd9lTz17Uo",
+            "title": "",
+            "subtitle": "",
+            "btn_text": "",
+            "btn_url": ""
+          }
+        },
+        "video_7DdYLL": {
+          "type": "video",
+          "settings": {
+            "youtube_url": "https://youtu.be/xZY_GfO9Q1s?si=BnRciA_2YR_yU_gw",
+            "title": "",
+            "subtitle": "",
+            "btn_text": "",
+            "btn_url": ""
+          }
+        },
+        "video_WcawLn": {
+          "type": "video",
+          "settings": {
+            "youtube_url": "https://youtu.be/WXmnorOlRak?si=7bPFOswqrA5BGPP2",
+            "title": "",
+            "subtitle": "",
+            "btn_text": "",
+            "btn_url": ""
+          }
+        },
+        "video_HVzKzb": {
+          "type": "video",
+          "settings": {
+            "youtube_url": "https://youtu.be/i_A80C8BhAA?si=TMev8sLzaS1lQLbt",
+            "title": "",
+            "subtitle": "",
+            "btn_text": "",
+            "btn_url": ""
+          }
+        },
+        "video_eemG9A": {
+          "type": "video",
+          "settings": {
+            "youtube_url": "https://youtu.be/LiA9doig9iE?si=AR2e_PyeHxr89lgg",
+            "title": "",
+            "subtitle": "",
+            "btn_text": "",
+            "btn_url": ""
+          }
+        },
+        "video_cTKDfU": {
+          "type": "video",
+          "settings": {
+            "youtube_url": "https://youtu.be/yzK_XygHMN0?si=dgE8VywO0NcVnQxB",
+            "title": "",
+            "subtitle": "",
+            "btn_text": "",
+            "btn_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "video_q4TftR",
+        "video_LaGmUC",
+        "video_F7bWLU",
+        "video_Ytagj4",
+        "video_NEPcBa",
+        "video_7DdYLL",
+        "video_WcawLn",
+        "video_HVzKzb",
+        "video_eemG9A",
+        "video_cTKDfU"
+      ],
+      "name": "Custom Video Section",
+      "settings": {
+        "title": "Pure Coffee, Pure Comfort",
+        "subtitle": "From freshly brewed beans to your table – crafted with care.",
+        "border_radius": 20,
+        "global_btn_text": "",
+        "global_btn_url": ""
+      }
+    },
+    "main": {
+      "type": "blog-template-1",
+      "settings": {
+        "animation": "fade-up",
+        "blog_layout": "grid",
+        "grid_column": "3",
+        "item_style": "blog-1",
+        "image_size": "auto",
+        "enable_btn_blog": true,
+        "enable_btn_line": false,
+        "enable_date": true,
+        "enable_tag": true,
+        "enable_comment": true,
+        "enable_short": true,
+        "limit": 6,
+        "sidebar_enable": false,
+        "sidebar_position": "right",
+        "paddingsection": "0px 0px 0px 0px",
+        "paddingmobile": "0px 0px 0px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    }
+  },
+  "order": [
+    "custom_video_section_JVGQ3K",
+    "main"
+  ]
+}

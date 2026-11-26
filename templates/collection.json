@@ -1,0 +1,276 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "collection-promo": {
+      "type": "main-coupon_code",
+      "disabled": true,
+      "settings": {
+        "coupon_time": 3
+      }
+    },
+    "background_gif_video_K9FbF7": {
+      "type": "background-gif-video",
+      "disabled": true,
+      "settings": {
+        "animation": "",
+        "setwidth": "full",
+        "paddingsection": "0px 0px 60px 0px",
+        "paddingmobile": "5px 0px 5px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px",
+        "zindex": "0",
+        "bgsection": "#fffef8",
+        "link_video": "https://cdn.shopify.com/videos/c/o/v/89cce40c6f634958b717fea73262d72c.mp4",
+        "subtop": "",
+        "banner_title": "Wonder from the hive",
+        "color_title": "#000000",
+        "des_banner": "From the hive to your home, every drip of honey is extracted from the larvae in a cruelty-free way with extreme love and caution.",
+        "color_des": "#000000",
+        "countdown": "",
+        "text_link": "Meet our ingredients",
+        "link": "shopify://blogs/honey",
+        "color_link": "#000000",
+        "color_btn": "#000000",
+        "border_btn": "#000000",
+        "bg_btn": "rgba(0,0,0,0)",
+        "text_align": "center",
+        "item_align": "center",
+        "device_visibility": "all"
+      }
+    },
+    "collection-banner": {
+      "type": "main-collection-banner",
+      "disabled": true,
+      "settings": {
+        "show_collection_description": true,
+        "show_collection_image": true,
+        "img_bannercollection": "shopify://shop_images/Frame_359.png",
+        "img_bannercollectionmb": "shopify://shop_images/Frame_361.png",
+        "style_banner": "full",
+        "heading_size": "h2",
+        "img_height": "350px",
+        "bg_color": "#f3f3f3",
+        "image_text_color": "#ffffff",
+        "image_overlay_color": "#000000",
+        "image_overlay_opacity": 0,
+        "enable_collection": false,
+        "enable_count": false,
+        "link_list_head": "footer"
+      }
+    },
+    "rich_text_VjgVNz": {
+      "type": "rich-text",
+      "disabled": true,
+      "name": "Rich text",
+      "settings": {
+        "animation": "",
+        "setwidth": "container",
+        "bgsection": "#ffffff",
+        "title_top": "Craving Meetha",
+        "title": "Gifts",
+        "text": "",
+        "align-heading": "center",
+        "paddingsection": "0px 0px 0px 0px",
+        "paddingmobile": "40px 0px 40px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    },
+    "ea7af2bd-7a4c-4129-ae32-bacb42814742": {
+      "type": "featured-collections-3",
+      "blocks": {
+        "4a36101a-baa0-4a6b-aee6-5f7f00c28b02": {
+          "type": "collection",
+          "settings": {
+            "collection": "acacia-honey",
+            "image": "shopify://shop_images/image_9.png"
+          }
+        },
+        "4a23ad15-f46c-41b2-a652-f47841e11d49": {
+          "type": "collection",
+          "settings": {
+            "collection": "bee-pollen",
+            "image": "shopify://shop_images/image_5.png"
+          }
+        },
+        "4207c9e4-bbe8-43d4-b9fe-4ad7b689ea67": {
+          "type": "collection",
+          "settings": {
+            "collection": "skincare",
+            "image": "shopify://shop_images/image_7.png"
+          }
+        },
+        "4ed3a5c4-6354-4eb8-96e7-982ff3d16a57": {
+          "type": "collection",
+          "settings": {
+            "collection": "tea",
+            "image": "shopify://shop_images/image_8.png"
+          }
+        }
+      },
+      "block_order": [
+        "4a36101a-baa0-4a6b-aee6-5f7f00c28b02",
+        "4a23ad15-f46c-41b2-a652-f47841e11d49",
+        "4207c9e4-bbe8-43d4-b9fe-4ad7b689ea67",
+        "4ed3a5c4-6354-4eb8-96e7-982ff3d16a57"
+      ],
+      "disabled": true,
+      "settings": {
+        "animation": "fade-up",
+        "setwidth": "container-fluid",
+        "bgsection": "#fff1c6",
+        "title_top": "",
+        "title": "",
+        "des": "",
+        "button_bottom": "",
+        "link_button_bottom": "",
+        "align-heading": "center",
+        "stylecollection": "nameanditem",
+        "size_image_col": "square",
+        "color": "#361214",
+        "bg_overlay": "#222222",
+        "enable_gradient": false,
+        "opacity_overlay": 0,
+        "size_title": "h5",
+        "button_link": "",
+        "button": "",
+        "perviewDesktop": 4,
+        "spaceBetween": 30,
+        "nowrap": false,
+        "arrows": false,
+        "scrollbar": true,
+        "paddingsection": "40px 0px 40px 0px",
+        "paddingmobile": "30px 0px 0px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-template",
+      "settings": {
+        "collection_width": "container-fluid",
+        "products_per_page": 12,
+        "collection_perrow": "3",
+        "type_pagination": "pagi",
+        "enable_viewcolumn": true,
+        "enable_filtering": true,
+        "enable_sorting": true,
+        "filter_type": "vertical",
+        "first_group": false,
+        "open_group": true,
+        "enable_color": true,
+        "type_color": true,
+        "style_color": "color_list",
+        "style_size": "list",
+        "enable_edit_item": false,
+        "select_item": "product-7",
+        "enable_list_collection": false,
+        "link_list_head": "",
+        "padding_top": 76,
+        "padding_bottom": 48
+      }
+    },
+    "faq_accordion_mXKqRt": {
+      "type": "faq-accordion",
+      "blocks": {
+        "faq_BTKXkJ": {
+          "type": "faq",
+          "settings": {
+            "faq_title": "What products are included in the Skincare Collection?",
+            "faq_des": "<p>The collection includes Barrier Repair Face Serum, SPF50 Sunscreen, Hydrating Body Lotion, and Bee Natural skincare products. </p>"
+          }
+        },
+        "faq_K3EarE": {
+          "type": "faq",
+          "settings": {
+            "faq_title": "What makes Honey Hut skincare unique?",
+            "faq_des": "<p>Honey Hut skincare products are inspired by hive-based ingredients like propolis, beeswax, royal jelly, and honey. </p>"
+          }
+        },
+        "faq_YQEzUg": {
+          "type": "faq",
+          "settings": {
+            "faq_title": "Are the skincare products suitable for daily use?",
+            "faq_des": "<p>Yes, the skincare range is designed for regular everyday skincare routines. </p>"
+          }
+        },
+        "faq_xxUG4g": {
+          "type": "faq",
+          "settings": {
+            "faq_title": "Does the skincare range contain natural ingredients?",
+            "faq_des": "<p>Yes, Honey Hut highlights the use of natural and hive-powered ingredients in its skincare products.</p>"
+          }
+        },
+        "faq_riTq39": {
+          "type": "faq",
+          "settings": {
+            "faq_title": "Which skincare products are best sellers?",
+            "faq_des": "<p>Barrier Repair Face Serum, SPF50 Sunscreen, and Hydrating Body Lotion are among the popular skincare products.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq_BTKXkJ",
+        "faq_K3EarE",
+        "faq_YQEzUg",
+        "faq_xxUG4g",
+        "faq_riTq39"
+      ],
+      "disabled": true,
+      "name": "Faqs Accordion",
+      "settings": {
+        "animation": "",
+        "setwidth": "container",
+        "bgsection": "#ffffff",
+        "e_size": "auto",
+        "e_repeat": "no-repeat",
+        "e_pos": "center center",
+        "title_top": "",
+        "title": "FAQ",
+        "des": "",
+        "align-heading": "center",
+        "title_size": "h4",
+        "e_first_open": false,
+        "e_reverse": true,
+        "e_small": true,
+        "left_html": "",
+        "e_right": false,
+        "paddingsection": "0px 0px 0px 0px",
+        "paddingmobile": "40px 0px 40px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    },
+    "collection_faq_meta": {
+      "type": "collection-faq-metafield",
+      "settings": {
+        "title": "Frequently Asked Questions",
+        "align_heading": "left",
+        "title_size": "h5",
+        "e_first_open": false,
+        "bgsection": "#ffffff",
+        "setwidth": "container-fluid",
+        "paddingsection": "40px 0px 60px 0px",
+        "paddingmobile": "30px 0px 30px 0px"
+      }
+    }
+  },
+  "order": [
+    "collection-promo",
+    "background_gif_video_K9FbF7",
+    "collection-banner",
+    "rich_text_VjgVNz",
+    "ea7af2bd-7a4c-4129-ae32-bacb42814742",
+    "product-grid",
+    "faq_accordion_mXKqRt",
+    "collection_faq_meta"
+  ]
+}

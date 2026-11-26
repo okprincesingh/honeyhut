@@ -1,0 +1,1637 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "slider_new_Yw8KtL": {
+      "type": "Slider-new",
+      "blocks": {
+        "image_6h39pE": {
+          "type": "image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Banner_jpg.jpg",
+            "image_mobile": "shopify://shop_images/1_Banner_jpg.jpg",
+            "slider_link": "shopify://collections/diwali-special-gifts"
+          }
+        },
+        "image_PhtKMj": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/1_Banner_copy.jpg",
+            "image_mobile": "shopify://shop_images/Acacia_Honey.webp",
+            "slider_link": "shopify://products/acacia-honey"
+          }
+        },
+        "image_LtiUhQ": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Candle_Banner_jpg.jpg",
+            "image_mobile": "shopify://shop_images/Square_Candle_Banner_jpg.jpg",
+            "slider_link": "shopify://collections/beeswax-candles"
+          }
+        },
+        "image_n4yrDc": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/3_Banner_copy.jpg",
+            "image_mobile": "shopify://shop_images/Honey.webp",
+            "slider_link": "shopify://products/honey-combo-premium-gift"
+          }
+        },
+        "image_f4TRbz": {
+          "type": "image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/4_Banner_copy_jpg.jpg",
+            "image_mobile": "shopify://shop_images/1_Tea.webp",
+            "slider_link": "shopify://collections/tea"
+          }
+        }
+      },
+      "block_order": [
+        "image_6h39pE",
+        "image_PhtKMj",
+        "image_LtiUhQ",
+        "image_n4yrDc",
+        "image_f4TRbz"
+      ],
+      "custom_css": [],
+      "name": "Slider Main",
+      "settings": {
+        "setwidthout": "full",
+        "slideshow_height_adapt": "adapt",
+        "slideshow_height_mobile": "400",
+        "setwidth": "container",
+        "style_section": "style_1",
+        "slideshow_mobile": false,
+        "autorotate": true,
+        "autorotate_speed": 3,
+        "anim_slideshow": "fade",
+        "e_arrow": true,
+        "color_arrow": "#000000",
+        "bg_arrow": "#ffffff",
+        "opacity_arrow": 1,
+        "e_dot": false,
+        "slide_dot": "square",
+        "color_dot_nav": "#000000",
+        "color_dot_active": "#c99a5c"
+      }
+    },
+    "93c72a6c-f37d-432e-8104-d1f2a08adc05": {
+      "type": "product-list",
+      "disabled": true,
+      "custom_css": [],
+      "settings": {
+        "animation": "",
+        "device_visibility": "mobile",
+        "setwidth": "container-fluid",
+        "bgsection": "#fffef8",
+        "countdown_header": "",
+        "title_top": "",
+        "title": "Best selling",
+        "des": "",
+        "button_bottom": "more",
+        "link_button_bottom": "shopify://collections/all",
+        "align-heading": "left",
+        "collection": "best-selling-products",
+        "arrows": true,
+        "draggable": true,
+        "dots": false,
+        "infinite": true,
+        "border_content": false,
+        "rows": "1",
+        "style_section": "style_1",
+        "limit": 10,
+        "show": 4,
+        "paddingsection": "0px 0px 0px 0px",
+        "paddingmobile": "20px 0px 20px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    },
+    "product_list_swiper_bqaiJM": {
+      "type": "product-list-swiper",
+      "name": "Product list (Swiper)",
+      "settings": {
+        "animation": "",
+        "setwidth": "container",
+        "bgsection": "#ffffff",
+        "title_top": "",
+        "title": "Best Selling",
+        "des": "",
+        "align-heading": "center",
+        "collection": "best-selling-products",
+        "limit": 10,
+        "perviewDesktop": 5,
+        "spaceBetween": 15,
+        "nowrap": true,
+        "arrows": true,
+        "scrollbar": false,
+        "paddingsection": "0px 0px 0px 0px",
+        "paddingmobile": "40px 0px 40px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    },
+    "cafe_slider_6nWWRr": {
+      "type": "cafe-slider",
+      "blocks": {
+        "quote_R8XAzC": {
+          "type": "quote",
+          "settings": {
+            "title": "",
+            "author": "Mall Road, Shimla",
+            "info": "",
+            "quote": "Perched on the iconic Mall Road in Shimla, our café blends the charm of a hill station with the warmth of natural honey. Designed as a cozy retreat from the bustling streets, cafe Honey Hut welcomes visitors to unwind with a cup of honey-infused coffee while enjoying breathtaking views of the valleys and\ndistant snow-capped peaks. Our menu features a selection of honey-based beverages, baked treats, and light bites, each prepared to highlight the wholesome goodness of pure honey. Whether stopping by for a quick refreshment or lingering over a warm drink in the crisp mountain air, this café is a must-visit for travelers and locals alike.",
+            "badge_images": "shopify://shop_images/honeyhut8_copy.webp",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "quote_WfjNNi": {
+          "type": "quote",
+          "settings": {
+            "title": "",
+            "author": "Lakshman Jhula, Rishikesh",
+            "info": "",
+            "quote": "Located near the famous Lakshman Jhula, this outlet offers a serene and welcoming space in the heart of Rishikesh, the ‘Yoga Capital of the World’. Designed for long, peaceful hours, this café is perfect for sipping coffee while reading a book or simply soaking in the spiritual energy of the Ganges. Our menu features a variety of freshly baked desserts, wholesome delicacies, and signature honey-infused drinks, making it the ideal retreat for travelers seeking a quiet moment of indulgence amidst their exploration of\nthe holy town.",
+            "badge_images": "shopify://shop_images/honeyhut3_copy_1.webp",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "quote_QeiLdn": {
+          "type": "quote",
+          "settings": {
+            "title": "",
+            "author": "Ram Jhula, Rishikesh",
+            "info": "",
+            "quote": "Just a short walk from the revered Parmarth Niketan Ashram, Cafe Honey Hut at Ram Jhula is the perfect place to start your day on a healthy note. Surrounded by vibrant souvenir shops selling crystals, gems, and spiritual artifacts, this café provides a tranquil escape for those wandering through the lively streets of Rishikesh. Whether you're in search of a nutritious honey-laced coffee, a quick energy boost, or a light, wholesome meal, our menu caters to health-conscious visitors and spiritual seekers alike.",
+            "badge_images": "shopify://shop_images/image_2.webp",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "quote_KhF9W7": {
+          "type": "quote",
+          "settings": {
+            "title": "",
+            "author": "Jaypee Greens, Greater Noida",
+            "info": "",
+            "quote": "Situated in the lush and upscale community of Jaypee Greens, Greater Noida, our fifth Honey Hut outlet is a charming and vibrant café adorned with lively bee-themed illustrations. Whether you're looking for a cozy spot to unwind or a quick grab-and-go option, our café offers a thoughtfully curated menu featuring wholesome and innovative treats. Indulge in our signature almond bee pollen croissants, delight in the rich flavors of our honey-misu—our special twist on the classic tiramisu—or sip on refreshing honey-infused beverages, all made from the nest natural ingredients.",
+            "badge_images": "shopify://shop_images/honeyhut7_copy.webp",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "quote_kE9hNG": {
+          "type": "quote",
+          "settings": {
+            "title": "",
+            "author": "NSL Tech Park, Noida",
+            "info": "",
+            "quote": "Located in the heart of NSL Tech Park, Tower 2, Noida, this Honey Hut café is designed for moments that matter between meetings, during coffee breaks, or while winding down after a long workday.\nA modern, high-energy space rooted in natural goodness, we bring together wholesome flavours and mindful indulgence. From freshly brewed coffee sweetened naturally with honey to quick bites crafted using clean ingredients, our menu is curated to fuel both focus and comfort.\nWhether you’re grabbing your morning caffeine, hosting an informal catch-up, or stepping out for a mindful pause, Honey Hut NSL Tech Park offers a refreshing escape, where simplicity meets taste, and every sip feels just right.",
+            "badge_images": "shopify://shop_images/honeyhut5_copy_9b1c1a6c-f3e8-4358-bfad-387b87b9f15a.webp",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "quote_UP8QrV": {
+          "type": "quote",
+          "settings": {
+            "title": "",
+            "author": "O P Jindal University, Sonipat",
+            "info": "",
+            "quote": "A buzzing hub for students and faculty alike, Cafe Honey Hut at O.P. Jindal University, Sonipat, is a favorite gathering spot for young minds seeking inspiration over a cup of coffee. The inviting and relaxed ambiance makes it an ideal place for brainstorming sessions, casual meet-ups, or quiet study breaks. Alongside a diverse menu of delicious honey-infused drinks and baked goodies, the café also features a\nselection of natural products, allowing visitors to explore and experience the goodness of honey-based wellness while they unwind.",
+            "badge_images": "shopify://shop_images/image_4.webp",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "quote_PLJMtk": {
+          "type": "quote",
+          "settings": {
+            "title": "",
+            "author": "DLF Cyber City, Gurugram",
+            "info": "",
+            "quote": "Located inside MODERN BAZAR at DLF Cyber City, Gurugram, this Honey Hut outlet is designed for life on the move. A compact, takeaway-focused space serving quick, feel-good bites and naturally sweetened beverages, perfect for busy workdays and coffee breaks in between.\nGrab a coffee before heading to the office or pick up a wholesome treat on the go, our menu offers familiar favourites crafted with clean ingredients and the goodness of honey. Simple, quick, and satisfying just the way a workday pick-me-up should be.\nAt Honey Hut DLF Cyber City, it’s all about great taste, zero fuss, and natural sweetness ready when you are.",
+            "badge_images": "shopify://shop_images/honeyhut7_copy_1_1.webp",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "quote_icVUF4": {
+          "type": "quote",
+          "settings": {
+            "title": "Coming Soon.........",
+            "author": "KB Mart, Greater Noida Outlet",
+            "info": "",
+            "quote": "",
+            "badge_images": "shopify://shop_images/honeyhut6_copy_1.webp",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "quote_R8XAzC",
+        "quote_WfjNNi",
+        "quote_QeiLdn",
+        "quote_KhF9W7",
+        "quote_kE9hNG",
+        "quote_UP8QrV",
+        "quote_PLJMtk",
+        "quote_icVUF4"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "h3 {color: #361214 !important;}",
+        "p {letter-spacing: 1px; color: #361214 !important;}",
+        ".product-grid-two-column {min-height: 500px; align-items: center;}",
+        ".top-badge {display: none;}",
+        "@media (max-width: 767px) {.product-grid-two-column {display: flex; align-items: center; /* vertical center */ justify-content: center; /* horizontal center */ text-align: center; } .product-grid-detail {display: flex; flex-direction: column; align-items: center; justify-content: center; }}"
+      ],
+      "settings": {
+        "animation": "",
+        "setwidth": "container-fluid",
+        "bgsection": "#ffffff",
+        "title_top": "",
+        "title": "",
+        "des": "",
+        "align-heading": "left",
+        "aligntext": "text-left",
+        "style": "style-1",
+        "color_rate": "#f1f1f1",
+        "color_rated": "#000000",
+        "size_text": "txt-body",
+        "bg_item": "#ffffff",
+        "widthcolumn": 100,
+        "enable_padding_inner": true,
+        "show": 1,
+        "arrows": true,
+        "draggable": false,
+        "dots": false,
+        "infinite": true,
+        "paddingsection": "80px 0px 0px 0px",
+        "paddingmobile": "60px 0px 60px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    },
+    "image_with_text_Vj4bRw": {
+      "type": "image-with-text",
+      "blocks": {
+        "slide_DcTgWw": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/Mall_Road_Shimla_15_11zon.webp",
+            "image_position": "left",
+            "subheading": "",
+            "heading": "Mall Road, Shimla",
+            "text": "<p>Perched on the iconic Mall Road in Shimla, our café blends the charm of a hill station with the warmth of natural honey.</p>",
+            "button_label": "",
+            "button_link": "",
+            "button_label_2": "",
+            "button_link_2": ""
+          }
+        },
+        "slide_DwAFX4": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/Lakshman_Jhula_Rishikesh.webp",
+            "image_position": "left",
+            "subheading": "",
+            "heading": "Lakshman Jhula, Rishikesh",
+            "text": "<p>Located near the famous Lakshman Jhula, this outlet offers a serene and welcoming space in the heart of Rishikesh.</p>",
+            "button_label": "",
+            "button_link": "",
+            "button_label_2": "",
+            "button_link_2": ""
+          }
+        },
+        "slide_RkJ7mm": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/Ram_jhula_a9e01d61-2d29-4275-a289-c73bdb17c76a.webp",
+            "image_position": "left",
+            "subheading": "",
+            "heading": "Ram Jhula, Rishikesh",
+            "text": "<p>Just a short walk from the revered Parmarth Niketan Ashram, Cafe Honey Hut at Ram Jhula is the perfect place to start your day on a healt</p>",
+            "button_label": "",
+            "button_link": "",
+            "button_label_2": "",
+            "button_link_2": ""
+          }
+        },
+        "slide_EHGtEd": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Jaypee_Greens_Greater_Noida.webp",
+            "image_position": "left",
+            "subheading": "",
+            "heading": "Jaypee Greens, Greater Noida",
+            "text": "<p>Situated in the lush and upscale community of Jaypee Greens, Greater Noida, our fifth Honey Hut outlet is a charming and vibrant café adorned with lively bee-themed illustrations. Whether you're looking for a cozy spot to unwind or a quick grab-and-go option, our café offers a thoughtfully curated menu featuring wholesome and innovative treats. Indulge in our signature almond bee pollen croissants, delight in the rich flavors of our honey-misu—our special twist on the classic tiramisu—or sip on refreshing honey-infused beverages, all made from the nest natural ingredients.</p>",
+            "button_label": "",
+            "button_link": "",
+            "button_label_2": "",
+            "button_link_2": ""
+          }
+        },
+        "slide_pVmaXV": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/NSL_Tech_Park_Noida_1.webp",
+            "image_position": "left",
+            "subheading": "",
+            "heading": "NSL Tech Park, Noida",
+            "text": "<p>Located in the heart of NSL Tech Park, Tower 2, Noida, this Honey Hut café is designed for moments that matter between meetings, during coffee breaks, or while winding down after a long workday.<br/>A modern, high-energy space rooted in natural goodness, we bring together wholesome flavours and mindful indulgence. From freshly brewed coffee sweetened naturally with honey to quick bites crafted using clean ingredients, our menu is curated to fuel both focus and comfort.<br/>Whether you’re grabbing your morning caffeine, hosting an informal catch-up, or stepping out for a mindful pause, Honey Hut NSL Tech Park offers a refreshing escape, where simplicity meets taste, and every sip feels just right.</p>",
+            "button_label": "",
+            "button_link": "",
+            "button_label_2": "",
+            "button_link_2": ""
+          }
+        },
+        "slide_mfcqdA": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/O_P_Jindal_University_Sonipat.webp",
+            "image_position": "left",
+            "subheading": "",
+            "heading": "O P Jindal University, Sonipat",
+            "text": "<p>A buzzing hub for students and faculty alike, Cafe Honey Hut at O.P. Jindal University, Sonipat, is a favorite gathering spot for young minds seeking inspiration over a cup of coffee. </p>",
+            "button_label": "",
+            "button_link": "",
+            "button_label_2": "",
+            "button_link_2": ""
+          }
+        },
+        "slide_DNreyw": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/DLF_Cyber_City_Gurugram.webp",
+            "image_position": "left",
+            "subheading": "",
+            "heading": "DLF Cyber City, Gurugram",
+            "text": "<p>Located inside MODERN BAZAR at DLF Cyber City, Gurugram, this Honey Hut outlet is designed for life on the move.</p>",
+            "button_label": "",
+            "button_link": "",
+            "button_label_2": "",
+            "button_link_2": ""
+          }
+        },
+        "slide_89w4eW": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/namaste-darbar.jpg",
+            "image_position": "left",
+            "subheading": "",
+            "heading": "Namaste Dwaar, Mansurpur, Muzaffarnagar, Uttar Pradesh",
+            "text": "",
+            "button_label": "",
+            "button_link": "",
+            "button_label_2": "",
+            "button_link_2": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_DcTgWw",
+        "slide_DwAFX4",
+        "slide_RkJ7mm",
+        "slide_EHGtEd",
+        "slide_pVmaXV",
+        "slide_mfcqdA",
+        "slide_DNreyw",
+        "slide_89w4eW"
+      ],
+      "custom_css": [],
+      "name": "Image Text Carousel",
+      "settings": {
+        "device_visibility": "mobile"
+      }
+    },
+    "image_with_text_rcCPEj": {
+      "type": "image-with-text",
+      "blocks": {
+        "slide_PbYWL8": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/Mall_Road_Shimla_15_11zon.webp",
+            "image_position": "left",
+            "subheading": "",
+            "heading": "Mall Road, Shimla",
+            "text": "<p>Perched on the iconic Mall Road in Shimla, our café blends the charm of a hill station with the warmth of natural honey. Designed as a cozy retreat from the bustling streets, cafe Honey Hut welcomes visitors to unwind with a cup of honey-infused coffee while enjoying breathtaking views of the valleys and distant snow-capped peaks. Our menu features a selection of honey-based beverages, baked treats, and light bites, each prepared to highlight the wholesome goodness of pure honey. Whether stopping by for a quick refreshment or lingering over a warm drink in the crisp mountain air, this café is a must-visit for travelers and locals alike.<br/><br/></p>",
+            "button_label": "",
+            "button_link": "",
+            "button_label_2": "",
+            "button_link_2": ""
+          }
+        },
+        "slide_y4MRPk": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/Lakshman_Jhula_Rishikesh.webp",
+            "image_position": "left",
+            "subheading": "",
+            "heading": "Lakshman Jhula, Rishikesh",
+            "text": "<p>Located near the famous Lakshman Jhula, this outlet offers a serene and welcoming space in the heart of Rishikesh, the ‘Yoga Capital of the World’. Designed for long, peaceful hours, this café is perfect for sipping coffee while reading a book or simply soaking in the spiritual energy of the Ganges. Our menu features a variety of freshly baked desserts, wholesome delicacies, and signature honey-infused drinks, making it the ideal retreat for travelers seeking a quiet moment of indulgence amidst their exploration of<br/>the holy town.</p>",
+            "button_label": "",
+            "button_link": "",
+            "button_label_2": "",
+            "button_link_2": ""
+          }
+        },
+        "slide_6jQD4y": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/Ram_jhula_a9e01d61-2d29-4275-a289-c73bdb17c76a.webp",
+            "image_position": "left",
+            "subheading": "",
+            "heading": "Ram Jhula, Rishikesh",
+            "text": "<p>Just a short walk from the revered Parmarth Niketan Ashram, Cafe Honey Hut at Ram Jhula is the perfect place to start your day on a healthy note. Surrounded by vibrant souvenir shops selling crystals, gems, and spiritual artifacts, this café provides a tranquil escape for those wandering through the lively streets of Rishikesh. Whether you're in search of a nutritious honey-laced coffee, a quick energy boost, or a light, wholesome meal, our menu caters to health-conscious visitors and spiritual seekers alike.</p>",
+            "button_label": "",
+            "button_link": "",
+            "button_label_2": "",
+            "button_link_2": ""
+          }
+        },
+        "slide_X7GqhV": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Jaypee_Greens_Greater_Noida.webp",
+            "image_position": "left",
+            "subheading": "",
+            "heading": "Jaypee Greens, Greater Noida",
+            "text": "<p>Situated in the lush and upscale community of Jaypee Greens, Greater Noida, our fifth Honey Hut outlet is a charming and vibrant café adorned with lively bee-themed illustrations. Whether you're looking for a cozy spot to unwind or a quick grab-and-go option, our café offers a thoughtfully curated menu featuring wholesome and innovative treats. Indulge in our signature almond bee pollen croissants, delight in the rich flavors of our honey-misu—our special twist on the classic tiramisu—or sip on refreshing honey-infused beverages, all made from the nest natural ingredients.</p>",
+            "button_label": "",
+            "button_link": "",
+            "button_label_2": "",
+            "button_link_2": ""
+          }
+        },
+        "slide_AXedrL": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/NSL_Tech_Park_Noida_1.webp",
+            "image_position": "left",
+            "subheading": "",
+            "heading": "NSL Tech Park, Noida",
+            "text": "<p>Located in the heart of NSL Tech Park, Tower 2, Noida, this Honey Hut café is designed for moments that matter between meetings, during coffee breaks, or while winding down after a long workday.<br/>A modern, high-energy space rooted in natural goodness, we bring together wholesome flavours and mindful indulgence. From freshly brewed coffee sweetened naturally with honey to quick bites crafted using clean ingredients, our menu is curated to fuel both focus and comfort.<br/>Whether you’re grabbing your morning caffeine, hosting an informal catch-up, or stepping out for a mindful pause, Honey Hut NSL Tech Park offers a refreshing escape, where simplicity meets taste, and every sip feels just right.</p>",
+            "button_label": "",
+            "button_link": "",
+            "button_label_2": "",
+            "button_link_2": ""
+          }
+        },
+        "slide_TExHaH": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/O_P_Jindal_University_Sonipat.webp",
+            "image_position": "left",
+            "subheading": "",
+            "heading": "O P Jindal University, Sonipat",
+            "text": "<p>A buzzing hub for students and faculty alike, Cafe Honey Hut at O.P. Jindal University, Sonipat, is a favorite gathering spot for young minds seeking inspiration over a cup of coffee. The inviting and relaxed ambiance makes it an ideal place for brainstorming sessions, casual meet-ups, or quiet study breaks. Alongside a diverse menu of delicious honey-infused drinks and baked goodies, the café also features a<br/>selection of natural products, allowing visitors to explore and experience the goodness of honey-based wellness while they unwind.</p>",
+            "button_label": "",
+            "button_link": "",
+            "button_label_2": "",
+            "button_link_2": ""
+          }
+        },
+        "slide_xQUz3G": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/DLF_Cyber_City_Gurugram.webp",
+            "image_position": "left",
+            "subheading": "",
+            "heading": "DLF Cyber City, Gurugram",
+            "text": "<p>Located inside MODERN BAZAR at DLF Cyber City, Gurugram, this Honey Hut outlet is designed for life on the move. A compact, takeaway-focused space serving quick, feel-good bites and naturally sweetened beverages, perfect for busy workdays and coffee breaks in between.<br/>Grab a coffee before heading to the office or pick up a wholesome treat on the go, our menu offers familiar favourites crafted with clean ingredients and the goodness of honey. Simple, quick, and satisfying just the way a workday pick-me-up should be.<br/>At Honey Hut DLF Cyber City, it’s all about great taste, zero fuss, and natural sweetness ready when you are.</p>",
+            "button_label": "",
+            "button_link": "",
+            "button_label_2": "",
+            "button_link_2": ""
+          }
+        },
+        "slide_pUU6fG": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/KB_Mart_Greater_Noida_Outlet.webp",
+            "image_position": "left",
+            "subheading": "",
+            "heading": "Namaste Dwaar, Mansurpur, Muzaffarnagar, Uttar Pradesh (Coming Soon)",
+            "text": "",
+            "button_label": "",
+            "button_link": "",
+            "button_label_2": "",
+            "button_link_2": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_PbYWL8",
+        "slide_y4MRPk",
+        "slide_6jQD4y",
+        "slide_X7GqhV",
+        "slide_AXedrL",
+        "slide_TExHaH",
+        "slide_xQUz3G",
+        "slide_pUU6fG"
+      ],
+      "disabled": true,
+      "custom_css": [],
+      "name": "Image Text Carousel",
+      "settings": {
+        "device_visibility": "desktop"
+      }
+    },
+    "carousel_custom_kfQCyy": {
+      "type": "carousel-custom",
+      "blocks": {
+        "slide_7YyMRB": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/honey_hut_2_copy_900x_8_11zon.webp",
+            "heading": "",
+            "text": "Mall Road, Shimla",
+            "btn_text": "",
+            "btn_link": ""
+          }
+        },
+        "slide_Ey9HC3": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/honey_hut2_900x_7_11zon.webp",
+            "heading": "",
+            "text": " Lakshman Jhula <br>( Rishikesh )",
+            "btn_text": "",
+            "btn_link": ""
+          }
+        },
+        "slide_XY8Xw6": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/honey_hut_900x_5_11zon.webp",
+            "heading": "",
+            "text": "Ram Jhula <br> ( Rishikesh )",
+            "btn_text": "",
+            "btn_link": ""
+          }
+        },
+        "slide_epE7Rc": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/honey_hut5_900x_6_11zon.webp",
+            "heading": "",
+            "text": " Greater Noida",
+            "btn_text": "",
+            "btn_link": ""
+          }
+        },
+        "slide_jD4MBw": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/honey_hut__copy_900x_10_11zon.webp",
+            "heading": "",
+            "text": "NSL",
+            "btn_text": "",
+            "btn_link": ""
+          }
+        },
+        "slide_8BCVUT": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/honey_hut__copy_1_1ba0cc8c-7850-4b92-aee8-d59ff424a692.webp",
+            "heading": "",
+            "text": "DLF Cyber City, Gurugram",
+            "btn_text": "",
+            "btn_link": ""
+          }
+        },
+        "slide_4V7x68": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/honey_hut4_900x_4_11zon.webp",
+            "heading": "",
+            "text": " Sonipat ",
+            "btn_text": "",
+            "btn_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_7YyMRB",
+        "slide_Ey9HC3",
+        "slide_XY8Xw6",
+        "slide_epE7Rc",
+        "slide_jD4MBw",
+        "slide_8BCVUT",
+        "slide_4V7x68"
+      ],
+      "custom_css": [
+        "p {color: red; text-transform: uppercase; letter-spacing: 2px; text-align: center; font-size: 14px;}"
+      ],
+      "name": "Custom Carousel Pro",
+      "settings": {
+        "heading": "Cafe Honey Hut",
+        "subheading": "Where Nature Meets Flavor",
+        "section_bg": "#ffffff",
+        "card_bg": "rgba(0,0,0,0)",
+        "heading_size": 32,
+        "subheading_size": 17,
+        "text_size": 15,
+        "button_size": 15,
+        "card_padding": 2,
+        "card_gap": 0,
+        "card_border_width": 0,
+        "card_border_color": "rgba(0,0,0,0)",
+        "card_border_radius": 0,
+        "card_shadow": "",
+        "speed": 40,
+        "section_margin_top": 0,
+        "section_margin_bottom": 0,
+        "section_padding_top": 0,
+        "section_padding_bottom": 0,
+        "device_visibility": "none"
+      }
+    },
+    "reels_style_carousel_gbLyea": {
+      "type": "reels-carousel",
+      "blocks": {
+        "reel_BDzFEL": {
+          "type": "reel",
+          "settings": {
+            "video_url": "https://cdn.shopify.com/videos/c/o/v/72c2c579304b478898e11063ceca5f48.mp4",
+            "product_title": "Acacia Honey",
+            "product_price": "949.00",
+            "product_link": "shopify://products/acacia-honey"
+          }
+        },
+        "reel_8BFND3": {
+          "type": "reel",
+          "settings": {
+            "video_url": "https://cdn.shopify.com/videos/c/o/v/b5f21b32ad2b4e4fa9e25ac66b149459.mp4",
+            "product_title": "‘Save the Bees’ Hoodie",
+            "product_price": "1200.00",
+            "product_link": "https://www.honeyhut.in/products/unisex-yellow-save-the-bees-hoodie"
+          }
+        },
+        "reel_YCHk7y": {
+          "type": "reel",
+          "settings": {
+            "video_url": "https://cdn.shopify.com/videos/c/o/v/92b465230afc480ea484ac82bdf6dcf7.mp4",
+            "product_title": "Bee Naturals - Gift Box",
+            "product_price": "1600.00",
+            "product_link": "shopify://products/bee-natural-giftbox"
+          }
+        },
+        "reel_4DxQG8": {
+          "type": "reel",
+          "settings": {
+            "video_url": "https://cdn.shopify.com/videos/c/o/v/d36126900237492fb122a5e8199a33cf.mp4",
+            "product_title": "Nectar Nourished Gift of Wellness Box",
+            "product_price": "399.00",
+            "product_link": "shopify://products/nectar-nourished-gift-of-wellness-box"
+          }
+        },
+        "reel_3dLhKk": {
+          "type": "reel",
+          "settings": {
+            "video_url": "https://cdn.shopify.com/videos/c/o/v/0e59c685df314389897a5b133b78b461.mp4",
+            "product_title": "Barrier Repair Face Serum",
+            "product_price": "600.00",
+            "product_link": "https://www.honeyhut.in/products/barrier-repair-face-serum"
+          }
+        },
+        "reel_ibCjr4": {
+          "type": "reel",
+          "settings": {
+            "video_url": "https://cdn.shopify.com/videos/c/o/v/723030af44494c56aa533fa217d1d6f3.mp4",
+            "product_title": "Acacia Honey with Almonds",
+            "product_price": "900.00",
+            "product_link": "https://www.honeyhut.in/products/acacia-honey-with-nuts"
+          }
+        },
+        "reel_HgGd7A": {
+          "type": "reel",
+          "settings": {
+            "video_url": "https://cdn.shopify.com/videos/c/o/v/05a52a00c9554e999c84c44365d1b452.mp4",
+            "product_title": "‘Save the Bees’ Tote Bag",
+            "product_price": "99.00",
+            "product_link": "http://honeyhut.in/products/save-the-bees-tote-bag"
+          }
+        },
+        "reel_P3rYpk": {
+          "type": "reel",
+          "settings": {
+            "video_url": "https://cdn.shopify.com/videos/c/o/v/43a3f363865e425daa6c24deb0ef4e75.mp4",
+            "product_title": "Hydrating Body Lotion",
+            "product_price": "570.00",
+            "product_link": "https://www.honeyhut.in/products/hydrating-body-lotion"
+          }
+        },
+        "reel_UEgjAi": {
+          "type": "reel",
+          "settings": {
+            "video_url": "https://cdn.shopify.com/videos/c/o/v/b3d04c2e250a4ea9a9f560dca9930a4e.mp4",
+            "product_title": "Bee Pollen",
+            "product_price": "599.00",
+            "product_link": "https://www.honeyhut.in/products/bee-pollen?variant=49905810866491"
+          }
+        },
+        "reel_4yLzKw": {
+          "type": "reel",
+          "settings": {
+            "video_url": "https://cdn.shopify.com/videos/c/o/v/46280ee1acae4aa6951bfeb1bf111ee7.mp4",
+            "product_title": "Honey and Shea",
+            "product_price": "249.00",
+            "product_link": "https://www.honeyhut.in/collections/all?page=2"
+          }
+        },
+        "reel_EwGRQy": {
+          "type": "reel",
+          "settings": {
+            "video_url": "https://cdn.shopify.com/videos/c/o/v/cd10ed0bb3f14da5951588edb7e8648a.mp4",
+            "product_title": "Honey Ginger Tea",
+            "product_price": "349.00",
+            "product_link": "shopify://products/honey-ginger-tea"
+          }
+        },
+        "reel_H3qTne": {
+          "type": "reel",
+          "settings": {
+            "video_url": "https://cdn.shopify.com/videos/c/o/v/562ae879819e41e0a355b70a477934aa.mp4",
+            "product_title": "Honey Orange Tea",
+            "product_price": "349.00",
+            "product_link": "shopify://products/honey-orange-tea"
+          }
+        },
+        "reel_4ewRW3": {
+          "type": "reel",
+          "settings": {
+            "video_url": "https://cdn.shopify.com/videos/c/o/v/1d515f562ca24c83bd17c98e4490d948.mp4",
+            "product_title": "SPF50 Sunscreen",
+            "product_price": "650.00",
+            "product_link": "https://www.honeyhut.in/products/spf-sunscreen"
+          }
+        }
+      },
+      "block_order": [
+        "reel_BDzFEL",
+        "reel_8BFND3",
+        "reel_YCHk7y",
+        "reel_4DxQG8",
+        "reel_3dLhKk",
+        "reel_ibCjr4",
+        "reel_HgGd7A",
+        "reel_P3rYpk",
+        "reel_UEgjAi",
+        "reel_4yLzKw",
+        "reel_EwGRQy",
+        "reel_H3qTne",
+        "reel_4ewRW3"
+      ],
+      "custom_css": [
+        "p {font-weight: 500; letter-spacing: 4px; text-transform: uppercase; color: red; font-size: 14px;}",
+        ".swiper-container-horizontal > .swiper-pagination-bullets,.swiper-pagination-custom,.swiper-pagination-fraction {display: none;}"
+      ],
+      "name": "Reels Carousel",
+      "settings": {
+        "main_heading": "",
+        "sub_heading": "Explore Our Prodcuts",
+        "section_width": 1400,
+        "margin_top": 30,
+        "margin_bottom": 20,
+        "padding_top": 0,
+        "padding_bottom": 20,
+        "desktop_view": 5,
+        "tablet_view": 2,
+        "mobile_view": 2
+      }
+    },
+    "product_list_GVC4Mw": {
+      "type": "product-list",
+      "custom_css": [
+        "h2 {font-family: Fraunces, system-ui;}"
+      ],
+      "settings": {
+        "animation": "",
+        "device_visibility": "desktop",
+        "setwidth": "container-fluid",
+        "bgsection": "#fffef8",
+        "countdown_header": "",
+        "title_top": "",
+        "title": "Trending now",
+        "des": "",
+        "button_bottom": "Explore more",
+        "link_button_bottom": "shopify://collections/best-selling-products",
+        "align-heading": "left",
+        "collection": "best-selling-products",
+        "arrows": true,
+        "draggable": true,
+        "dots": false,
+        "infinite": true,
+        "border_content": false,
+        "rows": "1",
+        "style_section": "style_1",
+        "limit": 20,
+        "show": 4,
+        "paddingsection": "0px 0px 0px 0px",
+        "paddingmobile": "40px 0px 40px 0px",
+        "marginsection": "30px 0px 30px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    },
+    "custom_html_two_column_6NMXTJ": {
+      "type": "custom-html-two-column",
+      "custom_css": [
+        "p {padding-top: 30px !important; font-weight: 500; font-size: 14px !important; letter-spacing: 2px; text-transform: uppercase; color: red;}"
+      ],
+      "name": "Custom Section",
+      "settings": {
+        "subheading": "Quality You Can Trust, Harvested Responsibly",
+        "heading": "Why Choose Us",
+        "custom_html": "<!-- Item 1 -->\n<div style=\"display:flex;gap:14px;align-items:flex-start;padding:14px 6px;border-radius:6px;text-align:left;\">\n  <div style=\"flex:0 0 58px;display:flex;align-items:center;justify-content:center;\">\n    <div style=\"width:58px;height:58px;border-radius:10%;background:#F3C244;display:flex;align-items:center;justify-content:center;box-shadow:inset 0 -4px 0 rgba(0,0,0,0.08)\">\n      <span style=\"font-weight:700;font-size:35px;color:#fff;\">🌿</span>\n    </div>\n  </div>\n  <div style=\"flex:1;text-align:left;\">\n    <div style=\"font-weight:700;font-size:16px;color:#2b2b2b;margin-bottom:6px;text-align:left;\">Responsibly &amp; ethically sourced honey.</div>\n  </div>\n</div>\n\n<!-- Divider -->\n<div style=\"height:1px;background:rgba(0,0,0,0.05);margin:6px 0 6px 6px;border-radius:2px;\"></div>\n\n<!-- Item 2 -->\n<div style=\"display:flex;gap:14px;align-items:flex-start;padding:14px 6px;border-radius:6px;text-align:left;\">\n  <div style=\"flex:0 0 58px;display:flex;align-items:center;justify-content:center;\">\n    <div style=\"width:58px;height:58px;border-radius:10%;background:#F3C244;display:flex;align-items:center;justify-content:center;box-shadow:inset 0 -4px 0 rgba(0,0,0,0.08)\">\n      <span style=\"font-weight:700;font-size:35px;color:#fff;\">🍯</span>\n    </div>\n  </div>\n  <div style=\"flex:1;text-align:left;\">\n    <div style=\"font-weight:700;font-size:16px;color:#2b2b2b;margin-bottom:6px;text-align:left;\">Minimally processed to retain natural integrity.</div>\n    \n  </div>\n</div>\n\n<div style=\"height:1px;background:rgba(0,0,0,0.05);margin:6px 0 6px 6px;border-radius:2px;\"></div>\n\n<!-- Item 3 -->\n<div style=\"display:flex;gap:14px;align-items:flex-start;padding:14px 6px;border-radius:6px;text-align:left;\">\n  <div style=\"flex:0 0 58px;display:flex;align-items:center;justify-content:center;\">\n    <div style=\"width:58px;height:58px;border-radius:10%;background:#F3C244;display:flex;align-items:center;justify-content:center;box-shadow:inset 0 -4px 0 rgba(0,0,0,0.08)\">\n      <span style=\"font-weight:700;font-size:35px;color:#fff;\">🛡️</span>\n    </div>\n  </div>\n  <div style=\"flex:1;text-align:left;\">\n    <div style=\"font-weight:700;font-size:16px;color:#2b2b2b;margin-bottom:6px;text-align:left;\">Batch -tested for purity and quality.</div>\n  </div>\n</div>\n\n<!-- Item 2 -->\n<div style=\"display:flex;gap:14px;align-items:flex-start;padding:14px 6px;border-radius:6px;text-align:left;\">\n  <div style=\"flex:0 0 58px;display:flex;align-items:center;justify-content:center;\">\n    <div style=\"width:58px;height:58px;border-radius:10%;background:#F3C244;display:flex;align-items:center;justify-content:center;box-shadow:inset 0 -4px 0 rgba(0,0,0,0.08)\">\n      <span style=\"font-weight:700;font-size:35px;color:#fff;\">🚫</span>\n    </div>\n  </div>\n  <div style=\"flex:1;text-align:left;\">\n    <div style=\"font-weight:700;font-size:16px;color:#2b2b2b;margin-bottom:6px;text-align:left;\">No added sugar, no artificial additives.</div>\n  </div>\n</div>\n\n<div style=\"height:1px;background:rgba(0,0,0,0.05);margin:6px 0 6px 6px;border-radius:2px;\"></div>",
+        "bg_size": "cover",
+        "bg_position": "center center",
+        "bg_size_mobile": "cover",
+        "bg_position_mobile": "center center",
+        "padding_top_desktop": 40,
+        "padding_bottom_desktop": 40,
+        "padding_left_desktop": 250,
+        "padding_right_desktop": 20,
+        "margin_top_desktop": 0,
+        "margin_bottom_desktop": 0,
+        "padding_top_mobile": 5,
+        "padding_bottom_mobile": 5,
+        "padding_left_mobile": 15,
+        "padding_right_mobile": 15,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "min_height": 700,
+        "min_height_mobile": 400,
+        "device_visibility": "mobile"
+      }
+    },
+    "product_grid_two_column_AmCbdQ": {
+      "type": "product-grid-two-column",
+      "blocks": {
+        "quote_bbHJL7": {
+          "type": "quote",
+          "settings": {
+            "avatar": "shopify://shop_images/bee-natural-body-lotion6_14_11zon.webp",
+            "title": "Hydrating Body Lotion",
+            "author": "Pamper your skin with the luxurious Bee Natural Hydrating Body Lotion,",
+            "info": "JUST LAUNCHED",
+            "quote": "",
+            "badge_images": "shopify://shop_images/Frame_288.png",
+            "badge_images1": "shopify://shop_images/Frame_288_1.png",
+            "button_label": "₹ 570.00",
+            "button_link": "shopify://products/hydrating-body-lotion"
+          }
+        },
+        "quote_f6b7G7": {
+          "type": "quote",
+          "settings": {
+            "avatar": "shopify://shop_images/bee-natural-sunscreen2.jpg",
+            "title": "SPF50 Sunscreen",
+            "author": "Experience the perfect blend of sun protection and skin nourishment with SPF50 Sunscreen.",
+            "info": "JUST LAUNCHED",
+            "quote": "",
+            "badge_images": "shopify://shop_images/Frame_288.png",
+            "badge_images1": "shopify://shop_images/Frame_288_1.png",
+            "button_label": "₹ 650.00",
+            "button_link": "shopify://products/spf-sunscreen"
+          }
+        },
+        "quote_tKzwRi": {
+          "type": "quote",
+          "settings": {
+            "avatar": "shopify://shop_images/bee-natural-face-serum3_11_11zon.webp",
+            "title": "Barrier Repair Face Cream",
+            "author": "Bee Natural's Barrier Repair Face Serum, a powerhouse blend",
+            "info": "JUST LAUNCHED",
+            "quote": "",
+            "badge_images": "shopify://shop_images/Frame_288.png",
+            "badge_images1": "shopify://shop_images/Frame_288_1.png",
+            "button_label": "₹ 600.00",
+            "button_link": "shopify://products/barrier-repair-face-serum"
+          }
+        }
+      },
+      "block_order": [
+        "quote_bbHJL7",
+        "quote_f6b7G7",
+        "quote_tKzwRi"
+      ],
+      "settings": {
+        "animation": "",
+        "setwidth": "container-fluid",
+        "bgsection": "#fff1c6",
+        "title_top": "",
+        "title": "",
+        "des": "",
+        "align-heading": "center",
+        "aligntext": "text-left",
+        "style": "style-1",
+        "color_rate": "#f1f1f1",
+        "color_rated": "#000000",
+        "size_text": "txt-body",
+        "bg_item": "#ffffff",
+        "widthcolumn": 100,
+        "enable_padding_inner": true,
+        "show": 1,
+        "arrows": true,
+        "draggable": false,
+        "dots": false,
+        "infinite": true,
+        "paddingsection": "0px 0px 40px 0px",
+        "paddingmobile": "60px 0px 60px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px",
+        "device_visibility": "mobile"
+      }
+    },
+    "product_grid_two_column_iCqVEH": {
+      "type": "product-grid-two-column",
+      "blocks": {
+        "quote_JzCq8R": {
+          "type": "quote",
+          "settings": {
+            "avatar": "shopify://shop_images/bee-natural-body-lotion6_14_11zon.webp",
+            "title": "Hydrating Body Lotion",
+            "author": "Pamper your skin with the luxurious Bee Natural Hydrating Body Lotion,",
+            "info": "JUST LAUNCHED",
+            "quote": "crafted to provide deep nourishment and moisture for soft, glowing skin.  Infused with a blend of natural ingredients like acacia honey, beeswax, coconut oil, shea butter, and propolis, this body lotion is designed to restore hydration, promote skin elasticity, and protect the skin’s moisture barrier.",
+            "badge_images": "shopify://shop_images/Frame_288.png",
+            "badge_images1": "shopify://shop_images/Frame_288_1.png",
+            "button_label": "₹ 570.00",
+            "button_link": "shopify://products/hydrating-body-lotion"
+          }
+        },
+        "quote_T9i9bL": {
+          "type": "quote",
+          "settings": {
+            "avatar": "shopify://shop_images/bee-natural-sunscreen2.jpg",
+            "title": "SPF50 Sunscreen",
+            "author": "Experience the perfect blend of sun protection and skin nourishment with SPF50 Sunscreen.",
+            "info": "JUST LAUNCHED",
+            "quote": "This luxurious, broad-spectrum sunscreen shields your skin from harmful UVA and UVB rays, helping to prevent sunburn, premature aging, and environmental damage.",
+            "badge_images": "shopify://shop_images/Frame_288.png",
+            "badge_images1": "shopify://shop_images/Frame_288_1.png",
+            "button_label": "₹ 650.00",
+            "button_link": "shopify://products/spf-sunscreen"
+          }
+        },
+        "quote_KrJQcL": {
+          "type": "quote",
+          "settings": {
+            "avatar": "shopify://shop_images/bee-natural-face-serum3_11_11zon.webp",
+            "title": "Barrier Repair Face Cream",
+            "author": "Bee Natural's Barrier Repair Face Serum, a powerhouse blend",
+            "info": "JUST LAUNCHED",
+            "quote": "designed to nourish and strengthen your skin's natural barrier. Infused with the goodness of propolis, niacinamide, and vitamin E, this lightweight serum offers deep hydration, helping to soothe irritated skin, even out complexion, and protect against environmental stressors.",
+            "badge_images": "shopify://shop_images/Frame_288.png",
+            "badge_images1": "shopify://shop_images/Frame_288_1.png",
+            "button_label": "₹ 600.00",
+            "button_link": "shopify://products/barrier-repair-face-serum"
+          }
+        }
+      },
+      "block_order": [
+        "quote_JzCq8R",
+        "quote_T9i9bL",
+        "quote_KrJQcL"
+      ],
+      "disabled": true,
+      "settings": {
+        "animation": "",
+        "setwidth": "container-fluid",
+        "bgsection": "#fff1c6",
+        "title_top": "",
+        "title": "",
+        "des": "",
+        "align-heading": "center",
+        "aligntext": "text-left",
+        "style": "style-1",
+        "color_rate": "#f1f1f1",
+        "color_rated": "#000000",
+        "size_text": "txt-body",
+        "bg_item": "#ffffff",
+        "widthcolumn": 100,
+        "enable_padding_inner": true,
+        "show": 1,
+        "arrows": true,
+        "draggable": false,
+        "dots": false,
+        "infinite": true,
+        "paddingsection": "0px 0px 40px 0px",
+        "paddingmobile": "60px 0px 60px 0px",
+        "marginsection": "30px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px",
+        "device_visibility": "desktop"
+      }
+    },
+    "3fbc3961-b3b3-483b-9070-76e53c90c3c9": {
+      "type": "brand-carousel",
+      "blocks": {
+        "a6dca320-02e9-4453-9d5b-1edd1006e1f0": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/Frame_239.png",
+            "link": ""
+          }
+        },
+        "eb43ad1c-7f8a-49e5-9a5a-9a6ee0b212a3": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/Frame_238.png",
+            "link": ""
+          }
+        },
+        "1ea584b4-c319-4a6f-ac76-df5b20cc80b9": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/Frame_237.png",
+            "link": ""
+          }
+        },
+        "12972bcd-e97c-4feb-9a5f-a42b84555444": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/Frame_240.png",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "a6dca320-02e9-4453-9d5b-1edd1006e1f0",
+        "eb43ad1c-7f8a-49e5-9a5a-9a6ee0b212a3",
+        "1ea584b4-c319-4a6f-ac76-df5b20cc80b9",
+        "12972bcd-e97c-4feb-9a5f-a42b84555444"
+      ],
+      "custom_css": [
+        "h2 {margin-bottom: 15px !important; font-family: Fraunces, system-ui; text-align: center;}"
+      ],
+      "settings": {
+        "animation": "",
+        "setwidth": "container-fluid",
+        "bgsection": "#f3c244",
+        "title_top": "Nature's Gift, Unprocessed Goodness",
+        "title": "The Journey of Purity",
+        "des": "",
+        "align-heading": "center",
+        "grayscale": false,
+        "arrows": false,
+        "draggable": true,
+        "dots": false,
+        "infinite": true,
+        "width_image": 100,
+        "slidestoshow": 5,
+        "slidescroll": 1,
+        "pd_items": 2,
+        "rows": "1",
+        "paddingsection": "20px 0px 20px 0px",
+        "paddingmobile": "50px 0px 50px 0px",
+        "marginsection": "40px 0px 0px 0px",
+        "marginmobile": "30px 0px 0px 0px"
+      }
+    },
+    "featured_collections_3_tMk4W9": {
+      "type": "featured-collections-3",
+      "blocks": {
+        "collection_8k7h9g": {
+          "type": "collection",
+          "settings": {
+            "collection": "acacia-honey",
+            "image": "shopify://shop_images/image_9.png"
+          }
+        },
+        "collection_JJ6axp": {
+          "type": "collection",
+          "settings": {
+            "collection": "bee-pollen",
+            "image": "shopify://shop_images/image_5.png"
+          }
+        },
+        "collection_DLiYWp": {
+          "type": "collection",
+          "settings": {
+            "collection": "skincare",
+            "image": "shopify://shop_images/image_7.png"
+          }
+        },
+        "collection_iQcMKa": {
+          "type": "collection",
+          "settings": {
+            "collection": "tea",
+            "image": "shopify://shop_images/image_8.png"
+          }
+        },
+        "collection_H3JEcG": {
+          "type": "collection",
+          "settings": {
+            "collection": "merch",
+            "image": "shopify://shop_images/image_39.png"
+          }
+        }
+      },
+      "block_order": [
+        "collection_8k7h9g",
+        "collection_JJ6axp",
+        "collection_DLiYWp",
+        "collection_iQcMKa",
+        "collection_H3JEcG"
+      ],
+      "custom_css": [
+        "h2 {font-family: Fraunces, system-ui;}"
+      ],
+      "settings": {
+        "animation": "",
+        "setwidth": "container-fluid",
+        "bgsection": "#ffffff",
+        "title_top": "",
+        "title": "Our Collections",
+        "des": "",
+        "button_bottom": "Shop All",
+        "link_button_bottom": "",
+        "align-heading": "center",
+        "stylecollection": "nameanditem",
+        "size_image_col": "auto",
+        "color": "#000000",
+        "bg_overlay": "#222222",
+        "enable_gradient": false,
+        "opacity_overlay": 0,
+        "size_title": "h4",
+        "button_link": "",
+        "button": "",
+        "perviewDesktop": 5,
+        "spaceBetween": 20,
+        "nowrap": true,
+        "arrows": false,
+        "scrollbar": false,
+        "paddingsection": "30px 0px 10px 0px",
+        "paddingmobile": "30px 0px 20px 0px",
+        "marginsection": "10px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    },
+    "buy_now_product_slider_jW6dnB": {
+      "type": "buy-now-product-slider",
+      "blocks": {
+        "slider_tpL3TV": {
+          "type": "Slider",
+          "settings": {
+            "avatar": "shopify://shop_images/Acacia-Honey-2-removebg-preview.webp",
+            "title": "Acacia Honey",
+            "author": "Save Big with Flat 10% OFF   Apply Code HH10",
+            "regular_price": "Rs. 1,150.00",
+            "sale_price": "",
+            "button_label": "Shop now",
+            "button_link": "shopify://products/acacia-honey"
+          }
+        },
+        "slider_CzYDhR": {
+          "type": "Slider",
+          "settings": {
+            "avatar": "shopify://shop_images/Acacia-Honey-2-removebg-preview_2_3_11zon.webp",
+            "title": "ACACIA HONEY",
+            "author": "Top Selling Acacia Honey – Tried, Trusted, Loved",
+            "regular_price": "₹1,150",
+            "sale_price": "",
+            "button_label": "Shop Now",
+            "button_link": "shopify://products/acacia-honey"
+          }
+        }
+      },
+      "block_order": [
+        "slider_tpL3TV",
+        "slider_CzYDhR"
+      ],
+      "settings": {
+        "animation": "",
+        "setwidth": "container-fluid",
+        "bgsection": "#fffef8",
+        "title_top": "",
+        "title": "",
+        "des": "",
+        "align-heading": "center",
+        "aligntext": "text-left",
+        "size_text": "txt-body",
+        "bg_item": "#ffffff",
+        "widthcolumn": 100,
+        "enable_padding_inner": true,
+        "show": 1,
+        "arrows": false,
+        "draggable": true,
+        "dots": false,
+        "infinite": true,
+        "paddingsection": "0px 0px -0px 0px",
+        "paddingmobile": "0px 0px 0px 0px",
+        "marginsection": "-10px 0px -20px 0px",
+        "marginmobile": "0px 0px 0px 0px",
+        "device_visibility": "desktop"
+      }
+    },
+    "apps_XnDykR": {
+      "type": "apps",
+      "blocks": {
+        "instafeed_app_block_hd7TNB": {
+          "type": "shopify://apps/instafeed/blocks/app-block/c447db20-095d-4a10-9725-b5977662c9d5",
+          "settings": {
+            "title": "Our Post",
+            "title_color": "",
+            "title_size_v2": 0,
+            "alignment": "left",
+            "instafeed_margin_top": 0,
+            "instafeed_margin_bottom": 0,
+            "instafeed_margin_sides": 0,
+            "show_instagram_link": false,
+            "link_alignment": "left",
+            "link_color": "#000000",
+            "background_color": "",
+            "feed_id": "",
+            "html_area": ""
+          }
+        }
+      },
+      "block_order": [
+        "instafeed_app_block_hd7TNB"
+      ],
+      "settings": {
+        "animation": "",
+        "paddingsection": "30px 0px 30px 0px",
+        "paddingmobile": "00px 0px 20px 0px",
+        "marginsection": "0px 50px 0px 50px",
+        "marginmobile": "0px 0px 0px 0px",
+        "bgsection": "#ffffff"
+      }
+    },
+    "banner_singer_two_text_wA7QXN": {
+      "type": "banner-singer-two-text",
+      "settings": {
+        "animation": "",
+        "setwidth": "container-fluid",
+        "paddingsection": "100px 0px 100px 0px",
+        "paddingmobile": "60px 0px 60px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px",
+        "zindex": "0",
+        "bgsection": "#ffffff",
+        "bg_section": "shopify://shop_images/image_8.webp",
+        "image": "shopify://shop_images/image_22_25b85484-392e-4929-a403-7d5771e5fce9.png",
+        "banner_title": "Our Story",
+        "color_title": "#361214",
+        "des_banner": "It started with a Bee!",
+        "color_des": "#977155",
+        "banner_title2": "First Flagship Store - Shimla",
+        "color_title2": "#ffa101",
+        "des_banner2": "Started our journey to redefine everything with our first flagship cafe in the winter wonderland of Shimla.",
+        "color_des2": "#361214",
+        "text_link": "Our story",
+        "link": "shopify://pages/about-us",
+        "color_link": "#98783a",
+        "color_btn": "#000000",
+        "border_btn": "#000000",
+        "bg_btn": "rgba(0,0,0,0)",
+        "text_align": "left",
+        "item_align": "center"
+      }
+    },
+    "carousel_custom_UbWpzt": {
+      "type": "carousel-custom",
+      "blocks": {
+        "slide_tMTcXt": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/trust_badges_5_900x_04a98eae-64c1-4341-a77b-333be6fb75a9.webp",
+            "heading": "",
+            "text": "",
+            "btn_text": "",
+            "btn_link": ""
+          }
+        },
+        "slide_6HmkpX": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/trust_badges_1.png",
+            "heading": "",
+            "text": "",
+            "btn_text": "",
+            "btn_link": ""
+          }
+        },
+        "slide_4jrm4J": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/trust_badges_2.png",
+            "heading": "",
+            "text": "",
+            "btn_text": "",
+            "btn_link": ""
+          }
+        },
+        "slide_rwmxiX": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/trust_badges_3_copy.png",
+            "heading": "",
+            "text": "",
+            "btn_text": "",
+            "btn_link": ""
+          }
+        },
+        "slide_8bRkM6": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/trust_badges_4_900x_0f9627dc-bc72-4f71-adda-008e6944581c.webp",
+            "heading": "",
+            "text": "",
+            "btn_text": "",
+            "btn_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_tMTcXt",
+        "slide_6HmkpX",
+        "slide_4jrm4J",
+        "slide_rwmxiX",
+        "slide_8bRkM6"
+      ],
+      "custom_css": [
+        "h2 {font-family: Fraunces, system-ui;}",
+        ".marquee-section {background: #f3c244 !important;}",
+        ".marquee-card {width: 220px !important; height: 240px !important;}",
+        ".marquee-card img {height: 240px !important; width: 100% !important; object-fit: cover !important; border-radius: 12px !important;}",
+        "@media (max-width: 767px) {.marquee-card {width: 110px !important; height: 130px !important; } .marquee-card {padding: 10px; }}"
+      ],
+      "name": "Custom Carousel Pro",
+      "settings": {
+        "heading": "Our Promise: Purity and Quality",
+        "subheading": "Quality in Every Drop",
+        "section_bg": "#f3c244",
+        "card_bg": "#f3c244",
+        "heading_size": 32,
+        "subheading_size": 16,
+        "text_size": 15,
+        "button_size": 15,
+        "card_padding": 25,
+        "card_gap": 2,
+        "card_border_width": 0,
+        "card_border_color": "rgba(0,0,0,0)",
+        "card_border_radius": 0,
+        "card_shadow": "",
+        "speed": 20,
+        "section_margin_top": 0,
+        "section_margin_bottom": 0,
+        "section_padding_top": 40,
+        "section_padding_bottom": 0,
+        "device_visibility": "all"
+      }
+    },
+    "quotes_square_bcYddA": {
+      "type": "quotes-square",
+      "blocks": {
+        "quote_PfAXEn": {
+          "type": "quote",
+          "settings": {
+            "author": "Priya Chaudhary",
+            "info": "Natural honey for daily use",
+            "rate": 5,
+            "quote": "I have been using acacia honey for the past month and love the aroma and texture of it. It comes in handy with everything and is slowly becoming my replacement for sugar."
+          }
+        },
+        "quote_ATfTHR": {
+          "type": "quote",
+          "settings": {
+            "author": "Priyanka Kumari",
+            "info": "Best honey",
+            "rate": 5,
+            "quote": "I had this honey for the first tima at honey hut cafe in Rishikesh with other brownies and all. Since then my kids love this honey. It's best and really delicious."
+          }
+        },
+        "quote_3Ajy3D": {
+          "type": "quote",
+          "settings": {
+            "author": "Bharat Kumar",
+            "info": "This honey has become part of my lifestyle",
+            "rate": 5,
+            "quote": "Love how light and fragrant it is and I take 1 tspn daily with my protein smoothie after a workout. Honey hut is my go-to for purchasing honey."
+          }
+        },
+        "quote_xxPhWr": {
+          "type": "quote",
+          "settings": {
+            "author": "Rajat",
+            "info": "Best honey ever tried",
+            "rate": 5,
+            "quote": "this is the best alternative for sugar, definitely recommended."
+          }
+        },
+        "quote_thTL3B": {
+          "type": "quote",
+          "settings": {
+            "author": "Pinki Lohan",
+            "info": "Acacia honey 🍯",
+            "rate": 5,
+            "quote": "I have started using acacia honey in my daily cold coffee now and i don't miss the white sugar at all. It actually tastes better. Definitely going to buy the acacia honey again."
+          }
+        },
+        "quote_YtWiQ6": {
+          "type": "quote",
+          "settings": {
+            "author": "Priya Chaudhary",
+            "info": "Loved the Gift Box",
+            "rate": 5,
+            "quote": "Brought this for my friend and really liked all the honey variety. The herbal tea is my favourite and it pairs well with acacia honey. Highly recommended."
+          }
+        },
+        "quote_pFAPDf": {
+          "type": "quote",
+          "disabled": true,
+          "settings": {
+            "author": "Chinmay Parekh",
+            "info": "Best gift for Mom I have purchased",
+            "rate": 5,
+            "quote": "There's a certain magic that comes with discovering a product that not only delights your taste buds but also captivates your eyes. The Acacia Honey with its breathtaking packaging is one such discovery. It's not just honey; it's an experience that touches your senses on multiple levels with tremendous health advantages."
+          }
+        },
+        "quote_ytCbpF": {
+          "type": "quote",
+          "settings": {
+            "author": "Priyanka P",
+            "info": "Love these",
+            "rate": 5,
+            "quote": "Bought few for my friend who likes these and one for me. Very hydrating and much better than cosmetic brands lip balms. The hydrating effect lasts for hours. Only drawback is the black currant one I got doest taste that great, nothing too bothersome but I prefer the cranberry and strawberry. Love the quality overall."
+          }
+        },
+        "quote_Rj8qxF": {
+          "type": "quote",
+          "settings": {
+            "author": "Animessh",
+            "info": "a gentle scrub",
+            "rate": 5,
+            "quote": "Recently purchased this scrub from honey hut and i am liking the fragrance of it along with the ingredients. natural and pure, will buy again. can't wait to stock up on more handmade soaps from this brand,"
+          }
+        },
+        "quote_NRqgRx": {
+          "type": "quote",
+          "settings": {
+            "author": "Pinki Lohan",
+            "info": "Save the bees 🧡",
+            "rate": 5,
+            "quote": "Loved the vibrant colour of the hoodie, it’s so soft and cozy. Also love the fact that it is for a good cause \"Save the Bees\"."
+          }
+        }
+      },
+      "block_order": [
+        "quote_PfAXEn",
+        "quote_ATfTHR",
+        "quote_3Ajy3D",
+        "quote_xxPhWr",
+        "quote_thTL3B",
+        "quote_YtWiQ6",
+        "quote_pFAPDf",
+        "quote_ytCbpF",
+        "quote_Rj8qxF",
+        "quote_NRqgRx"
+      ],
+      "custom_css": [
+        ".customstyletemplate--23453714579771__quotes_square_bcYddA .quote-wrap .txt-body-60 {color: #361214; font-family: \"Fraunces\", serif !important; font-size: 22px !important; line-height: 25px;}"
+      ],
+      "settings": {
+        "animation": "",
+        "setwidth": "container-fluid",
+        "bgsection": "#fffef8",
+        "title_top": "",
+        "title": "See what our customers are saying",
+        "des": "",
+        "align-heading": "center",
+        "f_title": "",
+        "f_des": "dddd",
+        "f_bg": "#000000",
+        "f_color": "#ffffff",
+        "bg_item": "#ffffff",
+        "border_item": "#ffffff",
+        "color_item": "rgba(0,0,0,0)",
+        "color_rate": "#f1f1f1",
+        "color_rated": "#000000",
+        "aligntext": "text-left",
+        "size_text": "txt-body",
+        "show": 4,
+        "arrows": true,
+        "draggable": true,
+        "dots": false,
+        "infinite": true,
+        "paddingsection": "30px 0px 0px 0px",
+        "paddingmobile": "30px 0px 10px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    },
+    "faq_accordion_iYFkmb": {
+      "type": "faq-accordion",
+      "blocks": {
+        "faq_bGyCCz": {
+          "type": "faq",
+          "settings": {
+            "faq_title": "What is Honey Hut known for?",
+            "faq_des": "<p>Honey Hut is known for offering honey-based wellness products, raw honey varieties, skincare, handmade soaps, teas, and gift boxes. </p>"
+          }
+        },
+        "faq_4nWWgw": {
+          "type": "faq",
+          "settings": {
+            "faq_title": "Does Honey Hut offer pure and natural honey?",
+            "faq_des": "<p>Honey Hut focuses on minimally processed honey products sourced from natural floral origins.</p>"
+          }
+        },
+        "faq_QkwcGR": {
+          "type": "faq",
+          "settings": {
+            "faq_title": "Can I order Honey Hut products online?",
+            "faq_des": "<p>Yes, Honey Hut products can be purchased directly through their official website honeyhut.in</p>"
+          }
+        },
+        "faq_thnajJ": {
+          "type": "faq",
+          "settings": {
+            "faq_title": "Does Honey Hut offer gifting options?",
+            "faq_des": "<p>Yes, Honey Hut offers wellness gift boxes, honey combos, and festive gifting collections.</p>"
+          }
+        },
+        "faq_jy6yBb": {
+          "type": "faq",
+          "settings": {
+            "faq_title": "What types of products are available at Honey Hut?",
+            "faq_des": "<p>Honey Hut offers honey varieties, teas, lip balms, skincare products, handmade soaps, bee pollen, beeswax candles, and wellness hampers.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq_bGyCCz",
+        "faq_4nWWgw",
+        "faq_QkwcGR",
+        "faq_thnajJ",
+        "faq_jy6yBb"
+      ],
+      "name": "Faqs Accordion",
+      "settings": {
+        "animation": "",
+        "setwidth": "container-fluid",
+        "bgsection": "#ffffff",
+        "e_size": "auto",
+        "e_repeat": "no-repeat",
+        "e_pos": "center center",
+        "title_top": "",
+        "title": "FAQ",
+        "des": "",
+        "align-heading": "center",
+        "title_size": "h4",
+        "e_first_open": true,
+        "e_reverse": true,
+        "e_small": true,
+        "left_html": "",
+        "e_right": false,
+        "paddingsection": "0px 0px 0px 0px",
+        "paddingmobile": "10px 0px 0px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    }
+  },
+  "order": [
+    "slider_new_Yw8KtL",
+    "93c72a6c-f37d-432e-8104-d1f2a08adc05",
+    "product_list_swiper_bqaiJM",
+    "cafe_slider_6nWWRr",
+    "image_with_text_Vj4bRw",
+    "image_with_text_rcCPEj",
+    "carousel_custom_kfQCyy",
+    "reels_style_carousel_gbLyea",
+    "product_list_GVC4Mw",
+    "custom_html_two_column_6NMXTJ",
+    "product_grid_two_column_AmCbdQ",
+    "product_grid_two_column_iCqVEH",
+    "3fbc3961-b3b3-483b-9070-76e53c90c3c9",
+    "featured_collections_3_tMk4W9",
+    "buy_now_product_slider_jW6dnB",
+    "apps_XnDykR",
+    "banner_singer_two_text_wA7QXN",
+    "carousel_custom_UbWpzt",
+    "quotes_square_bcYddA",
+    "faq_accordion_iYFkmb"
+  ]
+}

@@ -1,0 +1,29 @@
+{%- liquid
+  assign gallery_image = image.preview_image | default: image
+  assign image_loading = 'lazy'
+  assign image_priority = 'auto'
+  if gallery_image.src == featured_image.src
+    assign image_loading = 'eager'
+    assign image_priority = 'high'
+  endif
+-%}
+{%- capture gallery_image_markup -%}
+{{- gallery_image | image_url: width: 1440 | image_tag:
+  widths: '180, 240, 360, 480, 720, 960, 1200, 1440',
+  sizes: '(min-width: 1200px) 600px, (min-width: 768px) 50vw, calc(100vw - 40px)',
+  loading: image_loading,
+  fetchpriority: image_priority,
+  class: 'product-gallery-image',
+  itemprop: 'thumbnail'
+-}}
+{%- endcapture -%}
+{%- if defer_slide and image_loading == 'lazy' -%}
+  {{- gallery_image_markup
+    | replace: ' src=', ' data-gallery-src='
+    | replace: ' srcset=', ' data-gallery-srcset='
+    | replace: '<img ', '<img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" '
+  -}}
+  <noscript>{{ gallery_image_markup }}</noscript>
+{%- else -%}
+  {{- gallery_image_markup -}}
+{%- endif -%}

@@ -1,0 +1,398 @@
+<div class="custom-contact-section">
+  <div class="custom-contact-container">
+
+    {% if section.settings.heading != blank %}
+      <h2>{{ section.settings.heading }}</h2>
+    {% endif %}
+
+    {% if section.settings.subheading != blank %}
+      <p class="custom-contact-subheading">
+        {{ section.settings.subheading }}
+      </p>
+    {% endif %}
+
+    {% form 'contact', id: 'FranchiseEnquiryForm' %}
+
+      {% if form.posted_successfully? %}
+        <div class="custom-form-success">
+          Thank you! Your franchise enquiry has been submitted successfully.
+        </div>
+      {% endif %}
+
+      {% if form.errors %}
+        <div class="custom-form-error">
+          {{ form.errors | default_errors }}
+        </div>
+      {% endif %}
+
+      <div class="custom-form-row">
+      <!-- 1. Full Name -->
+      <div class="custom-form-field">
+        <label for="FranchiseName">Full Name *</label>
+        <input
+          type="text"
+          id="FranchiseName"
+          name="contact[name]"
+          placeholder="Enter your full name"
+          required
+        >
+      </div>
+
+      <!-- 2. Mobile Number -->
+      <div class="custom-form-field">
+        <label for="FranchisePhone">Mobile Number *</label>
+        <input
+          type="tel"
+          id="FranchisePhone"
+          name="contact[Mobile Number]"
+          placeholder="Enter your mobile number"
+          required
+          pattern="[0-9+\-\s()]{10,}"
+        >
+      </div>
+
+      </div>
+
+      <div class="custom-form-row">
+      <!-- 3. Email Address -->
+      <div class="custom-form-field">
+        <label for="FranchiseEmail">Email Address *</label>
+        <input
+          type="email"
+          id="FranchiseEmail"
+          name="contact[email]"
+          placeholder="Enter your email address"
+          required
+        >
+      </div>
+
+      <!-- 4. City / Location -->
+      <div class="custom-form-field">
+        <label for="FranchiseCity">City / Location *</label>
+        <input
+          type="text"
+          id="FranchiseCity"
+          name="contact[City / Location]"
+          placeholder="Enter your city or location"
+          required
+        >
+      </div>
+
+      </div>
+
+      <div class="custom-form-row">
+      <!-- 5. Preferred Franchise Location -->
+      <div class="custom-form-field">
+        <label for="FranchiseLocation">
+          Preferred Franchise Location / Area *
+        </label>
+
+        <input
+          type="text"
+          id="FranchiseLocation"
+          name="contact[Preferred Franchise Location / Area]"
+          placeholder="Example: Main Market, Mall, Highway, Commercial Area"
+          required
+        >
+      </div>
+
+      <!-- 6. Franchise Type -->
+      <div class="custom-form-field">
+        <label for="FranchiseType">Franchise Type *</label>
+
+        <select
+          id="FranchiseType"
+          name="contact[Franchise Type]"
+          required
+        >
+          <option value="">Select franchise type</option>
+          <option value="Café">Café</option>
+          <option value="Mini Cafe (10-12 seating)">Mini Cafe (10-12 seating)</option>
+          <option value="Kiosk">Kiosk</option>
+          <option value="Other">Other</option>
+        </select>
+      </div>
+
+      </div>
+
+      <!-- Franchise Type - Other -->
+      <div
+        class="custom-form-field"
+        id="FranchiseOtherWrapper"
+        style="display: none;"
+      >
+        <label for="FranchiseOther">
+          Please Specify Franchise Type *
+        </label>
+
+        <input
+          type="text"
+          id="FranchiseOther"
+          name="contact[Other Franchise Type]"
+          placeholder="Please specify"
+        >
+      </div>
+
+      <div class="custom-form-row">
+      <!-- 7. Available Investment Budget -->
+      <div class="custom-form-field">
+        <label for="InvestmentBudget">
+          Available Investment Budget *
+        </label>
+
+        <select
+          id="InvestmentBudget"
+          name="contact[Available Investment Budget]"
+          required
+        >
+          <option value="">Select your investment budget</option>
+          <option value="Below ₹5 Lakhs">Below ₹5 Lakhs</option>
+          <option value="₹5–10 Lakhs">₹5–10 Lakhs</option>
+          <option value="₹10–20 Lakhs">₹10–20 Lakhs</option>
+          <option value="₹20–30 Lakhs">₹20–30 Lakhs</option>
+          <option value="₹30 Lakhs+">₹30 Lakhs+</option>
+        </select>
+      </div>
+
+      <!-- 8. Property / Space Status -->
+      <div class="custom-form-field">
+        <label for="PropertyStatus">
+          Property / Space Status *
+        </label>
+
+        <select
+          id="PropertyStatus"
+          name="contact[Property / Space Status]"
+          required
+        >
+          <option value="">Select property status</option>
+          <option value="Own Property">Own Property</option>
+          <option value="Rented Property">Rented Property</option>
+          <option value="Property Already Finalized">
+            Property Already Finalized
+          </option>
+          <option value="Currently Searching for Property">
+            Currently Searching for Property
+          </option>
+          <option value="No Property Yet">
+            No Property Yet
+          </option>
+        </select>
+      </div>
+
+      </div>
+
+      <!-- 9. Business Experience -->
+      <div class="custom-form-field">
+        <label for="BusinessExperience">
+          Business Experience *
+        </label>
+
+        <select
+          id="BusinessExperience"
+          name="contact[Business Experience]"
+          required
+        >
+          <option value="">Select your business experience</option>
+          <option value="No Business Experience">
+            No Business Experience
+          </option>
+          <option value="Food & Beverage">
+            Food & Beverage
+          </option>
+          <option value="Retail">
+            Retail
+          </option>
+          <option value="Franchise Business">
+            Franchise Business
+          </option>
+          <option value="E-commerce">
+            E-commerce
+          </option>
+          <option value="Other">
+            Other
+          </option>
+        </select>
+      </div>
+
+      <!-- 10. Why Franchise -->
+      <div class="custom-form-field">
+        <label for="FranchiseReason">
+          Why do you want to take our Franchise? *
+        </label>
+
+        <textarea
+          id="FranchiseReason"
+          name="contact[Why do you want to take our Franchise]"
+          rows="6"
+          placeholder="Please tell us why you are interested in our franchise."
+          required
+        ></textarea>
+      </div>
+
+      <button
+        type="submit"
+        class="custom-contact-submit"
+      >
+        Submit Franchise Enquiry
+      </button>
+
+    {% endform %}
+
+  </div>
+</div>
+
+
+<style>
+
+.custom-contact-section {
+  width: 100%;
+  padding: 60px 20px;
+}
+
+.custom-contact-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.custom-contact-container h2 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.custom-contact-subheading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.custom-form-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.custom-form-field {
+  margin-bottom: 20px;
+}
+
+.custom-form-field label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.custom-form-field input,
+.custom-form-field select,
+.custom-form-field textarea {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid #d5d5d5;
+  border-radius: 5px;
+  font-size: 15px;
+  box-sizing: border-box;
+  background: #fff;
+}
+
+.custom-form-field input:focus,
+.custom-form-field select:focus,
+.custom-form-field textarea:focus {
+  outline: none;
+  border-color: #333;
+}
+
+.custom-form-field textarea {
+  resize: vertical;
+  min-height: 140px;
+}
+
+.custom-contact-submit {
+  display: block;
+  width: 100%;
+  padding: 15px 25px;
+  border: 0;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.custom-form-success {
+  padding: 15px;
+  margin-bottom: 25px;
+  border-radius: 5px;
+  text-align: center;
+  background: #e8f7e8;
+}
+
+.custom-form-error {
+  margin-bottom: 20px;
+}
+
+@media (max-width: 749px) {
+
+  .custom-contact-section {
+    padding: 40px 15px;
+  }
+
+  .custom-form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+}
+
+</style>
+
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+
+  const franchiseType = document.getElementById('FranchiseType');
+  const otherWrapper = document.getElementById('FranchiseOtherWrapper');
+  const otherInput = document.getElementById('FranchiseOther');
+
+  if (!franchiseType || !otherWrapper || !otherInput) {
+    return;
+  }
+
+  franchiseType.addEventListener('change', function () {
+
+    if (this.value === 'Other') {
+      otherWrapper.style.display = 'block';
+      otherInput.required = true;
+    } else {
+      otherWrapper.style.display = 'none';
+      otherInput.required = false;
+      otherInput.value = '';
+    }
+
+  });
+
+});
+</script>
+
+
+{% schema %}
+{
+  "name": "Franchise Enquiry Form",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Franchise Enquiry"
+    },
+    {
+      "type": "textarea",
+      "id": "subheading",
+      "label": "Subheading",
+      "default": "Interested in becoming our franchise partner? Fill out the form below and our team will contact you."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Franchise Enquiry Form"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,356 @@
+{%- liquid
+  assign bg_desktop_url = section.settings.bg_desktop | image_url: width: 2000
+  assign bg_mobile_url   = section.settings.bg_mobile   | image_url: width: 1000
+-%}
+
+<div id="section-{{ section.id }}" class="custom-html-section">
+  {%- if section.settings.subheading != blank -%}
+    <p class="subheading">{{ section.settings.subheading | escape }}</p>
+  {%- endif -%}
+
+  {%- if section.settings.heading != blank -%}
+    <h2 class="heading">{{ section.settings.heading | escape }}</h2>
+  {%- endif -%}
+
+  <div class="content-wrapper">
+    <div class="two-columns">
+      <div class="left-column">
+        {{ section.settings.custom_html }}
+      </div>
+      <div class="right-column">
+        <!-- Intentionally blank -->
+      </div>
+    </div>
+  </div>
+</div>
+
+{%- style -%}
+  {% if section.settings.device_visibility == 'mobile' %}
+    @media (min-width:768px){
+    #section-{{ section.id }}{
+    display:none !important;
+    }
+    }
+    {% endif %}
+
+    {% if section.settings.device_visibility == 'desktop' %}
+    @media (max-width:767px){
+    #section-{{ section.id }}{
+    display:none !important;
+    }
+  }
+  {% endif %}
+  #section-{{ section.id }} {
+    background-size: {{ section.settings.bg_size | default: 'cover' }};
+    background-position: {{ section.settings.bg_position | default: 'center center' }};
+    background-repeat: no-repeat;
+    background-image: url('{{ bg_desktop_url }}');
+
+    min-height: {{ section.settings.min_height | default: 400 }}px;
+  }
+
+  #section-{{ section.id }} .subheading {
+    text-align: center;
+    font-size: 1.1rem;
+    margin: 0 0 0.8rem;
+  }
+
+  #section-{{ section.id }} .heading {
+    text-align: center;
+    font-size: 2.5rem;
+    margin: 0 0 2rem;
+  }
+
+  #section-{{ section.id }} .content-wrapper {
+    --padding-left:   {{ section.settings.padding_left_desktop   | default: 20 }}px;
+    --padding-right:  {{ section.settings.padding_right_desktop  | default: 20 }}px;
+    --margin-top:     {{ section.settings.margin_top_desktop     | default: 0 }}px;
+    --margin-bottom:  {{ section.settings.margin_bottom_desktop  | default: 0 }}px;
+
+    padding-left:   var(--padding-left);
+    padding-right:  var(--padding-right);
+    margin-top:     var(--margin-top);
+    margin-bottom:  var(--margin-bottom);
+  }
+
+  #section-{{ section.id }} .two-columns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
+
+  #section-{{ section.id }} .left-column,
+  #section-{{ section.id }} .right-column {
+    flex: 1 1 100%;
+  }
+
+  @media (min-width: 768px) {
+    #section-{{ section.id }} {
+      background-image: url('{{ bg_desktop_url }}');
+    }
+
+    #section-{{ section.id }} .two-columns {
+      flex-wrap: nowrap;
+    }
+
+    #section-{{ section.id }} .left-column,
+    #section-{{ section.id }} .right-column {
+      flex: 1 1 50%;
+    }
+
+    #section-{{ section.id }} .content-wrapper {
+      --padding-top:    {{ section.settings.padding_top_desktop    | default: 40 }}px;
+      --padding-bottom: {{ section.settings.padding_bottom_desktop | default: 40 }}px;
+    }
+  }
+
+  @media (max-width: 767px) {
+    #section-{{ section.id }} {
+      background-image: url('{{ bg_mobile_url }}');
+      background-size: {{ section.settings.bg_size_mobile | default: section.settings.bg_size | default: 'cover' }};
+      background-position: {{ section.settings.bg_position_mobile | default: section.settings.bg_position | default: 'center center' }};
+    }
+
+    #section-{{ section.id }} .right-column {
+      display: none;
+    }
+
+    #section-{{ section.id }} {
+      min-height: {{ section.settings.min_height_mobile | default: section.settings.min_height | default: 300 }}px;
+    }
+
+    #section-{{ section.id }} .content-wrapper {
+      --padding-top:    {{ section.settings.padding_top_mobile    | default: 20 }}px;
+      --padding-bottom: {{ section.settings.padding_bottom_mobile | default: 20 }}px;
+      --padding-left:   {{ section.settings.padding_left_mobile   | default: 15 }}px;
+      --padding-right:  {{ section.settings.padding_right_mobile  | default: 15 }}px;
+      --margin-top:     {{ section.settings.margin_top_mobile     | default: 0 }}px;
+      --margin-bottom:  {{ section.settings.margin_bottom_mobile  | default: 0 }}px;
+    }
+  }
+{%- endstyle -%}
+
+{% schema %}
+{
+  "name": "Custom HTML Two Column",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "subheading",
+      "label": "Subheading",
+      "default": "Discover More"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Main Heading",
+      "default": "Custom Content Section"
+    },
+    {
+      "type": "html",
+      "id": "custom_html",
+      "label": "Custom HTML (Left Column)"
+    },
+    {
+      "type": "image_picker",
+      "id": "bg_desktop",
+      "label": "Desktop Background Image"
+    },
+    {
+      "type": "image_picker",
+      "id": "bg_mobile",
+      "label": "Mobile Background Image"
+    },
+
+    {
+      "type": "header",
+      "content": "Background Image Controls"
+    },
+    {
+      "type": "select",
+      "id": "bg_size",
+      "label": "Background Size (Desktop)",
+      "options": [
+        { "value": "cover", "label": "Cover (full area, may crop)" },
+        { "value": "contain", "label": "Contain (full image visible)" }
+      ],
+      "default": "cover"
+    },
+    {
+      "type": "select",
+      "id": "bg_position",
+      "label": "Background Position (Desktop)",
+      "options": [
+        { "value": "top left", "label": "Top Left" },
+        { "value": "top center", "label": "Top Center" },
+        { "value": "top right", "label": "Top Right" },
+        { "value": "center left", "label": "Center Left" },
+        { "value": "center center", "label": "Center Center" },
+        { "value": "center right", "label": "Center Right" },
+        { "value": "bottom left", "label": "Bottom Left" },
+        { "value": "bottom center", "label": "Bottom Center" },
+        { "value": "bottom right", "label": "Bottom Right" }
+      ],
+      "default": "center center"
+    },
+    {
+      "type": "select",
+      "id": "bg_size_mobile",
+      "label": "Background Size (Mobile)",
+      "options": [
+        { "value": "cover", "label": "Cover" },
+        { "value": "contain", "label": "Contain" }
+      ],
+      "default": "cover"
+    },
+    {
+      "type": "select",
+      "id": "bg_position_mobile",
+      "label": "Background Position (Mobile)",
+      "options": [
+        { "value": "top left", "label": "Top Left" },
+        { "value": "top center", "label": "Top Center" },
+        { "value": "top right", "label": "Top Right" },
+        { "value": "center left", "label": "Center Left" },
+        { "value": "center center", "label": "Center Center" },
+        { "value": "center right", "label": "Center Right" },
+        { "value": "bottom left", "label": "Bottom Left" },
+        { "value": "bottom center", "label": "Bottom Center" },
+        { "value": "bottom right", "label": "Bottom Right" }
+      ],
+      "default": "center center"
+    },
+
+    {
+      "type": "header",
+      "content": "Desktop Spacing (≥ 768px)"
+    },
+    {
+      "type": "number",
+      "id": "padding_top_desktop",
+      "label": "Padding Top – Desktop (px)",
+      "default": 40,
+      "placeholder": "e.g. 60"
+    },
+    {
+      "type": "number",
+      "id": "padding_bottom_desktop",
+      "label": "Padding Bottom – Desktop (px)",
+      "default": 40,
+      "placeholder": "e.g. 60"
+    },
+    {
+      "type": "number",
+      "id": "padding_left_desktop",
+      "label": "Padding Left – Desktop (px)",
+      "default": 20,
+      "placeholder": "e.g. 30"
+    },
+    {
+      "type": "number",
+      "id": "padding_right_desktop",
+      "label": "Padding Right – Desktop (px)",
+      "default": 20,
+      "placeholder": "e.g. 30"
+    },
+    {
+      "type": "number",
+      "id": "margin_top_desktop",
+      "label": "Margin Top – Desktop (px)",
+      "default": 0,
+      "placeholder": "e.g. 20 or -10"
+    },
+    {
+      "type": "number",
+      "id": "margin_bottom_desktop",
+      "label": "Margin Bottom – Desktop (px)",
+      "default": 0,
+      "placeholder": "e.g. 40 or -20"
+    },
+
+    {
+      "type": "header",
+      "content": "Mobile Spacing (< 768px)"
+    },
+    {
+      "type": "number",
+      "id": "padding_top_mobile",
+      "label": "Padding Top – Mobile (px)",
+      "default": 20,
+      "placeholder": "e.g. 30"
+    },
+    {
+      "type": "number",
+      "id": "padding_bottom_mobile",
+      "label": "Padding Bottom – Mobile (px)",
+      "default": 20,
+      "placeholder": "e.g. 30"
+    },
+    {
+      "type": "number",
+      "id": "padding_left_mobile",
+      "label": "Padding Left – Mobile (px)",
+      "default": 15,
+      "placeholder": "e.g. 15"
+    },
+    {
+      "type": "number",
+      "id": "padding_right_mobile",
+      "label": "Padding Right – Mobile (px)",
+      "default": 15,
+      "placeholder": "e.g. 15"
+    },
+    {
+      "type": "number",
+      "id": "margin_top_mobile",
+      "label": "Margin Top – Mobile (px)",
+      "default": 0,
+      "placeholder": "e.g. 10"
+    },
+    {
+      "type": "number",
+      "id": "margin_bottom_mobile",
+      "label": "Margin Bottom – Mobile (px)",
+      "default": 0,
+      "placeholder": "e.g. 20"
+    },
+
+    {
+      "type": "header",
+      "content": "Height Settings"
+    },
+    {
+      "type": "number",
+      "id": "min_height",
+      "label": "Minimum Height Desktop (px)",
+      "default": 400,
+      "placeholder": "e.g. 500"
+    },
+    {
+      "type": "number",
+      "id": "min_height_mobile",
+      "label": "Minimum Height Mobile (px)",
+      "default": 300,
+      "placeholder": "e.g. 400"
+    },
+    {
+      "type": "select",
+      "id": "device_visibility",
+      "label": "Device Visibility",
+      "default": "all",
+      "options": [
+        { "value": "all", "label": "Show on all devices" },
+        { "value": "mobile", "label": "Mobile only" },
+        { "value": "desktop", "label": "Desktop only" }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Custom HTML Two Column"
+    }
+  ]
+}
+{% endschema %}

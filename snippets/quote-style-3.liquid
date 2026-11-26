@@ -1,0 +1,24 @@
+<div class="d-flex {% if aligntext == 'text-center' %} justify-content-center {% endif %} quote__slide quote__style_1 {{ aligntext }} " data-aos="{{ section.settings.animation }}"  data-aos-delay="{{ forloop.index | times: 100 }}">
+    <div class="quote-wrap"  style="background-color:{{ bg_item }}">
+      {%- if info != blank -%}
+        <span class="txt-body-60 capitalize small d-block font-family-2">  {{ info }}</span>
+      {%- endif -%}
+      <div class=" py-2 "><div class="{{ size_text }}">{{ quote }}</div></div>
+      <div class="d-flex align-items-center {% if aligntext == 'text-center' %} justify-content-center {% endif %} mt-3" >
+        {%- if avatar != blank -%}
+            <div class="author-avatar mr-3">
+              <img class="lazyload" src="{{ avatar | image_url: width: 1 , height: 1 }}" data-src="{{ avatar | image_url: width: 300 }}" 
+                loading="lazy"
+                width="{{ avatar.width }}"
+                height="{{ avatar.height }}"/>
+            </div>
+        {%- endif -%}
+          <div class="text-left">
+              <div class=" h6 mb-0">
+                {{ author }}
+                
+              </div>
+          </div>
+      </div>
+    </div>
+</div>

@@ -1,0 +1,229 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "featured-blog": {
+      "type": "featured-blog-posts",
+      "blocks": {
+        "d5010d0b-0b25-4222-b337-1cc65375f775": {
+          "type": "post",
+          "settings": {
+            "article": "honey/unlocking-the-mystery-of-royal-jelly-a-superfood-from-the-hive",
+            "subheading": "Featured post"
+          }
+        },
+        "f88c8cbd-2f60-4198-8d5e-5c8d6d96e013": {
+          "type": "post",
+          "settings": {
+            "article": "honey/unlocking-the-sweet-potential-the-correct-way-to-use-honey",
+            "subheading": "Featured post"
+          }
+        },
+        "9a00793d-a77c-4b88-8c07-4739f4123d74": {
+          "type": "post",
+          "disabled": true,
+          "settings": {
+            "article": "news/the-ultimate-guide-to-skincare-rituals-for-a-radiant-glow",
+            "subheading": "Featured post"
+          }
+        }
+      },
+      "block_order": [
+        "d5010d0b-0b25-4222-b337-1cc65375f775",
+        "f88c8cbd-2f60-4198-8d5e-5c8d6d96e013",
+        "9a00793d-a77c-4b88-8c07-4739f4123d74"
+      ],
+      "disabled": true,
+      "settings": {
+        "animation": "fade",
+        "height_adapt": "550",
+        "enable_btn_blog": true,
+        "enable_btn_line": false,
+        "enable_date": true,
+        "enable_tag": true,
+        "enable_comment": true,
+        "enable_author": true,
+        "enable_short": true,
+        "bgsection": "#f7f7f7",
+        "clsection": "rgba(0,0,0,0)",
+        "paddingsection": "0px 0px 0px 0px",
+        "paddingmobile": "0px 0px 0px 0px",
+        "marginsection": "0px 0px 88px 0px",
+        "marginmobile": "0px 0px 60px 0px"
+      }
+    },
+    "custom_video_section_DRnXkU": {
+      "type": "custom-video-section",
+      "blocks": {
+        "video_xfXQKb": {
+          "type": "video",
+          "settings": {
+            "youtube_url": "https://youtu.be/fGNRyLtvy2c?si=B6_Y45bHI2bmNWd3",
+            "custom_thumbnail": "shopify://shop_images/honeyhut_banner_MOBILE_VIEW_2_copy.webp",
+            "title": "How bee make honey",
+            "subtitle": "How bee make honey",
+            "btn_text": "How bee make honey",
+            "btn_url": "shopify://collections/acacia-honey"
+          }
+        },
+        "video_MYC8nQ": {
+          "type": "video",
+          "settings": {
+            "youtube_url": "https://youtu.be/AINfL8-w1AA?si=LmHasA6QOFy7ntBa",
+            "title": "",
+            "subtitle": "",
+            "btn_text": "",
+            "btn_url": ""
+          }
+        },
+        "video_xtr7xw": {
+          "type": "video",
+          "settings": {
+            "youtube_url": "https://youtu.be/t4W8yjrIrCI?si=WVTT_fufTdfBqlZI",
+            "title": "",
+            "subtitle": "",
+            "btn_text": "",
+            "btn_url": ""
+          }
+        },
+        "video_VzYyUD": {
+          "type": "video",
+          "settings": {
+            "youtube_url": "https://youtu.be/a2H5t7TgFi8?si=7uxgJbPgMuT6wfl0",
+            "title": "",
+            "subtitle": "",
+            "btn_text": "",
+            "btn_url": ""
+          }
+        },
+        "video_rxBbRF": {
+          "type": "video",
+          "settings": {
+            "youtube_url": "https://youtu.be/vH1H65Z0ClI?si=sq3HcchH-ZjK4ue-",
+            "title": "",
+            "subtitle": "",
+            "btn_text": "",
+            "btn_url": ""
+          }
+        },
+        "video_aMr96J": {
+          "type": "video",
+          "settings": {
+            "youtube_url": "https://youtu.be/88SpTy0jCng?si=A12HCJ_itjI7MnTu",
+            "title": "",
+            "subtitle": "",
+            "btn_text": "",
+            "btn_url": ""
+          }
+        },
+        "video_zWWhf8": {
+          "type": "video",
+          "settings": {
+            "youtube_url": "https://youtu.be/2LjHF22SY5k?si=rqNw5rClrTdCXUsA",
+            "title": "",
+            "subtitle": "",
+            "btn_text": "",
+            "btn_url": ""
+          }
+        },
+        "video_HBac4C": {
+          "type": "video",
+          "settings": {
+            "youtube_url": "https://youtu.be/7yDTk9TKMcw?si=2WwYlS74IvjdudL0",
+            "title": "",
+            "subtitle": "",
+            "btn_text": "",
+            "btn_url": ""
+          }
+        },
+        "video_jNrP7e": {
+          "type": "video",
+          "settings": {
+            "youtube_url": "https://youtu.be/KQthJY6O_h0?si=FqlaVtP0sxPr2m08",
+            "title": "",
+            "subtitle": "",
+            "btn_text": "",
+            "btn_url": ""
+          }
+        },
+        "video_3M9Epz": {
+          "type": "video",
+          "settings": {
+            "youtube_url": "https://youtu.be/aBCbJc-rChc?si=MSapVrP3E-u_X1Cz",
+            "title": "",
+            "subtitle": "",
+            "btn_text": "",
+            "btn_url": ""
+          }
+        },
+        "video_GQCcnw": {
+          "type": "video",
+          "settings": {
+            "youtube_url": "https://youtu.be/yvLz1HZ17uw?si=uTZHja9I1O_5rQCn",
+            "title": "",
+            "subtitle": "",
+            "btn_text": "",
+            "btn_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "video_xfXQKb",
+        "video_MYC8nQ",
+        "video_xtr7xw",
+        "video_VzYyUD",
+        "video_rxBbRF",
+        "video_aMr96J",
+        "video_zWWhf8",
+        "video_HBac4C",
+        "video_jNrP7e",
+        "video_3M9Epz",
+        "video_GQCcnw"
+      ],
+      "name": "Custom Video Section",
+      "settings": {
+        "title": "Pure Honey, Pure Goodness",
+        "subtitle": "From nature’s hive to your home – 100% natural and authentic honey.",
+        "border_radius": 20,
+        "global_btn_text": "Watch More",
+        "global_btn_url": ""
+      }
+    },
+    "main": {
+      "type": "blog-template-1",
+      "custom_css": [],
+      "settings": {
+        "animation": "fade-up",
+        "blog_layout": "grid",
+        "grid_column": "4",
+        "item_style": "blog-6",
+        "image_size": "wide",
+        "enable_btn_blog": true,
+        "enable_btn_line": false,
+        "enable_date": true,
+        "enable_tag": true,
+        "enable_comment": true,
+        "enable_short": true,
+        "limit": 8,
+        "sidebar_enable": false,
+        "sidebar_position": "right",
+        "paddingsection": "0px 0px 0px 0px",
+        "paddingmobile": "0px 0px 0px 0px",
+        "marginsection": "0px 0px 50px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    }
+  },
+  "order": [
+    "featured-blog",
+    "custom_video_section_DRnXkU",
+    "main"
+  ]
+}

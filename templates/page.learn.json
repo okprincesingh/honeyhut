@@ -1,0 +1,127 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_content_RDBgtg": {
+      "type": "image-content",
+      "blocks": {
+        "image_block_MJyKzK": {
+          "type": "image_block",
+          "settings": {
+            "image": "shopify://shop_images/hh-17-sale-banner.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "image_block_MJyKzK"
+      ],
+      "settings": {
+        "animation": "",
+        "setwidth": "full",
+        "bgsection": "#ffffff",
+        "rangebg": 0,
+        "bgbefore": "transparent",
+        "bg_pos": "left",
+        "enable_padding": true,
+        "align_center": true,
+        "paddingsection": "0px 0px 0px 0px",
+        "paddingmobile": "40px 0px 0px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "image_content_2_TaAaFz": {
+      "type": "image-content-2",
+      "blocks": {
+        "image_block_JnYRbk": {
+          "type": "image_block",
+          "settings": {
+            "image": "shopify://shop_images/hh-cravings-meetha-banner.jpg",
+            "linkimg": "",
+            "text_image": "",
+            "subtitle": "",
+            "title": "",
+            "size_text": "h2",
+            "text": "",
+            "button": "",
+            "link": "",
+            "style_btn": "btn-theme",
+            "show_reverse": false,
+            "mx_align": "mx-auto",
+            "text_align": "center",
+            "product": "",
+            "top": 30,
+            "left": 60
+          }
+        }
+      },
+      "block_order": [
+        "image_block_JnYRbk"
+      ],
+      "disabled": true,
+      "settings": {
+        "animation": "",
+        "setwidth": "full",
+        "bgsection": "#ffffff",
+        "align_center": true,
+        "setbig": "left",
+        "width": "12",
+        "paddingsection": "0px 0px 0px 0px",
+        "paddingmobile": "50px 0px 0px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    },
+    "featured_articles_Td6pih": {
+      "type": "featured-articles",
+      "settings": {
+        "animation": "",
+        "setwidth": "container",
+        "bgsection": "#ffffff",
+        "title_top": "Sub Title Top",
+        "title": "Blog posts",
+        "des": "",
+        "align-heading": "center",
+        "blog": "",
+        "item_style": "blog-1",
+        "enable_btn_blog": true,
+        "enable_btn_line": false,
+        "enable_date": true,
+        "enable_tag": true,
+        "enable_author": true,
+        "enable_comment": true,
+        "enable_short": true,
+        "image_size": "auto",
+        "arrows": true,
+        "draggable": true,
+        "dots": true,
+        "infinite": true,
+        "rows": "2",
+        "limit": 5,
+        "show": 3,
+        "paddingsection": "0px 0px 0px 0px",
+        "paddingmobile": "40px 0px 40px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    }
+  },
+  "order": [
+    "image_content_RDBgtg",
+    "main",
+    "image_content_2_TaAaFz",
+    "featured_articles_Td6pih"
+  ]
+}

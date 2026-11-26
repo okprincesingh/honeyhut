@@ -1,0 +1,402 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "featured-blog": {
+      "type": "featured-blog-posts",
+      "blocks": {
+        "d5010d0b-0b25-4222-b337-1cc65375f775": {
+          "type": "post",
+          "disabled": true,
+          "settings": {
+            "article": "news/the-science-of-beauty-ingredients-that-transform-your-look",
+            "subheading": "Featured post"
+          }
+        },
+        "f88c8cbd-2f60-4198-8d5e-5c8d6d96e013": {
+          "type": "post",
+          "disabled": true,
+          "settings": {
+            "article": "news/self-care-sundays-pamper-yourself-with-our-top-picks",
+            "subheading": "Featured post"
+          }
+        },
+        "9a00793d-a77c-4b88-8c07-4739f4123d74": {
+          "type": "post",
+          "settings": {
+            "article": "news/mastering-the-art-of-flawless-makeup-tips-and-tricks",
+            "subheading": "Featured post"
+          }
+        }
+      },
+      "block_order": [
+        "d5010d0b-0b25-4222-b337-1cc65375f775",
+        "f88c8cbd-2f60-4198-8d5e-5c8d6d96e013",
+        "9a00793d-a77c-4b88-8c07-4739f4123d74"
+      ],
+      "disabled": true,
+      "settings": {
+        "animation": "fade",
+        "height_adapt": "550",
+        "enable_btn_blog": true,
+        "enable_btn_line": false,
+        "enable_date": true,
+        "enable_tag": true,
+        "enable_comment": true,
+        "enable_author": true,
+        "enable_short": true,
+        "bgsection": "#f7f7f7",
+        "clsection": "rgba(0,0,0,0)",
+        "paddingsection": "0px 0px 0px 0px",
+        "paddingmobile": "0px 0px 0px 0px",
+        "marginsection": "0px 0px 88px 0px",
+        "marginmobile": "0px 0px 60px 0px"
+      }
+    },
+    "custom_video_section_dHBLbm": {
+      "type": "custom-video-section",
+      "blocks": {
+        "video_9bEXq3": {
+          "type": "video",
+          "settings": {
+            "youtube_url": "https://youtu.be/ieZQMFLv8mY?si=wR1neqzKvZPFSW6R",
+            "title": "",
+            "subtitle": "",
+            "btn_text": "",
+            "btn_url": ""
+          }
+        },
+        "video_wXkTxU": {
+          "type": "video",
+          "settings": {
+            "youtube_url": "https://youtu.be/s_2dfjw1tyE?si=Mzn3_D3AAUij7ABN",
+            "title": "",
+            "subtitle": "",
+            "btn_text": "",
+            "btn_url": ""
+          }
+        },
+        "video_CzyFGt": {
+          "type": "video",
+          "settings": {
+            "youtube_url": "https://youtu.be/VPevohbXWoE?si=rUFp2i_qSD-8URn7",
+            "title": "",
+            "subtitle": "",
+            "btn_text": "",
+            "btn_url": ""
+          }
+        },
+        "video_fygWrn": {
+          "type": "video",
+          "settings": {
+            "youtube_url": "https://youtu.be/PoxhjDjdPto?si=GYMx5WqLabqJ-qY5",
+            "title": "",
+            "subtitle": "",
+            "btn_text": "",
+            "btn_url": ""
+          }
+        },
+        "video_3VRPpt": {
+          "type": "video",
+          "settings": {
+            "youtube_url": "https://youtu.be/mWBsuKThemg?si=FB0jkwhzlcpEE3dX",
+            "title": "",
+            "subtitle": "",
+            "btn_text": "",
+            "btn_url": ""
+          }
+        },
+        "video_ppaV4t": {
+          "type": "video",
+          "settings": {
+            "youtube_url": "https://youtu.be/Ig7A7Ee1Kvo?si=dlfhGO93-4y_LZq2",
+            "title": "",
+            "subtitle": "",
+            "btn_text": "",
+            "btn_url": ""
+          }
+        },
+        "video_Knp3Tz": {
+          "type": "video",
+          "settings": {
+            "youtube_url": "https://youtu.be/nXPThp-IChY?si=a5PZQfnrIZO6nOsT",
+            "title": "",
+            "subtitle": "",
+            "btn_text": "",
+            "btn_url": ""
+          }
+        },
+        "video_nxMfGc": {
+          "type": "video",
+          "settings": {
+            "youtube_url": "https://youtu.be/PK5v9qJqp4Y?si=eluXhFZgFzNt76cA",
+            "title": "",
+            "subtitle": "",
+            "btn_text": "",
+            "btn_url": ""
+          }
+        },
+        "video_tH7qPy": {
+          "type": "video",
+          "settings": {
+            "youtube_url": "https://youtu.be/R4p9Kck07DM?si=mwdbtEX09c6YIDJh",
+            "title": "",
+            "subtitle": "",
+            "btn_text": "",
+            "btn_url": ""
+          }
+        },
+        "video_MbVKGC": {
+          "type": "video",
+          "settings": {
+            "youtube_url": "https://youtu.be/bMh4-RS5dqU?si=DDK7OFZBOwGyT6Dg",
+            "title": "",
+            "subtitle": "",
+            "btn_text": "",
+            "btn_url": ""
+          }
+        },
+        "video_yh8KCG": {
+          "type": "video",
+          "settings": {
+            "youtube_url": "https://youtu.be/M-OexNrMfe4?si=RCTmEfgYtNW5pHl5",
+            "title": "",
+            "subtitle": "",
+            "btn_text": "",
+            "btn_url": ""
+          }
+        },
+        "video_dwE3BQ": {
+          "type": "video",
+          "settings": {
+            "youtube_url": "https://youtu.be/-CJOK-UE2Zs?si=oBp295RjzkDZ2OX2",
+            "title": "",
+            "subtitle": "",
+            "btn_text": "",
+            "btn_url": ""
+          }
+        },
+        "video_cTfUch": {
+          "type": "video",
+          "settings": {
+            "youtube_url": "https://youtu.be/lyXKyQNvLmo?si=W4Uz7dOYCMn6lW6K",
+            "title": "",
+            "subtitle": "",
+            "btn_text": "",
+            "btn_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "video_9bEXq3",
+        "video_wXkTxU",
+        "video_CzyFGt",
+        "video_fygWrn",
+        "video_3VRPpt",
+        "video_ppaV4t",
+        "video_Knp3Tz",
+        "video_nxMfGc",
+        "video_tH7qPy",
+        "video_MbVKGC",
+        "video_yh8KCG",
+        "video_dwE3BQ",
+        "video_cTfUch"
+      ],
+      "name": "Custom Video Section",
+      "settings": {
+        "title": "Our Youtube Shorts",
+        "subtitle": "Explore the Stories",
+        "border_radius": 20,
+        "global_btn_text": "Watch More",
+        "global_btn_url": ""
+      }
+    },
+    "reels_carousel_kYFJTG": {
+      "type": "reels-carousel",
+      "blocks": {
+        "reel_Uw7KX8": {
+          "type": "reel",
+          "settings": {
+            "video_url": "https://cdn.shopify.com/videos/c/o/v/7a352c0c71234b9bb8c532336037289c.mp4",
+            "product_title": "",
+            "product_price": "",
+            "product_link": ""
+          }
+        },
+        "reel_6GqEDC": {
+          "type": "reel",
+          "settings": {
+            "video_url": "https://cdn.shopify.com/videos/c/o/v/d5b125bc925948c38b834cfde5079e5d.mp4",
+            "product_title": "",
+            "product_price": "",
+            "product_link": ""
+          }
+        },
+        "reel_PajhjR": {
+          "type": "reel",
+          "settings": {
+            "video_url": "https://cdn.shopify.com/videos/c/o/v/850c2223d22548c186f5e2bec0e7387d.mp4",
+            "product_title": "",
+            "product_price": "",
+            "product_link": ""
+          }
+        },
+        "reel_nm4Tzc": {
+          "type": "reel",
+          "settings": {
+            "video_url": "https://cdn.shopify.com/videos/c/o/v/fcc57fc2376c4eaab909f971e117744e.mp4",
+            "product_title": "",
+            "product_price": "",
+            "product_link": ""
+          }
+        },
+        "reel_fMc4bx": {
+          "type": "reel",
+          "settings": {
+            "video_url": "https://cdn.shopify.com/videos/c/o/v/59eaaf703456423f90610ee59387101c.mp4",
+            "product_title": "",
+            "product_price": "",
+            "product_link": ""
+          }
+        },
+        "reel_texj6r": {
+          "type": "reel",
+          "settings": {
+            "video_url": "https://cdn.shopify.com/videos/c/o/v/08d8e32a50324c6394c40a3a84093c95.mp4",
+            "product_title": "",
+            "product_price": "",
+            "product_link": ""
+          }
+        },
+        "reel_xcjppt": {
+          "type": "reel",
+          "settings": {
+            "video_url": "https://cdn.shopify.com/videos/c/o/v/120bc04472dd41588030ec9e4fb744f1.mp4",
+            "product_title": "",
+            "product_price": "",
+            "product_link": ""
+          }
+        },
+        "reel_BHtxQh": {
+          "type": "reel",
+          "settings": {
+            "video_url": "https://cdn.shopify.com/videos/c/o/v/f8c8d483cc854c5986c3fcc60cb27158.mp4",
+            "product_title": "",
+            "product_price": "",
+            "product_link": ""
+          }
+        },
+        "reel_CUEXN8": {
+          "type": "reel",
+          "settings": {
+            "video_url": "https://cdn.shopify.com/videos/c/o/v/7dfa8e72d2494c67bb5b0c2acccb1613.mp4",
+            "product_title": "",
+            "product_price": "",
+            "product_link": ""
+          }
+        },
+        "reel_3mtctx": {
+          "type": "reel",
+          "settings": {
+            "video_url": "https://cdn.shopify.com/videos/c/o/v/cd21c057a43e44c4919b4dec460a98a0.mp4",
+            "product_title": "",
+            "product_price": "",
+            "product_link": ""
+          }
+        },
+        "reel_hgbmHf": {
+          "type": "reel",
+          "settings": {
+            "video_url": "https://cdn.shopify.com/videos/c/o/v/2f16afa56c8448b49ceaaded2124587a.mp4",
+            "product_title": "",
+            "product_price": "",
+            "product_link": ""
+          }
+        },
+        "reel_Q6Ut9U": {
+          "type": "reel",
+          "settings": {
+            "video_url": "https://cdn.shopify.com/videos/c/o/v/d82c8b7e58af41d682d4103332a5adc0.mp4",
+            "product_title": "",
+            "product_price": "",
+            "product_link": ""
+          }
+        },
+        "reel_feDR87": {
+          "type": "reel",
+          "settings": {
+            "video_url": "https://cdn.shopify.com/videos/c/o/v/054c118b6221408f9d14833f68c2d653.mp4",
+            "product_title": "",
+            "product_price": "",
+            "product_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "reel_Uw7KX8",
+        "reel_6GqEDC",
+        "reel_PajhjR",
+        "reel_nm4Tzc",
+        "reel_fMc4bx",
+        "reel_texj6r",
+        "reel_xcjppt",
+        "reel_BHtxQh",
+        "reel_CUEXN8",
+        "reel_3mtctx",
+        "reel_hgbmHf",
+        "reel_Q6Ut9U",
+        "reel_feDR87"
+      ],
+      "disabled": true,
+      "name": "Reels Carousel",
+      "settings": {
+        "main_heading": "Our Videos",
+        "sub_heading": "Explore the Stories",
+        "section_width": 1400,
+        "margin_top": 30,
+        "margin_bottom": 30,
+        "padding_top": 20,
+        "padding_bottom": 20,
+        "desktop_view": 3,
+        "tablet_view": 2,
+        "mobile_view": 1
+      }
+    },
+    "main": {
+      "type": "blog-template-1",
+      "settings": {
+        "animation": "fade-up",
+        "blog_layout": "grid",
+        "grid_column": "4",
+        "item_style": "blog-6",
+        "image_size": "square",
+        "enable_btn_blog": true,
+        "enable_btn_line": false,
+        "enable_date": true,
+        "enable_tag": true,
+        "enable_comment": true,
+        "enable_short": true,
+        "limit": 6,
+        "sidebar_enable": false,
+        "sidebar_position": "right",
+        "paddingsection": "0px 0px 0px 0px",
+        "paddingmobile": "0px 0px 0px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    }
+  },
+  "order": [
+    "featured-blog",
+    "custom_video_section_dHBLbm",
+    "reels_carousel_kYFJTG",
+    "main"
+  ]
+}

@@ -1,0 +1,958 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "hero_video_NtERMz": {
+      "type": "hero_video",
+      "custom_css": [
+        "h2 {font-family: Fraunces;}",
+        "@media (max-width: 480px) {h2 {font-size: 24px; line-height: 1.2; /* optional: readable spacing */ margin-bottom: 0.6em; } p {font-size: 13px; line-height: 1.5; /* readable para spacing */ margin-bottom: 0.9em; }}"
+      ],
+      "name": "Video Hero with Text",
+      "settings": {
+        "video_url": "https://cdn.shopify.com/videos/c/o/v/89cce40c6f634958b717fea73262d72c.mp4",
+        "section_height": "custom",
+        "custom_height": 750,
+        "heading": "ABOUT US",
+        "paragraph": "Revolutionising and redefining how our country and the world looks at honey. At Honey Hut, we are passionate about the buzzing saviours of the world and the superfoods they produce. Join our hive and transition to a healthier way of living with our pure, cruelty-free products like honey, pollen and other wonders from the hive. Our products are eco-friendly, natural and conform to the world's best quality standards. Putting forward a socially vibrant and invigorating experience where knowledge meets taste, we are passionate about each drop of honey, where it comes from and how it reaches our table. With Honey Hut, we hope a little of that passion drips into you.",
+        "heading_color": "#ffffff",
+        "heading_size": 68,
+        "paragraph_color": "#ffffff",
+        "paragraph_size": 20,
+        "text_width": 75,
+        "enable_overlay": false,
+        "overlay_color": "#442f30",
+        "overlay_opacity": 0
+      }
+    },
+    "parallax_banner_GrF3cN": {
+      "type": "parallax-banner",
+      "blocks": {
+        "heading_R7ffjH": {
+          "type": "heading",
+          "settings": {
+            "title": "ABOUT US",
+            "size_text": "h1"
+          }
+        },
+        "paragraph_YHHVVj": {
+          "type": "paragraph",
+          "settings": {
+            "subtext": "Revolutionising and redefining how our country and the world looks at honey. At Honey Hut, we are passionate about the buzzing saviours of the world and the superfoods they produce. Join our hive and transition to a healthier way of living with our pure, cruelty-free products like honey, pollen and other wonders from the hive. Our products are eco-friendly, natural and conform to the world's best quality standards. Putting forward a socially vibrant and invigorating experience where knowledge meets taste, we are passionate about each drop of honey, where it comes from and how it reaches our table. With Honey Hut, we hope a little of that passion drips into you."
+          }
+        }
+      },
+      "block_order": [
+        "heading_R7ffjH",
+        "paragraph_YHHVVj"
+      ],
+      "disabled": true,
+      "settings": {
+        "animation": "",
+        "setwidth": "full",
+        "bgsection": "#ffffff",
+        "parrallax_enable": true,
+        "image": "shopify://shop_images/vaibhavgghans_a_beekeeper_dressed_in_a_full_protective_suit_inc_0a488296-894f-4442-b31b-682aab5c5213_1_1.png",
+        "height_section": "450",
+        "height_section_mobile": "450",
+        "align": "center",
+        "position_text": "mid-center",
+        "bg_box": "#ffffff",
+        "opacity_bgbox": 1,
+        "title_color": "#ffffff",
+        "bg_overlay": "#000000",
+        "gradient_bg": "",
+        "opacity_bg_overlay": 0.1,
+        "paddingsection": "0px 0px 0px 0px",
+        "marginsection": "0px 0px 0px 0px"
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "background_gif_video_rDmrA4": {
+      "type": "background-gif-video",
+      "disabled": true,
+      "name": "Background Gif Video",
+      "settings": {
+        "animation": "fade-up-left",
+        "setwidth": "full",
+        "paddingsection": "0px 0px 0px 0px",
+        "paddingmobile": "0px 0px 0px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px",
+        "zindex": "0",
+        "bgsection": "#ffffff",
+        "link_video": "https://cdn.shopify.com/videos/c/o/v/87857b49f6294e508e5993daa57aa11b.mp4",
+        "subtop": "",
+        "banner_title": "",
+        "color_title": "#000000",
+        "des_banner": "",
+        "color_des": "#000000",
+        "countdown": "",
+        "text_link": "",
+        "link": "",
+        "color_link": "#000000",
+        "color_btn": "#000000",
+        "border_btn": "#000000",
+        "bg_btn": "rgba(0,0,0,0)",
+        "text_align": "left",
+        "item_align": "top",
+        "device_visibility": "all"
+      }
+    },
+    "custom_html_two_column_DPFExR": {
+      "type": "custom-html-two-column",
+      "custom_css": [
+        "p {padding-top: 30px !important; font-weight: 500; font-size: 14px !important; letter-spacing: 2px; text-transform: uppercase; color: red;}"
+      ],
+      "name": "Custom Section",
+      "settings": {
+        "subheading": "Quality You Can Trust, Harvested Responsibly",
+        "heading": "Why Choose Us",
+        "custom_html": "<!-- Item 1 -->\n<div style=\"display:flex;gap:14px;align-items:flex-start;padding:14px 6px;border-radius:6px;text-align:left;\">\n  <div style=\"flex:0 0 58px;display:flex;align-items:center;justify-content:center;\">\n    <div style=\"width:58px;height:58px;border-radius:10%;background:#F3C244;display:flex;align-items:center;justify-content:center;box-shadow:inset 0 -4px 0 rgba(0,0,0,0.08)\">\n      <span style=\"font-weight:700;font-size:20px;color:#fff;\">01</span>\n    </div>\n  </div>\n  <div style=\"flex:1;text-align:left;\">\n    <div style=\"font-weight:700;font-size:16px;color:#2b2b2b;margin-bottom:6px;text-align:left;\">🐝 100% Pure &amp; Raw Honey</div>\n    <div style=\"font-size:13px;color:#333;line-height:1.35;text-align:left;\">\n      No sugar mixing, no heating, no processing.\n    </div>\n  </div>\n</div>\n\n<!-- Divider -->\n<div style=\"height:1px;background:rgba(0,0,0,0.05);margin:6px 0 6px 6px;border-radius:2px;\"></div>\n\n<!-- Item 2 -->\n<div style=\"display:flex;gap:14px;align-items:flex-start;padding:14px 6px;border-radius:6px;text-align:left;\">\n  <div style=\"flex:0 0 58px;display:flex;align-items:center;justify-content:center;\">\n    <div style=\"width:58px;height:58px;border-radius:10%;background:#F3C244;display:flex;align-items:center;justify-content:center;box-shadow:inset 0 -4px 0 rgba(0,0,0,0.08)\">\n      <span style=\"font-weight:700;font-size:20px;color:#fff;\">02</span>\n    </div>\n  </div>\n  <div style=\"flex:1;text-align:left;\">\n    <div style=\"font-weight:700;font-size:16px;color:#2b2b2b;margin-bottom:6px;text-align:left;\">🌼 Ethically Harvested</div>\n    <div style=\"font-size:13px;color:#333;line-height:1.35;text-align:left;\">\n      Local beekeepers ko support with fair trade.\n    </div>\n  </div>\n</div>\n\n<div style=\"height:1px;background:rgba(0,0,0,0.05);margin:6px 0 6px 6px;border-radius:2px;\"></div>\n\n<!-- Item 3 -->\n<div style=\"display:flex;gap:14px;align-items:flex-start;padding:14px 6px;border-radius:6px;text-align:left;\">\n  <div style=\"flex:0 0 58px;display:flex;align-items:center;justify-content:center;\">\n    <div style=\"width:58px;height:58px;border-radius:10%;background:#F3C244;display:flex;align-items:center;justify-content:center;box-shadow:inset 0 -4px 0 rgba(0,0,0,0.08)\">\n      <span style=\"font-weight:700;font-size:20px;color:#fff;\">03</span>\n    </div>\n  </div>\n  <div style=\"flex:1;text-align:left;\">\n    <div style=\"font-weight:700;font-size:16px;color:#2b2b2b;margin-bottom:6px;text-align:left;\">🧪 Lab Tested for Quality</div>\n    <div style=\"font-size:13px;color:#333;line-height:1.35;text-align:left;\">\n     Every batch goes through purity checks.\n    </div>\n  </div>\n</div>\n\n<!-- Item 2 -->\n<div style=\"display:flex;gap:14px;align-items:flex-start;padding:14px 6px;border-radius:6px;text-align:left;\">\n  <div style=\"flex:0 0 58px;display:flex;align-items:center;justify-content:center;\">\n    <div style=\"width:58px;height:58px;border-radius:10%;background:#F3C244;display:flex;align-items:center;justify-content:center;box-shadow:inset 0 -4px 0 rgba(0,0,0,0.08)\">\n      <span style=\"font-weight:700;font-size:20px;color:#fff;\">04</span>\n    </div>\n  </div>\n  <div style=\"flex:1;text-align:left;\">\n    <div style=\"font-weight:700;font-size:16px;color:#2b2b2b;margin-bottom:6px;text-align:left;\">♻️ Eco-Friendly Packaging</div>\n    <div style=\"font-size:13px;color:#333;line-height:1.35;text-align:left;\">\n     Sustainable glass jars, no harmful plastics.\n    </div>\n  </div>\n</div>\n\n<div style=\"height:1px;background:rgba(0,0,0,0.05);margin:6px 0 6px 6px;border-radius:2px;\"></div>",
+        "bg_desktop": "shopify://shop_images/aboutbanner_1.webp",
+        "bg_mobile": "shopify://shop_images/honeyhutmobile_view_banner_copy_jpg.jpg",
+        "bg_size": "cover",
+        "bg_position": "center center",
+        "bg_size_mobile": "cover",
+        "bg_position_mobile": "center center",
+        "padding_top_desktop": 40,
+        "padding_bottom_desktop": 40,
+        "padding_left_desktop": 250,
+        "padding_right_desktop": 20,
+        "margin_top_desktop": 0,
+        "margin_bottom_desktop": 0,
+        "padding_top_mobile": 20,
+        "padding_bottom_mobile": 20,
+        "padding_left_mobile": 15,
+        "padding_right_mobile": 15,
+        "margin_top_mobile": 0,
+        "margin_bottom_mobile": 0,
+        "min_height": 700,
+        "min_height_mobile": 950,
+        "device_visibility": "all"
+      }
+    },
+    "advanced_content_yg98fk": {
+      "type": "advanced-content",
+      "blocks": {
+        "html_YQYkEB": {
+          "type": "html",
+          "settings": {
+            "width": "41%",
+            "title": "",
+            "color_title": "#000000",
+            "sub": "",
+            "color_sub": "#000000",
+            "code": "<!-- Item 1 -->\n<div style=\"display:flex;gap:14px;align-items:flex-start;padding:14px 6px;border-radius:6px;text-align:left;\">\n  <div style=\"flex:0 0 58px;display:flex;align-items:center;justify-content:center;\">\n    <div style=\"width:58px;height:58px;border-radius:10%;background:#F3C244;display:flex;align-items:center;justify-content:center;box-shadow:inset 0 -4px 0 rgba(0,0,0,0.08)\">\n      <span style=\"font-weight:700;font-size:20px;color:#fff;\">01</span>\n    </div>\n  </div>\n  <div style=\"flex:1;text-align:left;\">\n    <div style=\"font-weight:700;font-size:16px;color:#2b2b2b;margin-bottom:6px;text-align:left;\">🐝 100% Pure & Raw Honey</div>\n    <div style=\"font-size:13px;color:#333;line-height:1.35;text-align:left;\">\n      No sugar mixing, no heating, no processing.\n    </div>\n  </div>\n</div>\n\n<!-- Divider -->\n<div style=\"height:1px;background:rgba(0,0,0,0.05);margin:6px 0 6px 6px;border-radius:2px;\"></div>\n\n<!-- Item 2 -->\n<div style=\"display:flex;gap:14px;align-items:flex-start;padding:14px 6px;border-radius:6px;text-align:left;\">\n  <div style=\"flex:0 0 58px;display:flex;align-items:center;justify-content:center;\">\n    <div style=\"width:58px;height:58px;border-radius:10%;background:#F3C244;display:flex;align-items:center;justify-content:center;box-shadow:inset 0 -4px 0 rgba(0,0,0,0.08)\">\n      <span style=\"font-weight:700;font-size:20px;color:#fff;\">02</span>\n    </div>\n  </div>\n  <div style=\"flex:1;text-align:left;\">\n    <div style=\"font-weight:700;font-size:16px;color:#2b2b2b;margin-bottom:6px;text-align:left;\">🌼 Ethically Harvested</div>\n    <div style=\"font-size:13px;color:#333;line-height:1.35;text-align:left;\">\n      Local beekeepers ko support with fair trade.\n    </div>\n  </div>\n</div>\n\n<div style=\"height:1px;background:rgba(0,0,0,0.05);margin:6px 0 6px 6px;border-radius:2px;\"></div>\n\n<!-- Item 3 -->\n<div style=\"display:flex;gap:14px;align-items:flex-start;padding:14px 6px;border-radius:6px;text-align:left;\">\n  <div style=\"flex:0 0 58px;display:flex;align-items:center;justify-content:center;\">\n    <div style=\"width:58px;height:58px;border-radius:10%;background:#F3C244;display:flex;align-items:center;justify-content:center;box-shadow:inset 0 -4px 0 rgba(0,0,0,0.08)\">\n      <span style=\"font-weight:700;font-size:20px;color:#fff;\">03</span>\n    </div>\n  </div>\n  <div style=\"flex:1;text-align:left;\">\n    <div style=\"font-weight:700;font-size:16px;color:#2b2b2b;margin-bottom:6px;text-align:left;\">🧪 Lab Tested for Quality</div>\n    <div style=\"font-size:13px;color:#333;line-height:1.35;text-align:left;\">\n     Every batch goes through purity checks.\n    </div>\n  </div>\n</div>\n\n<!-- Item 2 -->\n<div style=\"display:flex;gap:14px;align-items:flex-start;padding:14px 6px;border-radius:6px;text-align:left;\">\n  <div style=\"flex:0 0 58px;display:flex;align-items:center;justify-content:center;\">\n    <div style=\"width:58px;height:58px;border-radius:10%;background:#F3C244;display:flex;align-items:center;justify-content:center;box-shadow:inset 0 -4px 0 rgba(0,0,0,0.08)\">\n      <span style=\"font-weight:700;font-size:20px;color:#fff;\">04</span>\n    </div>\n  </div>\n  <div style=\"flex:1;text-align:left;\">\n    <div style=\"font-weight:700;font-size:16px;color:#2b2b2b;margin-bottom:6px;text-align:left;\">♻️ Eco-Friendly Packaging</div>\n    <div style=\"font-size:13px;color:#333;line-height:1.35;text-align:left;\">\n     Sustainable glass jars, no harmful plastics.\n    </div>\n  </div>\n</div>\n\n<div style=\"height:1px;background:rgba(0,0,0,0.05);margin:6px 0 6px 6px;border-radius:2px;\"></div>",
+            "color_des": "#000000",
+            "button_text": "",
+            "link_button": "",
+            "align": "auto",
+            "box_align": "center",
+            "text_align": "center"
+          }
+        }
+      },
+      "block_order": [
+        "html_YQYkEB"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "h2 {font-family: Fraunces; text-align: center;}",
+        "@media (max-width: 1400px) {section.customstyletemplate--23801741771067__advanced_content_yg98fk {background-image: url(\"https://cdn.shopify.com/s/files/1/0752/3519/7243/files/aboutbanner_1.webp?v=1763720991\") !important; background-size: contain !important; background-position: center !important; background: #f3c044; margin-bottom: -150px; }}"
+      ],
+      "name": "Advanced Content",
+      "settings": {
+        "animation": "slide-down",
+        "setwidth": "full",
+        "padding_custom": 12,
+        "text_color": "rgba(0,0,0,0)",
+        "bgsection": "#ffffff",
+        "rangebg": 0,
+        "bgbefore": "rgba(0,0,0,0)",
+        "image_bg": "shopify://shop_images/aboutbanner_1.webp",
+        "e_size": "cover",
+        "e_repeat": "no-repeat",
+        "e_position": "center center",
+        "zindex": "0",
+        "title_top": "Quality You Can Trust, Harvested Responsibly",
+        "title": "Why Choose Us",
+        "des": "",
+        "align-heading": "center",
+        "padding": true,
+        "col_center": false,
+        "paddingsection": "50px 50px 300px 50px",
+        "paddingmobile": "40px 0px 40px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    },
+    "carousel_custom_J7VehF": {
+      "type": "carousel-custom",
+      "blocks": {
+        "slide_VwgLUx": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/trust_badges_4.png",
+            "heading": "",
+            "text": "",
+            "btn_text": "",
+            "btn_link": ""
+          }
+        },
+        "slide_NNYgGB": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/trust_badges_3.png",
+            "heading": "",
+            "text": "",
+            "btn_text": "",
+            "btn_link": ""
+          }
+        },
+        "slide_xErKER": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/trust_badges_2.png",
+            "heading": "",
+            "text": "",
+            "btn_text": "",
+            "btn_link": ""
+          }
+        },
+        "slide_9xAxNt": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/trust_badges_1.png",
+            "heading": "",
+            "text": "",
+            "btn_text": "",
+            "btn_link": ""
+          }
+        },
+        "slide_tJ8eYp": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/trust_badges_5.png",
+            "heading": "",
+            "text": "",
+            "btn_text": "",
+            "btn_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_VwgLUx",
+        "slide_NNYgGB",
+        "slide_xErKER",
+        "slide_9xAxNt",
+        "slide_tJ8eYp"
+      ],
+      "custom_css": [
+        "h2 {font-family: Fraunces, system-ui;}",
+        ".marquee-section {background: #f3c244 !important;}",
+        ".marquee-card {width: 220px !important; height: 240px !important; border: none; box-shadow: none;}",
+        ".marquee-card img {height: 240px !important; width: 100% !important; object-fit: cover !important; border-radius: 12px !important;}",
+        "p {font-weight: 500; font-size: 14px !important; letter-spacing: 2px; text-transform: uppercase; color: red;}",
+        "@media (max-width: 767px) {.marquee-card {width: 110px !important; height: 130px !important; padding: 10px; }}"
+      ],
+      "name": "Custom Carousel",
+      "settings": {
+        "heading": "Our Promise: Purity and Quality",
+        "subheading": "Quality in Every Drop",
+        "section_bg": "#f3c244",
+        "card_bg": "#f3c244",
+        "heading_size": 35,
+        "subheading_size": 16,
+        "text_size": 14,
+        "button_size": 15,
+        "card_padding": 0,
+        "card_gap": 60,
+        "card_border_width": 2,
+        "card_border_color": "rgba(0,0,0,0)",
+        "card_border_radius": 20,
+        "card_shadow": "",
+        "speed": 20,
+        "section_margin_top": 0,
+        "section_margin_bottom": 40,
+        "section_padding_top": 60,
+        "section_padding_bottom": 30,
+        "device_visibility": "all"
+      }
+    },
+    "s_team_member_id8LPE": {
+      "type": "s_team_member",
+      "blocks": {
+        "member_g6WRCy": {
+          "type": "member",
+          "settings": {
+            "image": "shopify://shop_images/Acacia-Honey-6.webp",
+            "name": "100%Pure Himalayan Acacia Honey",
+            "position": "Sourced from the pristine KashmirHimalayan Valley, this NMR-tested acacia honey is naturally sweet,slow-crystallizing, and free from added sugar or additives. Rich in enzymes andantioxidants, packed in a premium glass bottle for purity and freshness.",
+            "facebook": "",
+            "twitter": "",
+            "instagram": "",
+            "pinterest": ""
+          }
+        },
+        "member_nADndT": {
+          "type": "member",
+          "settings": {
+            "image": "shopify://shop_images/bee-natural-body-lotion12.jpg",
+            "name": "Propolis-InfusedNatural Skincare",
+            "position": "Poweredby bee propolis, this eco-friendlyskincare deeply hydrates, strengthens the skin barrier, reduces acne redness,smooths fine lines, and protects against UV-induced damage—for healthy,radiant, glowing skin.",
+            "facebook": "",
+            "twitter": "",
+            "instagram": "",
+            "pinterest": ""
+          }
+        },
+        "member_mrw8V9": {
+          "type": "member",
+          "settings": {
+            "image": "shopify://shop_images/hh-coffee-with-honey_3f59c0fe-b724-4c9b-a92d-0862c59b2ba3.jpg",
+            "name": "The Natural Sweet Journey of Honey Hut",
+            "position": "At Honey Hut, every cup and product celebrates nature’s goodness. Fromhoney-infused drinks and nutritious meals to pure honey and natural products,we bring warmth, wellness, and authenticity to your everyday life. Step in andexperience the sweetness of nature.",
+            "facebook": "",
+            "twitter": "",
+            "instagram": "",
+            "pinterest": ""
+          }
+        },
+        "member_ifHLdW": {
+          "type": "member",
+          "settings": {
+            "image": "shopify://shop_images/bee-pollen-4.jpg",
+            "name": "Premium Bee Pollen – Plant-Based Protein",
+            "position": "Nutrient-densebee pollen granules rich inplant protein, antioxidants, and vitamins. Supports energy, immunity,digestion, and brain health. Perfect to add to smoothies,yoghurt, and salads for daily wellness.",
+            "facebook": "",
+            "twitter": "",
+            "instagram": "",
+            "pinterest": ""
+          }
+        }
+      },
+      "block_order": [
+        "member_g6WRCy",
+        "member_nADndT",
+        "member_mrw8V9",
+        "member_ifHLdW"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "p {font-weight: 500 !important; font-size: 14px !important; letter-spacing: 2px !important; text-transform: uppercase; color: red;}",
+        "h2 {font-family: Fraunces, system-ui; text-align: center;}",
+        "h3 {font-size: 20px; text-align: center;}",
+        ".smember--style1 span.smember-role {font-size: 16px !important; color: black; text-align: center;}",
+        ".smember--style1 .smember-photo img {border-radius: 10px;}"
+      ],
+      "name": "Team member",
+      "settings": {
+        "animation": "fade-down",
+        "setwidth": "container",
+        "bgsection": "",
+        "title_top": "Our Commitment",
+        "title": "Passionately Pure, Sustainably Sourced",
+        "des": "",
+        "align-heading": "center",
+        "layout": "1",
+        "arrows": true,
+        "draggable": true,
+        "dots": true,
+        "infinite": true,
+        "rows": "1",
+        "show": 4,
+        "paddingsection": "0px 0px 0px 0px",
+        "paddingmobile": "60px 0px 60px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    },
+    "custom_horizontal_slider_XJ8i7j": {
+      "type": "custom-horizontal-slider",
+      "blocks": {
+        "slide_PmqpVP": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/bee-pollen-4.jpg",
+            "heading": "Premium Bee Pollen – Plant-Based Protein",
+            "text": "Nutrient-densebee pollen granules rich inplant protein, antioxidants, and vitamins. Supports energy, immunity,digestion, and brain health. Perfect to add to smoothies,yoghurt, and salads for daily wellness.",
+            "btn_text": "",
+            "btn_link": ""
+          }
+        },
+        "slide_fibQUX": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/hh-coffee-with-honey_3f59c0fe-b724-4c9b-a92d-0862c59b2ba3.jpg",
+            "heading": "The Natural Sweet Journey of Honey Hut",
+            "text": "At Honey Hut, every cup and product celebrates nature’s goodness. Fromhoney-infused drinks and nutritious meals to pure honey and natural products,we bring warmth, wellness, and authenticity to your everyday life. Step in andexperience the sweetness of nature.",
+            "btn_text": "",
+            "btn_link": ""
+          }
+        },
+        "slide_CdLcdi": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/bee-natural-sunscreen11.jpg",
+            "heading": "Propolis-InfusedNatural Skincare",
+            "text": "Poweredby bee propolis, this eco-friendlyskincare deeply hydrates, strengthens the skin barrier, reduces acne redness,smooths fine lines, and protects against UV-induced damage—for healthy,radiant, glowing skin.",
+            "btn_text": "",
+            "btn_link": ""
+          }
+        },
+        "slide_8ErFqL": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/Frame_452.png",
+            "heading": "100%Pure Himalayan Acacia Honey",
+            "text": "Sourced from the pristine KashmirHimalayan Valley, this NMR-tested acacia honey is naturally sweet,slow-crystallizing, and free from added sugar or additives. Rich in enzymes andantioxidants, packed in a premium glass bottle for purity and freshness.",
+            "btn_text": "",
+            "btn_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_PmqpVP",
+        "slide_fibQUX",
+        "slide_CdLcdi",
+        "slide_8ErFqL"
+      ],
+      "disabled": true,
+      "name": "Custom Horizontal Slider",
+      "settings": {
+        "heading": "Featured Items",
+        "subheading": "Discover More",
+        "section_bg": "#ffffff",
+        "slide_bg": "#ffffff",
+        "heading_size": 32,
+        "subheading_size": 16,
+        "text_size": 15,
+        "button_size": 14,
+        "slide_padding": 20,
+        "slide_gap": 24,
+        "slide_border_width": 1,
+        "slide_border_color": "#e5e5e5",
+        "slide_border_radius": 16,
+        "slide_shadow": "0 4px 20px rgba(0,0,0,0.08)",
+        "section_margin_top": 40,
+        "section_margin_bottom": 40,
+        "section_padding_top": 40,
+        "section_padding_bottom": 60
+      }
+    },
+    "carousel_custom_Wrt43q": {
+      "type": "carousel-custom",
+      "blocks": {
+        "slide_nkHPQi": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/Frame_452.png",
+            "heading": "100%Pure Himalayan Acacia Honey",
+            "text": "Sourced from the pristine KashmirHimalayan Valley, this NMR-tested acacia honey is naturally sweet,slow-crystallizing, and free from added sugar or additives. Rich in enzymes andantioxidants, packed in a premium glass bottle for purity and freshness.",
+            "btn_text": "",
+            "btn_link": ""
+          }
+        },
+        "slide_rn8pUU": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/bee-natural-sunscreen6.jpg",
+            "heading": "Propolis-InfusedNatural Skincare",
+            "text": "Poweredby bee propolis, this eco-friendlyskincare deeply hydrates, strengthens the skin barrier, reduces acne redness,smooths fine lines, and protects against UV-induced damage—for healthy,radiant, glowing skin.",
+            "btn_text": "",
+            "btn_link": ""
+          }
+        },
+        "slide_g9pwRf": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/hh-coffee-with-honey_3f59c0fe-b724-4c9b-a92d-0862c59b2ba3.jpg",
+            "heading": "The Natural Sweet Journey of Honey Hut",
+            "text": "At Honey Hut, every cup and product celebrates nature’s goodness. Fromhoney-infused drinks and nutritious meals to pure honey and natural products,we bring warmth, wellness, and authenticity to your everyday life. Step in andexperience the sweetness of nature.",
+            "btn_text": "",
+            "btn_link": ""
+          }
+        },
+        "slide_cckfqi": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/bee-pollen-4.jpg",
+            "heading": "The Natural Sweet Journey of Honey Hut",
+            "text": "At Honey Hut, every cup and product celebrates nature’s goodness. Fromhoney-infused drinks and nutritious meals to pure honey and natural products,we bring warmth, wellness, and authenticity to your everyday life. Step in andexperience the sweetness of nature.",
+            "btn_text": "",
+            "btn_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_nkHPQi",
+        "slide_rn8pUU",
+        "slide_g9pwRf",
+        "slide_cckfqi"
+      ],
+      "name": "Infinite Marquee Carousel",
+      "settings": {
+        "heading": "",
+        "subheading": "",
+        "section_bg": "#ffffff",
+        "card_bg": "#ffffff",
+        "heading_size": 28,
+        "subheading_size": 16,
+        "text_size": 14,
+        "button_size": 14,
+        "card_padding": 20,
+        "card_gap": 88,
+        "card_border_width": 1,
+        "card_border_color": "#eaeaea",
+        "card_border_radius": 16,
+        "card_shadow": "0 4px 12px rgba(0,0,0,0.1)",
+        "speed": 15,
+        "section_margin_top": 20,
+        "section_margin_bottom": 0,
+        "section_padding_top": 20,
+        "section_padding_bottom": 20,
+        "device_visibility": "all"
+      }
+    },
+    "brand_carousel_68FbU9": {
+      "type": "brand-carousel",
+      "blocks": {
+        "logo_wkDQU6": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/Frame_239.png",
+            "link": ""
+          }
+        },
+        "logo_RFyUiM": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/Frame_238.png",
+            "link": ""
+          }
+        },
+        "logo_QYKbVV": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/Frame_240.png",
+            "link": ""
+          }
+        },
+        "logo_j6GRVq": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/Frame_237.png",
+            "link": ""
+          }
+        },
+        "logo_6nbeJN": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/Frame_239.png",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "logo_wkDQU6",
+        "logo_RFyUiM",
+        "logo_QYKbVV",
+        "logo_j6GRVq",
+        "logo_6nbeJN"
+      ],
+      "disabled": true,
+      "name": "Logo carousel",
+      "settings": {
+        "animation": "",
+        "setwidth": "container",
+        "bgsection": "#f3c244",
+        "title_top": "Nature's Gift, Unprocessed Goodness",
+        "title": "The Journey of Purity",
+        "des": "",
+        "align-heading": "center",
+        "grayscale": false,
+        "arrows": false,
+        "draggable": true,
+        "dots": true,
+        "infinite": true,
+        "width_image": 100,
+        "slidestoshow": 4,
+        "slidescroll": 1,
+        "pd_items": 1,
+        "rows": "1",
+        "paddingsection": "30px 0px 30px 0px",
+        "paddingmobile": "40px 0px 40px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    },
+    "image_content_mdRhje": {
+      "type": "image-content",
+      "blocks": {
+        "text_block_AJeF7g": {
+          "type": "text_block",
+          "settings": {
+            "width": "100%",
+            "bgtext": "#fffef8",
+            "title_color": "rgba(0,0,0,0)",
+            "subtitle": "2007",
+            "title": "Our First Flagship Store in Shimla",
+            "size_text": "h2",
+            "text": "",
+            "answer_content": "<p>Our journey began in the picturesque hill town of Shimla, a winter wonderland known for its breathtaking landscapes. In 2007, we opened our first flagship café, redefining the café experience by infusing honey into a variety of delightful treats. This marked the beginning of our mission to promote the goodness of natural honey through a cozy and inviting space.<br/></p>",
+            "style_btn": "btn-underline btn-underline-white",
+            "button": "",
+            "link": "",
+            "enable_padding": false,
+            "align": "left"
+          }
+        },
+        "image_block_RxVbTA": {
+          "type": "image_block",
+          "settings": {
+            "image": "shopify://shop_images/Frame_431_fd33d572-afb8-4c1e-a23e-b4f787c5bacc.png"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_AJeF7g",
+        "image_block_RxVbTA"
+      ],
+      "disabled": true,
+      "settings": {
+        "animation": "",
+        "setwidth": "container-fluid",
+        "bgsection": "#fffef8",
+        "rangebg": 0,
+        "bgbefore": "rgba(0,0,0,0)",
+        "bg_pos": "left",
+        "enable_padding": false,
+        "align_center": true,
+        "paddingsection": "80px 0px 80px 0px",
+        "paddingmobile": "40px 0px 40px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    },
+    "image_content_YngW87": {
+      "type": "image-content",
+      "blocks": {
+        "image_block_UmyEBc": {
+          "type": "image_block",
+          "settings": {
+            "image": "shopify://shop_images/Frame_431_4_2.webp"
+          }
+        },
+        "text_block_nXKiD3": {
+          "type": "text_block",
+          "settings": {
+            "width": "100%",
+            "bgtext": "#fffef8",
+            "title_color": "rgba(0,0,0,0)",
+            "subtitle": "2009",
+            "title": "Expanding to Lakshman Jhula, Rishikesh",
+            "size_text": "h2",
+            "text": "",
+            "answer_content": "<p>In 2009, we opened our next experiential café near the iconic Lakshman Jhula, a spiritual and cultural hub visited by travelers and yoga enthusiasts from around the world. Nestled along the Ganges, this café became a haven for those seeking nourishing, honey-infused refreshments amidst serene surroundings</p>",
+            "style_btn": "btn-underline btn-underline-white",
+            "button": "",
+            "link": "",
+            "enable_padding": false,
+            "align": "left"
+          }
+        }
+      },
+      "block_order": [
+        "image_block_UmyEBc",
+        "text_block_nXKiD3"
+      ],
+      "disabled": true,
+      "settings": {
+        "animation": "",
+        "setwidth": "container-fluid",
+        "bgsection": "#fffef8",
+        "rangebg": 0,
+        "bgbefore": "rgba(0,0,0,0)",
+        "bg_pos": "left",
+        "enable_padding": true,
+        "align_center": true,
+        "paddingsection": "80px 0px 80px 0px",
+        "paddingmobile": "00px 0px 40px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    },
+    "image_content_XiRti4": {
+      "type": "image-content",
+      "blocks": {
+        "text_block_wQELnm": {
+          "type": "text_block",
+          "settings": {
+            "width": "100%",
+            "bgtext": "#fffef8",
+            "title_color": "rgba(0,0,0,0)",
+            "subtitle": "2014",
+            "title": "A New Destination at Ram Jhula, Rishikesh",
+            "size_text": "h2",
+            "text": "",
+            "answer_content": "<p>Continuing our growth in Rishikesh, we opened another outlet near Ram Jhula in 2014. This café not only served as a cozy retreat for locals and tourists but also embodied our commitment to offering high-quality, ethically sourced honey products. Whether it was travelers exploring spirituality or adventure seekers pausing for a break, our Ram Jhula café became a beloved stop for all.</p>",
+            "style_btn": "btn-underline btn-underline-white",
+            "button": "",
+            "link": "",
+            "enable_padding": false,
+            "align": "left"
+          }
+        },
+        "image_block_yqfmjV": {
+          "type": "image_block",
+          "settings": {
+            "image": "shopify://shop_images/Frame_431_4_3.webp"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_wQELnm",
+        "image_block_yqfmjV"
+      ],
+      "disabled": true,
+      "settings": {
+        "animation": "",
+        "setwidth": "container-fluid",
+        "bgsection": "#fffef8",
+        "rangebg": 0,
+        "bgbefore": "rgba(0,0,0,0)",
+        "bg_pos": "left",
+        "enable_padding": true,
+        "align_center": true,
+        "paddingsection": "80px 0px 80px 0px",
+        "paddingmobile": "00px 0px 40px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    },
+    "image_content_pRD4cE": {
+      "type": "image-content",
+      "blocks": {
+        "image_block_XqeUpT": {
+          "type": "image_block",
+          "settings": {
+            "image": "shopify://shop_images/Frame_431_3.png"
+          }
+        },
+        "text_block_akXa9n": {
+          "type": "text_block",
+          "settings": {
+            "width": "100%",
+            "bgtext": "#fffef8",
+            "title_color": "rgba(0,0,0,0)",
+            "subtitle": "2022",
+            "title": "Opening in Sonipat at O.P. Jindal University",
+            "size_text": "h2",
+            "text": "",
+            "answer_content": "<p>In 2022, we took the Honey Hut experience to the academic and cultural hub of O.P. Jindal University in Sonipat. Designed as a space where students and faculty could relax, unwind, and enjoy nutritious honey-based beverages and bites, this café quickly became a go-to destination. By introducing the concept of an experiential café within an educational setting, we reinforced our commitment to spreading awareness about the benefits of honey while providing a vibrant social space.</p>",
+            "style_btn": "btn-underline btn-underline-white",
+            "button": "",
+            "link": "",
+            "enable_padding": false,
+            "align": "left"
+          }
+        }
+      },
+      "block_order": [
+        "image_block_XqeUpT",
+        "text_block_akXa9n"
+      ],
+      "disabled": true,
+      "settings": {
+        "animation": "",
+        "setwidth": "container-fluid",
+        "bgsection": "#fffef8",
+        "rangebg": 0,
+        "bgbefore": "rgba(0,0,0,0)",
+        "bg_pos": "left",
+        "enable_padding": true,
+        "align_center": true,
+        "paddingsection": "60px 0px 60px 0px",
+        "paddingmobile": "40px 0px 40px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    },
+    "image_content_bNgcaL": {
+      "type": "image-content",
+      "blocks": {
+        "text_block_AQ3rNK": {
+          "type": "text_block",
+          "settings": {
+            "width": "100%",
+            "bgtext": "#fffef8",
+            "title_color": "rgba(0,0,0,0)",
+            "subtitle": "2023",
+            "title": "Revamping Honey Hut: Embracing Nature’s Sweetest Gift",
+            "size_text": "h2",
+            "text": "",
+            "answer_content": "<p>In today's health-conscious world, the need to replace refined sugar with natural alternatives has never been greater. Our journey began with the launch of our premium acacia honey, presented in an elegantly crafted apple jar bottle—a symbol of purity and nature’s bounty. This was soon followed by the introduction of bee pollen, one of the most underrated yet nutritionally powerful superfoods from the<br/>hive. Expanding our offerings, we curated a selection of honey-infused teas, carefully blending the richness of honey with aromatic herbs for a soothing and nourishing experience.<br/></p>",
+            "style_btn": "btn-underline btn-underline-white",
+            "button": "",
+            "link": "",
+            "enable_padding": false,
+            "align": "left"
+          }
+        },
+        "image_block_eKi9wB": {
+          "type": "image_block",
+          "settings": {
+            "image": "shopify://shop_images/Frame_431_4.png"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_AQ3rNK",
+        "image_block_eKi9wB"
+      ],
+      "disabled": true,
+      "settings": {
+        "animation": "",
+        "setwidth": "container-fluid",
+        "bgsection": "#fffef8",
+        "rangebg": 0,
+        "bgbefore": "rgba(0,0,0,0)",
+        "bg_pos": "left",
+        "enable_padding": true,
+        "align_center": true,
+        "paddingsection": "60px 0px 60px 0px",
+        "paddingmobile": "00px 0px 40px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    },
+    "image_content_t946JE": {
+      "type": "image-content",
+      "blocks": {
+        "image_block_BtWLVm": {
+          "type": "image_block",
+          "settings": {
+            "image": "shopify://shop_images/Frame_431_4_1.webp"
+          }
+        },
+        "text_block_CPNayM": {
+          "type": "text_block",
+          "settings": {
+            "width": "100%",
+            "bgtext": "#fffef8",
+            "title_color": "rgba(0,0,0,0)",
+            "subtitle": "2024",
+            "title": "The Launch of Café Honey Hut in Greater Noida",
+            "size_text": "h2",
+            "text": "",
+            "answer_content": "<p>Marking another milestone, we opened our fifth café in 2024 in the lush and upscale neighborhood of Jaypee Greens, Greater Noida. This café is a perfect blend of warmth and vibrancy, featuring bright bee illustrations, educational insights into beekeeping, and a menu crafted around honey as the star ingredient. Designed to be both an inviting social hub and an informative space, our Greater Noida outlet continues the Honey Hut tradition of offering a wholesome and immersive experience for honey lovers.</p>",
+            "style_btn": "btn-underline btn-underline-white",
+            "button": "",
+            "link": "",
+            "enable_padding": false,
+            "align": "left"
+          }
+        }
+      },
+      "block_order": [
+        "image_block_BtWLVm",
+        "text_block_CPNayM"
+      ],
+      "disabled": true,
+      "settings": {
+        "animation": "",
+        "setwidth": "container-fluid",
+        "bgsection": "#fffef8",
+        "rangebg": 0,
+        "bgbefore": "rgba(0,0,0,0)",
+        "bg_pos": "left",
+        "enable_padding": true,
+        "align_center": true,
+        "paddingsection": "60px 0px 60px 0px",
+        "paddingmobile": "40px 0px 40px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    },
+    "image_content_3hmMrm": {
+      "type": "image-content",
+      "blocks": {
+        "text_block_yynkG8": {
+          "type": "text_block",
+          "settings": {
+            "width": "100%",
+            "bgtext": "#fffef8",
+            "title_color": "rgba(0,0,0,0)",
+            "subtitle": "May 2024",
+            "title": "Cafe Honey Hut, Greater Noida",
+            "size_text": "h2",
+            "text": "",
+            "answer_content": "<p>Located in the posh and verdant society of Jaypee Greens, Greater Noida, we opened our fifth cafe on 11th May, 2024. It Is a cosy and vibrant space teeming with bright bee illustrations and hive-related knowledge.</p>",
+            "style_btn": "btn-underline btn-underline-white",
+            "button": "",
+            "link": "",
+            "enable_padding": false,
+            "align": "left"
+          }
+        },
+        "image_block_zbDdzb": {
+          "type": "image_block",
+          "settings": {
+            "image": "shopify://shop_images/Frame_431_4_1.webp"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_yynkG8",
+        "image_block_zbDdzb"
+      ],
+      "disabled": true,
+      "settings": {
+        "animation": "",
+        "setwidth": "container-fluid",
+        "bgsection": "#fffef8",
+        "rangebg": 0,
+        "bgbefore": "rgba(0,0,0,0)",
+        "bg_pos": "left",
+        "enable_padding": false,
+        "align_center": true,
+        "paddingsection": "60px 0px 100px 0px",
+        "paddingmobile": "0px 0px 100px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    }
+  },
+  "order": [
+    "hero_video_NtERMz",
+    "parallax_banner_GrF3cN",
+    "main",
+    "background_gif_video_rDmrA4",
+    "custom_html_two_column_DPFExR",
+    "advanced_content_yg98fk",
+    "carousel_custom_J7VehF",
+    "s_team_member_id8LPE",
+    "custom_horizontal_slider_XJ8i7j",
+    "carousel_custom_Wrt43q",
+    "brand_carousel_68FbU9",
+    "image_content_mdRhje",
+    "image_content_YngW87",
+    "image_content_XiRti4",
+    "image_content_pRD4cE",
+    "image_content_bNgcaL",
+    "image_content_t946JE",
+    "image_content_3hmMrm"
+  ]
+}

@@ -1,0 +1,143 @@
+<div class="cafe-section-box">
+  <h3 class="cafe-title">CAFE SECTION </h3>
+
+  <p class="cafe-desc">
+    Have a question? Give us a call or fill out the contact form. We’d love to hear from you
+  </p>
+
+  <ul class="cafe-info-list">
+    <li>
+      <span class="cafe-icon">🏠</span>
+      123 Sky Tower, West 21th Street, Suite 721, NY
+    </li>
+
+    <li>
+      <span class="cafe-icon">📱</span>
+      +844 123 456 789
+    </li>
+
+    <li>
+      <span class="cafe-icon">✉️</span>
+      sale@yourcompany.com
+    </li>
+
+    <li>
+      <span class="cafe-icon">🌐</span>
+      www.example.com
+    </li>
+  </ul>
+
+  <!-- Enquiry Button -->
+  <div class="hh-float-btn cafe-enquiry-btn" onclick="toggleHHForm()">Enquire</div>
+</div>
+
+<!-- Popup Overlay -->
+<div id="hh-popup" class="hh-popup-overlay">
+  <div class="hh-popup-box">
+    <span class="hh-close" onclick="toggleHHForm()">&times;</span>
+
+    <!-- POWR FORM -->
+    <div class="powr-form-builder" id="e541d826_1765523476"></div>
+  </div>
+</div>
+
+<script src="https://www.powr.io/powr.js?platform=shopify"></script>
+
+<script>
+function toggleHHForm() {
+  var popup = document.getElementById("hh-popup");
+  popup.style.display = (popup.style.display === "flex") ? "none" : "flex";
+}
+</script>
+
+<style>
+.cafe-section-box {
+  background: #fff7d6;
+  padding: 25px;
+  border-radius: 16px;
+  max-width: 360px;
+}
+
+.cafe-title {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.cafe-desc {
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+
+.cafe-info-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px 0;
+}
+
+.cafe-info-list li {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 12px;
+  font-size: 15px;
+}
+
+.cafe-icon {
+  font-size: 18px;
+  margin-right: 10px;
+}
+
+/* Enquiry Button (Inside Box) */
+.cafe-enquiry-btn {
+  width: 120px;
+  text-align: center;
+  margin-top: 10px;
+  background: #ffb300;
+  color: #000;
+  padding: 10px 16px;
+  border-radius: 50px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cafe-enquiry-btn:hover {
+  transform: scale(1.05);
+}
+
+/* Popup Overlay */
+.hh-popup-overlay {
+  display: none;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.45);
+  justify-content: center;
+  align-items: center;
+  z-index: 999999;
+}
+
+/* Popup Content */
+.hh-popup-box {
+  background: #fff;
+  width: 90%;
+  max-width: 420px;
+  padding: 20px;
+  border-radius: 12px;
+  position: relative;
+  animation: hhPop .25s ease;
+}
+
+@keyframes hhPop {
+  from {transform: scale(0.8); opacity: 0;}
+  to {transform: scale(1); opacity: 1;}
+}
+
+.hh-close {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  font-size: 26px;
+  cursor: pointer;
+}
+</style>

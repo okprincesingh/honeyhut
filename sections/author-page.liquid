@@ -1,0 +1,279 @@
+{%- assign author = metaobject -%}
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+  .author-page {
+    font-family: 'Inter', sans-serif;
+    background: #FDFAF4;
+    color: #1A0F00;
+  }
+
+  .author-hero {
+    background: #1A0F00;
+    position: relative;
+    overflow: hidden;
+    padding: 80px 20px 120px;
+    text-align: center;
+  }
+
+  .author-hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='100'%3E%3Cpath d='M28 66L0 50V18L28 2l28 16v32L28 66zm0 0v34M0 50l28 16 28-16M28 2v32' fill='none' stroke='%23C8820A' stroke-opacity='0.12' stroke-width='1'/%3E%3C/svg%3E");
+    background-size: 56px 100px;
+  }
+
+  .author-hero-inner {
+    position: relative;
+    z-index: 1;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+  .author-photo-wrap {
+    position: relative;
+    display: inline-block;
+    margin-bottom: 24px;
+  }
+
+  .author-photo-ring {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    border: 3px solid #C8820A;
+    padding: 4px;
+    display: inline-block;
+  }
+
+  .author-photo {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .author-photo-badge {
+    position: absolute;
+    bottom: 4px;
+    right: 4px;
+    background: #C8820A;
+    color: #1A0F00;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 20px;
+  }
+
+  .author-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: 700;
+    color: #FDF6EC;
+    margin: 0 0 10px;
+    line-height: 1.15;
+  }
+
+  .author-role {
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #C8820A;
+    margin: 0;
+  }
+
+  .author-body {
+    max-width: 1200px;
+    margin: -60px auto 0;
+    padding: 0 20px 80px;
+    position: relative;
+    z-index: 2;
+  }
+
+  .author-card {
+    background: #FFFFFF;
+    border-radius: 16px;
+    border: 1px solid #EAD89C;
+    overflow: hidden;
+    margin-bottom: 20px;
+  }
+
+  .author-card-header {
+    background: #FDF6EC;
+    border-bottom: 1px solid #EAD89C;
+    padding: 18px 28px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .author-card-header-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #C8820A;
+    flex-shrink: 0;
+  }
+
+  .author-card-header span {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #A06810;
+  }
+
+  .author-card-body {
+    padding: 28px;
+  }
+
+  .author-bio {
+    font-size: 16px;
+    line-height: 1.85;
+    color: #3D2800;
+    margin: 0 0 20px;
+  }
+
+  .author-exp {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #FDF6EC;
+    border: 1px solid #EAD89C;
+    border-radius: 8px;
+    padding: 10px 16px;
+    font-size: 13px;
+    color: #7A5010;
+  }
+
+  .author-exp svg {
+    color: #C8820A;
+    flex-shrink: 0;
+  }
+
+  .author-divider {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin: 32px 0;
+    color: #C8820A;
+    font-size: 18px;
+    opacity: 0.4;
+  }
+
+  .author-divider::before,
+  .author-divider::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: #C8820A;
+    opacity: 0.3;
+  }
+
+  .author-cta-wrap {
+    text-align: center;
+    padding: 10px 0 20px;
+  }
+
+  .author-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: #C8820A;
+    color: #FDF6EC;
+    padding: 15px 36px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    transition: background 0.2s, transform 0.15s;
+  }
+
+  .author-cta:hover {
+    background: #A06810;
+    transform: translateY(-1px);
+  }
+
+  .author-cta svg {
+    transition: transform 0.2s;
+  }
+
+  .author-cta:hover svg {
+    transform: translateX(3px);
+  }
+
+  @media (max-width: 600px) {
+    .author-hero { padding: 60px 20px 100px; }
+    .author-card-body { padding: 20px; }
+    .author-photo-ring { width: 130px; height: 130px; }
+  }
+</style>
+
+<div class="author-page">
+
+  <div class="author-hero">
+    <div class="author-hero-inner">
+
+      {%- if author.photo != blank -%}
+        <div class="author-photo-wrap">
+          <div class="author-photo-ring">
+            <img
+              src="{{ author.photo | image_url: width: 400 }}"
+              alt="{{ author.name }}"
+              class="author-photo">
+          </div>
+          <span class="author-photo-badge">Author</span>
+        </div>
+      {%- endif -%}
+
+      <h1>{{ author.name }}</h1>
+      <p class="author-role">Honey Hut</p>
+
+    </div>
+  </div>
+
+  <div class="author-body">
+
+    <div class="author-card">
+      <div class="author-card-header">
+        <div class="author-card-header-dot"></div>
+        <span>About</span>
+      </div>
+      <div class="author-card-body">
+        <p class="author-bio">{{ author.bio }}</p>
+
+        {%- if author.experience != blank -%}
+          <div class="author-exp">
+            
+            <span><b>Experience</b> {{ author.experience | metafield_tag }} </span>
+          </div>
+        {%- endif -%}
+      </div>
+    </div>
+
+    <div class="author-divider" aria-hidden="true">✦</div>
+
+    <div class="author-cta-wrap">
+      <a href="/blogs/honey" class="author-cta">
+        View All Articles
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+        </svg>
+      </a>
+    </div>
+
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Author Page"
+}
+{% endschema %}

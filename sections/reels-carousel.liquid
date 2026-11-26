@@ -1,0 +1,323 @@
+{% schema %}
+{
+  "name": "Reels Carousel",
+  "settings": [
+    {
+      "type": "text",
+      "id": "main_heading",
+      "label": "Heading",
+      "default": "Our Reels"
+    },
+    {
+      "type": "text",
+      "id": "sub_heading",
+      "label": "Sub Heading",
+      "default": "Explore the Stories"
+    },
+    {
+      "type": "range",
+      "id": "section_width",
+      "label": "Section Max Width (px)",
+      "min": 600,
+      "max": 2000,
+      "step": 50,
+      "default": 1400
+    },
+
+    {
+      "type": "range",
+      "id": "margin_top",
+      "label": "Margin Top (px)",
+      "min": 0,
+      "max": 150,
+      "step": 5,
+      "default": 30
+    },
+    {
+      "type": "range",
+      "id": "margin_bottom",
+      "label": "Margin Bottom (px)",
+      "min": 0,
+      "max": 150,
+      "step": 5,
+      "default": 30
+    },
+
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Padding Top (px)",
+      "min": 0,
+      "max": 150,
+      "step": 5,
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Padding Bottom (px)",
+      "min": 0,
+      "max": 150,
+      "step": 5,
+      "default": 20
+    },
+
+    {
+      "type": "range",
+      "id": "desktop_view",
+      "label": "Reels per view (Desktop)",
+      "min": 1,
+      "max": 5,
+      "default": 3
+    },
+    {
+      "type": "range",
+      "id": "tablet_view",
+      "label": "Reels per view (Tablet)",
+      "min": 1,
+      "max": 4,
+      "default": 2
+    },
+    {
+      "type": "range",
+      "id": "mobile_view",
+      "label": "Reels per view (Mobile)",
+      "min": 1,
+      "max": 3,
+      "default": 1
+    }
+  ],
+
+  "blocks": [
+    {
+      "type": "reel",
+      "name": "Reel",
+      "settings": [
+        { "type": "text", "id": "video_url", "label": "Video URL (MP4)" },
+        { "type": "image_picker", "id": "image", "label": "Fallback Image" },
+        { "type": "text", "id": "product_title", "label": "Product Title" },
+        { "type": "text", "id": "product_price", "label": "Product Price" },
+        { "type": "url", "id": "product_link", "label": "Product Link (Buy Now)" }
+      ]
+    }
+  ],
+
+  "presets": [{ "name": "Reels Carousel" }]
+}
+{% endschema %}
+
+
+<!-- ⭐⭐ MAIN FIX — FULL SECTION WRAPPER ⭐⭐ -->
+<div class="reels-section-container"
+     style="
+       margin-top: {{ section.settings.margin_top }}px;
+       margin-bottom: {{ section.settings.margin_bottom }}px;
+       padding-top: {{ section.settings.padding_top }}px;
+       padding-bottom: {{ section.settings.padding_bottom }}px;
+     ">
+
+  <div class="reels-header">
+    <p>{{ section.settings.sub_heading }}</p>
+    <h2>{{ section.settings.main_heading }}</h2>
+    
+  </div>
+
+  <div class="reels-wrapper" style="max-width: {{ section.settings.section_width }}px; margin: auto;">
+    <div class="story-swiper swiper">
+      <div class="swiper-wrapper">
+
+        {% for block in section.blocks %}
+          <div class="swiper-slide story-card">
+
+            {% if block.settings.video_url != blank %}
+              <video muted loop playsinline preload="none" class="story-video"{% if block.settings.image != blank %} poster="{{ block.settings.image | image_url: width: 500 }}"{% endif %}>
+                <source data-src="{{ block.settings.video_url }}" type="video/mp4">
+              </video>
+            {% elsif block.settings.image != blank %}
+              <img src="{{ block.settings.image | image_url: width: 500 }}" class="story-img" alt="{{ block.settings.image.alt | default: block.settings.product_title | escape }}" loading="lazy" width="{{ block.settings.image.width }}" height="{{ block.settings.image.height }}">
+            {% endif %}
+
+            <div class="reel-info">
+              <h3>{{ block.settings.product_title }}</h3>
+              <p class="price">{{ block.settings.product_price }}</p>
+
+              {% if block.settings.product_link != blank %}
+                <a href="{{ block.settings.product_link }}" class="buy-btn">Buy Now →</a>
+              {% endif %}
+            </div>
+
+          </div>
+        {% endfor %}
+
+      </div>
+
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+    </div>
+  </div>
+
+</div> <!-- END MAIN WRAPPER -->
+
+
+<style>
+.reels-header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.reels-header p {
+  font-size: 16px;
+  opacity: 0.7;
+  margin: 0 0 5px;
+}
+
+.reels-header h2 {
+  font-size: 32px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.story-card,
+.story-card * {
+  box-sizing: border-box;
+}
+
+
+.story-swiper {
+  width: 100%;
+  padding: 10px 0;
+}
+
+.story-card {
+  width: 250px ;
+  height: 420px;
+  border-radius: 25px;
+  overflow: hidden;
+  position: relative;
+  background: #000;
+}
+
+.story-video,
+.story-img {
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+}
+
+.story-card::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 60%;
+  background: linear-gradient(to top, rgba(0,0,0,0.85), rgba(0,0,0,0.5), rgba(0,0,0,0));
+  z-index: 1;
+}
+
+.reel-info {
+  position: absolute;
+  bottom: 25px;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  width: 90%;
+  z-index: 2;
+  color: white;
+}
+
+.buy-btn {
+  display: inline-block;
+  padding: 9px 18px;
+  background: white;
+  color: black;
+  border-radius: 22px;
+  text-decoration: none;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  color: #fff !important;
+  background: rgba(0,0,0,0.45);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+.reel-info h3 {
+  color: #ffffff !important;
+}
+
+.reel-info .price {
+  color: #ffffff !important;
+}
+
+.buy-btn {
+  color: #ffffff !important;
+  background: transparent !important; /* optional – if button bg bhi hatani ho */
+  border: 2px solid #ffffff; /* optional */
+}
+
+@media and screen(max-width:768px){
+  .story-card{
+    width:170px;
+  }
+}
+
+</style>
+
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  new Swiper(".story-swiper", {
+    loop: true,
+    speed: 600,
+    autoplay: { delay: 1800, disableOnInteraction: false },
+
+    slidesPerView: 2, // ✅ Force 2 slides on mobile
+    spaceBetween: 15,
+
+    grabCursor: true,
+    simulateTouch: true, 
+    touchStartPreventDefault: false, 
+    preventInteractionOnTransition: false,
+
+    navigation: { 
+      nextEl: ".swiper-button-next",
+      prevEl: ".swiper-button-prev"
+    },
+
+    breakpoints: {
+      768: { 
+        slidesPerView: {{ section.settings.tablet_view }}
+      },
+      1024: { 
+        slidesPerView: {{ section.settings.desktop_view }}
+      }
+    }
+  });
+
+  // Reels are far below the fold. Fetch them only shortly before the visitor
+  // reaches this section instead of downloading every MP4 during page load.
+  var reelsSection = document.querySelector('#shopify-section-{{ section.id }}');
+  var loadReels = function() {
+    reelsSection.querySelectorAll('video source[data-src]').forEach(function(source) {
+      source.src = source.dataset.src;
+      source.removeAttribute('data-src');
+      source.parentElement.load();
+      source.parentElement.play().catch(function() {});
+    });
+  };
+  if ('IntersectionObserver' in window) {
+    var reelObserver = new IntersectionObserver(function(entries) {
+      if (entries[0].isIntersecting) {
+        loadReels();
+        reelObserver.disconnect();
+      }
+    }, { rootMargin: '400px 0px' });
+    reelObserver.observe(reelsSection);
+  } else {
+    loadReels();
+  }
+});
+</script>
+

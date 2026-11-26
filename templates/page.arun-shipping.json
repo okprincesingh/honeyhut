@@ -1,0 +1,386 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "background_gif_video_97xVec": {
+      "type": "background-gif-video",
+      "disabled": true,
+      "name": "Background Gif Video",
+      "settings": {
+        "animation": "",
+        "setwidth": "container",
+        "paddingsection": "0px 0px 0px 0px",
+        "paddingmobile": "60px 0px 60px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px",
+        "zindex": "0",
+        "bgsection": "#ffffff",
+        "link_video": "",
+        "subtop": "",
+        "banner_title": "",
+        "color_title": "#000000",
+        "des_banner": "",
+        "color_des": "#000000",
+        "countdown": "",
+        "text_link": "Show more",
+        "link": "",
+        "color_link": "#000000",
+        "color_btn": "#000000",
+        "border_btn": "#000000",
+        "bg_btn": "rgba(0,0,0,0)",
+        "text_align": "center",
+        "item_align": "center"
+      }
+    },
+    "page_heading_breadcrumbs_hDbjpm": {
+      "type": "page-heading-breadcrumbs",
+      "name": "Heading + Breadcrumbs",
+      "settings": {}
+    },
+    "page_title_wmaqpm": {
+      "type": "page-title",
+      "disabled": true,
+      "name": "Page Title",
+      "settings": {
+        "paddingsection": "0px 0px 0px 0px",
+        "paddingmobile": "40px 0px 40px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px",
+        "text_color": "#000000",
+        "bg_color": "#ffffff"
+      }
+    },
+    "image_content_E4ihDy": {
+      "type": "image-content",
+      "blocks": {
+        "text_block_nphEx7": {
+          "type": "text_block",
+          "settings": {
+            "width": "100%",
+            "bgtext": "#ffffff",
+            "title_color": "rgba(0,0,0,0)",
+            "subtitle": "",
+            "title": "",
+            "size_text": "h2",
+            "text": "<ul style=\"padding-left:20px; font-family:Arial, sans-serif; color:#333;\">\n  <li style=\"margin-bottom:10px;\">\n    At Honey Hut, we take great care while shipping and delivering our products.\n    That’s why we have partnered only with reputed national couriers.\n  </li>\n\n  <li style=\"margin-bottom:10px;\">\n    We ship orders between <span style=\"font-weight:bold;\">1 and 3 business days</span> from receiving the order,\n    unless there are unforeseen emergencies. Timelines for bulk orders are treated differently.\n  </li>\n\n  <li style=\"margin-bottom:10px;\">\n    Immediately upon shipping your order, we’ll send you an email\n    that will have the <span style=\"color:#b8860b;\">tracking details</span> of your order.\n    We know it’s not easy for you to wait for your favourite honey!\n  </li>\n\n  <li style=\"margin-bottom:10px;\">\n    To ensure timely delivery, please double check the phone number,\n    address, and pin code in the order form before placing the order.<br>\n    <span style=\"font-style:italic;\">Help us delight you!</span>\n  </li>\n</ul>",
+            "answer_content": "",
+            "style_btn": "btn-underline btn-underline-white",
+            "button": "discover now",
+            "link": "",
+            "enable_padding": true,
+            "align": "left"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_nphEx7"
+      ],
+      "name": "Image with text",
+      "settings": {
+        "animation": "",
+        "setwidth": "container",
+        "bgsection": "#ffffff",
+        "rangebg": 0,
+        "bgbefore": "rgba(0,0,0,0)",
+        "bg_pos": "left",
+        "enable_padding": true,
+        "align_center": true,
+        "paddingsection": "0px 0px 0px 0px",
+        "paddingmobile": "40px 0px 40px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "rich_text_wceGhF": {
+      "type": "rich-text",
+      "name": "Rich text",
+      "settings": {
+        "animation": "",
+        "setwidth": "container",
+        "bgsection": "#ffffff",
+        "title_top": "",
+        "title": "",
+        "text": "",
+        "align-heading": "center",
+        "paddingsection": "0px 0px 0px 0px",
+        "paddingmobile": "40px 0px 40px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    },
+    "faq_accordion_HzAWir": {
+      "type": "faq-accordion",
+      "blocks": {
+        "faq_U3YMfR": {
+          "type": "faq",
+          "settings": {
+            "faq_title": "What is acacia honey?",
+            "faq_des": "<p>Acacia honey is a type of honey that is produced from the nectar of acacia flowers. It is known for its light color and delicate floral taste.</p>"
+          }
+        },
+        "faq_7QNwGd": {
+          "type": "faq",
+          "settings": {
+            "faq_title": "What are the benefits of acacia honey?",
+            "faq_des": "<p>Acacia honey is known for its numerous health benefits, including its antibacterial and anti-inflammatory properties. It is also rich in antioxidants and may help improve digestion and boost the immune system.<br/></p>"
+          }
+        },
+        "faq_aBxJQF": {
+          "type": "faq",
+          "settings": {
+            "faq_title": "What is minimally processed honey?",
+            "faq_des": "<p>Minimally processed honey is honey that has not been heated, pasteurized, or filtered. This preserves the natural enzymes and nutrients found in honey, making it a healthier and more flavorful option.</p>"
+          }
+        },
+        "faq_qDHmjR": {
+          "type": "faq",
+          "settings": {
+            "faq_title": "What are the benefits of minimally processed honey?",
+            "faq_des": "<p>Minimally processed honey retains its natural enzymes, vitamins, and minerals, making it a healthier and more nutritious option than heavily processed honey. It also has a richer flavor and aroma.</p>"
+          }
+        },
+        "faq_QxpMBB": {
+          "type": "faq",
+          "settings": {
+            "faq_title": "Where does your honey come from?",
+            "faq_des": "<p>Our honey is sourced from responsible beekeepers who use sustainable and ethical practices. We work with local beekeepers to source our honey as much as possible, and our products are made with honey from various locations around the world.</p>"
+          }
+        },
+        "faq_4VCtWa": {
+          "type": "faq",
+          "settings": {
+            "faq_title": "What other products do you offer besides honey?",
+            "faq_des": "<p>We offer a variety of other honey-based products, including energy bars, lip balms, and handmade soap. All of our products are made with natural ingredients and are designed to provide the same health benefits as our minimally processed honey.</p>"
+          }
+        },
+        "faq_G8Bf7B": {
+          "type": "faq",
+          "settings": {
+            "faq_title": "Is your honey raw?",
+            "faq_des": "<p>Yes, most of our honey is <strong>raw</strong>. This means it is processed at  temperatures lower than 105°F (approximately 40.5° C) to preserve its natural enzymes and health benefits.</p>"
+          }
+        },
+        "faq_nXmDEi": {
+          "type": "faq",
+          "settings": {
+            "faq_title": "Do you sell only one type of honey?",
+            "faq_des": "<p>No,we offer a variety of mono-floral and multi-floral honeys, such as <strong>Lychee</strong>, <strong>Mustard</strong>, <strong>Eucalyptus</strong>, and <strong>Carom (Ajwain)</strong> honey. Each honey has a unique taste and aroma, depending on the type of flower the bees sourced the nectar from.<br/></p>"
+          }
+        },
+        "faq_CdXcaD": {
+          "type": "faq",
+          "settings": {
+            "faq_title": "How should I store my honey?",
+            "faq_des": "<p>Honey should be stored in a tightly sealed container in a cool, dry place away from direct sunlight. It does not need to be refrigerated, as this can cause it to crystallize more quickly.</p>"
+          }
+        },
+        "faq_4qKYnF": {
+          "type": "faq",
+          "settings": {
+            "faq_title": "Does honey have an expiry date?",
+            "faq_des": "<p>When stored correctly, honey essentially does not expire. However, we provide a 'Best Before' date of 18-24 months on the packaging to ensure you get the best possible flavor and quality.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq_U3YMfR",
+        "faq_7QNwGd",
+        "faq_aBxJQF",
+        "faq_qDHmjR",
+        "faq_QxpMBB",
+        "faq_4VCtWa",
+        "faq_G8Bf7B",
+        "faq_nXmDEi",
+        "faq_CdXcaD",
+        "faq_4qKYnF"
+      ],
+      "custom_css": [
+        "h4 {font-size: 16px;}"
+      ],
+      "name": "Faqs Accordion",
+      "settings": {
+        "animation": "",
+        "setwidth": "container",
+        "bgsection": "#ffffff",
+        "e_size": "auto",
+        "e_repeat": "no-repeat",
+        "e_pos": "center center",
+        "title_top": "Honey and Sourcing",
+        "title": "FAQs",
+        "des": "",
+        "align-heading": "center",
+        "title_size": "h4",
+        "e_first_open": true,
+        "e_reverse": true,
+        "e_small": true,
+        "left_html": "",
+        "e_right": false,
+        "paddingsection": "0px 0px 0px 0px",
+        "paddingmobile": "10px 0px 01px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    },
+    "faq_accordion_7NrePQ": {
+      "type": "faq-accordion",
+      "blocks": {
+        "faq_myDCEX": {
+          "type": "faq",
+          "settings": {
+            "faq_title": "Do your cafes offer honey-based drinks or food?",
+            "faq_des": "<p>Yes! Our cafe menu features several signature items, such as Honey-Lemon Ginger Tea, Coffee alternatives sweetened with honey, and Salads with honey-based dressings. We also use honey instead of refined sugar in many of our baked goods.</p>"
+          }
+        },
+        "faq_HrX9pP": {
+          "type": "faq",
+          "settings": {
+            "faq_title": "Where are your cafe locations?",
+            "faq_des": "<p>Our cafes are located in [Name of City 1], [Name of City 2], and [Name of City 3]. You can find the exact addresses and opening hours by visiting the 'Locations' tab on our website.<br/></p>"
+          }
+        },
+        "faq_qmNtJc": {
+          "type": "faq",
+          "settings": {
+            "faq_title": "Can I sample different honey flavors at your cafe?",
+            "faq_des": "<p>Absolutely! We offer honey tasting flights at the cafe, allowing you to experience the unique flavors of our different honey varieties before making a purchase.</p>"
+          }
+        },
+        "faq_HAj944": {
+          "type": "faq",
+          "settings": {
+            "faq_title": "Are there any Vegan or Gluten-Free options available at your cafe?",
+            "faq_des": "<p>We understand diverse dietary needs. We offer several delicious gluten-free snacks and vegan-friendly beverage options. Please check the menu for vegan/gluten-free icons or ask our staff for assistance.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq_myDCEX",
+        "faq_HrX9pP",
+        "faq_qmNtJc",
+        "faq_HAj944"
+      ],
+      "custom_css": [
+        "h4 {font-size: 16px;}"
+      ],
+      "name": "Faqs Accordion",
+      "settings": {
+        "animation": "",
+        "setwidth": "container",
+        "bgsection": "#f3c244",
+        "e_size": "auto",
+        "e_repeat": "no-repeat",
+        "e_pos": "center center",
+        "title_top": "Cafe and Products",
+        "title": "FAQs",
+        "des": "",
+        "align-heading": "center",
+        "title_size": "h4",
+        "e_first_open": true,
+        "e_reverse": true,
+        "e_small": true,
+        "left_html": "",
+        "e_right": false,
+        "paddingsection": "20px 0px 0px 0px",
+        "paddingmobile": "10px 0px 01px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    },
+    "faq_accordion_HDqCUY": {
+      "type": "faq-accordion",
+      "blocks": {
+        "faq_T87qjw": {
+          "type": "faq",
+          "settings": {
+            "faq_title": "Do you provide shipping for online orders?",
+            "faq_des": "<p>Yes, we provide shipping all across India. You can view the shipping charges and estimated delivery time based on your pincode at the time of checkout.</p>"
+          }
+        },
+        "faq_jHmfzD": {
+          "type": "faq",
+          "settings": {
+            "faq_title": "What should I do if my honey crystallizes?",
+            "faq_des": "<p>Crystallization is a natural and normal process for pure, raw honey. To reliquify it, simply place the honey jar in a bowl of warm water (around 40°C) until it returns to a liquid state. Do not heat it directly<br/></p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq_T87qjw",
+        "faq_jHmfzD"
+      ],
+      "custom_css": [
+        "h4 {font-size: 16px;}"
+      ],
+      "name": "Faqs Accordion",
+      "settings": {
+        "animation": "",
+        "setwidth": "container",
+        "bgsection": "#ffffff",
+        "e_size": "auto",
+        "e_repeat": "no-repeat",
+        "e_pos": "center center",
+        "title_top": "Ordering and Shipping",
+        "title": "FAQs",
+        "des": "",
+        "align-heading": "center",
+        "title_size": "h4",
+        "e_first_open": true,
+        "e_reverse": true,
+        "e_small": true,
+        "left_html": "",
+        "e_right": false,
+        "paddingsection": "20px 0px 0px 0px",
+        "paddingmobile": "10px 0px 01px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    },
+    "176552513939994a87": {
+      "type": "apps",
+      "settings": {
+        "animation": "",
+        "paddingsection": "0px 0px 0px 0px",
+        "paddingmobile": "60px 0px 60px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px",
+        "bgsection": "#ffffff"
+      }
+    },
+    "17655251419dfe9258": {
+      "type": "apps",
+      "settings": {
+        "animation": "",
+        "paddingsection": "0px 0px 0px 0px",
+        "paddingmobile": "60px 0px 60px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px",
+        "bgsection": "#ffffff"
+      }
+    }
+  },
+  "order": [
+    "background_gif_video_97xVec",
+    "page_heading_breadcrumbs_hDbjpm",
+    "page_title_wmaqpm",
+    "image_content_E4ihDy",
+    "main",
+    "rich_text_wceGhF",
+    "faq_accordion_HzAWir",
+    "faq_accordion_7NrePQ",
+    "faq_accordion_HDqCUY",
+    "176552513939994a87",
+    "17655251419dfe9258"
+  ]
+}

@@ -1,0 +1,79 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "cart-template",
+      "settings": {
+        "cart_notes_enable": false
+      }
+    },
+    "2979a36a-c6b2-4ef9-a5cc-d84aa4da690b": {
+      "type": "product-list-swiper",
+      "disabled": true,
+      "settings": {
+        "animation": "",
+        "setwidth": "container",
+        "bgsection": "#ffffff",
+        "title_top": "recomment",
+        "title": "You May Also Like",
+        "des": "",
+        "align-heading": "left",
+        "collection": "acacia-honey",
+        "limit": 30,
+        "perviewDesktop": 4,
+        "spaceBetween": 30,
+        "nowrap": false,
+        "arrows": true,
+        "scrollbar": false,
+        "paddingsection": "40px 0px 40px 0px",
+        "paddingmobile": "40px 0px 40px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    },
+    "product_list_ekLT6f": {
+      "type": "product-list",
+      "name": "Product list (carousel)",
+      "settings": {
+        "animation": "",
+        "device_visibility": "all",
+        "setwidth": "container",
+        "bgsection": "#ffffff",
+        "countdown_header": "",
+        "title_top": "",
+        "title": "You May Also Like",
+        "des": "",
+        "button_bottom": "",
+        "link_button_bottom": "shopify://collections",
+        "align-heading": "center",
+        "collection": "acacia-honey",
+        "arrows": true,
+        "draggable": true,
+        "dots": false,
+        "infinite": true,
+        "border_content": false,
+        "rows": "1",
+        "style_section": "style_1",
+        "limit": 20,
+        "show": 4,
+        "paddingsection": "0px 0px 0px 0px",
+        "paddingmobile": "40px 0px 40px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "2979a36a-c6b2-4ef9-a5cc-d84aa4da690b",
+    "product_list_ekLT6f"
+  ]
+}

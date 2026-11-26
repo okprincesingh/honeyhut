@@ -1,0 +1,665 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "slider_new_AQbMbE": {
+      "type": "Slider-new",
+      "blocks": {
+        "image_7GYL7z": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/HH_1600_x_750_px.webp",
+            "image_mobile": "shopify://shop_images/Untitled_design_1.webp",
+            "slider_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_7GYL7z"
+      ],
+      "custom_css": [],
+      "name": "Slider Main",
+      "settings": {
+        "setwidthout": "full",
+        "slideshow_height_adapt": "full-header",
+        "slideshow_height_mobile": "full",
+        "setwidth": "container-fluid",
+        "style_section": "style_1",
+        "slideshow_mobile": true,
+        "autorotate": false,
+        "autorotate_speed": 5,
+        "anim_slideshow": "fade",
+        "e_arrow": false,
+        "color_arrow": "#000000",
+        "bg_arrow": "#ffffff",
+        "opacity_arrow": 1,
+        "e_dot": true,
+        "slide_dot": "square",
+        "color_dot_nav": "#000000",
+        "color_dot_active": "#c99a5c"
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "image_content_NCk7fj": {
+      "type": "image-content",
+      "blocks": {
+        "text_block_9Ui9fi": {
+          "type": "text_block",
+          "settings": {
+            "width": "100%",
+            "bgtext": "#ffffff",
+            "title_color": "rgba(0,0,0,0)",
+            "subtitle": "",
+            "title": "The Sweet Journey of Honey Hut",
+            "size_text": "h2",
+            "text": "",
+            "answer_content": "<p>At Honey Hut, every cup, every jar and every experience is built on one belief: nature knows best.<br/>What started out as a mere concept in the hills, to serve coffee, bakes, and daily goodness, infused with pure honey, has been transformed into a cozy nature-inspired cafe brand, where wellness and taste meet. Our cafes are very serene like the mountains surrounding, we have honeyed drinks, nutritious meals, and a homely environment where you can rest, breathe, and relax.<br/>Honey Hut is based on the idea of the purity of life, the comfort, and natural life created by combining the coziness of a cafe and the health benefits of honey to establish a lifestyle that is based on the purest, most comfortable, and natural things in life.<br/>Our Honey and natural product range is an extension of this café experience.<br/>From pure honey to bee pollen, teas and clean skincare, every product is crafted with same promise you will find in our cafes, authenticity, purity and deep respect towards the bees who make it all possible. Every single product is sustainably procured, and prepared thoughtfully to deliver the goodness of nature to your home.<br/>When you walk into a Honey Hut Cafe or grab a hold of a Honey Hut product, you step into a world where honey is not just an ingredient- it’s a way of life.<br/>We invite you to experience warmth in every cup and wellness in every jar.<br/>Welcome to Honey Hut- where nature’s sweetness becomes part of your everyday story.</p><p> </p>",
+            "style_btn": "btn-underline btn-underline-white",
+            "button": "",
+            "link": "",
+            "enable_padding": true,
+            "align": "left"
+          }
+        },
+        "image_block_YEKK7V": {
+          "type": "image_block",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Frame_431.png"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_9Ui9fi",
+        "image_block_YEKK7V"
+      ],
+      "settings": {
+        "animation": "",
+        "setwidth": "container-fluid",
+        "bgsection": "#ffffff",
+        "rangebg": 0,
+        "bgbefore": "rgba(0,0,0,0)",
+        "bg_pos": "left",
+        "enable_padding": true,
+        "align_center": true,
+        "paddingsection": "20px 0px 30px 0px",
+        "paddingmobile": "20px 0px 20px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    },
+    "image_with_text_YH8a8h": {
+      "type": "image-with-text",
+      "blocks": {
+        "slide_WWzabh": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/Mall_Road_Shimla.webp",
+            "image_position": "left",
+            "subheading": "",
+            "heading": "Mall Road, Shimla",
+            "text": "<p>Perched on the iconic Mall Road in Shimla, our café blends the charm of a hill station with the warmth of natural honey. Designed as a cozy retreat from the bustling streets, cafe Honey Hut welcomes visitors to unwind with a cup of honey-infused coffee while enjoying breathtaking views of the valleys and distant snow-capped peaks. Our menu features a selection of honey-based beverages, baked treats, and light bites, each prepared to highlight the wholesome goodness of pure honey. <br/><br/></p>",
+            "button_label": "",
+            "button_link": "",
+            "button_label_2": "",
+            "button_link_2": ""
+          }
+        },
+        "slide_b9t8q8": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/Lakshman_Jhula_Rishikesh.webp",
+            "image_position": "left",
+            "subheading": "",
+            "heading": "Lakshman Jhula, Rishikesh",
+            "text": "<p>Located near the famous Lakshman Jhula, this outlet offers a serene and welcoming space in the heart of Rishikesh, the ‘Yoga Capital of the World’. Designed for long, peaceful hours, this café is perfect for sipping coffee while reading a book or simply soaking in the spiritual energy of the Ganges. Our menu features a variety of freshly baked desserts, wholesome delicacies, and signature honey-infused drinks, making it the ideal retreat for travelers seeking a quiet moment of indulgence amidst their exploration of<br/>the holy town.</p>",
+            "button_label": "",
+            "button_link": "",
+            "button_label_2": "",
+            "button_link_2": ""
+          }
+        },
+        "slide_BD4Hi7": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/Ram_jhula_a9e01d61-2d29-4275-a289-c73bdb17c76a.webp",
+            "image_position": "left",
+            "subheading": "",
+            "heading": "Ram Jhula, Rishikesh",
+            "text": "<p>Just a short walk from the revered Parmarth Niketan Ashram, Cafe Honey Hut at Ram Jhula is the perfect place to start your day on a healthy note. Surrounded by vibrant souvenir shops selling crystals, gems, and spiritual artifacts, this café provides a tranquil escape for those wandering through the lively streets of Rishikesh. Whether you're in search of a nutritious honey-laced coffee, a quick energy boost, or a light, wholesome meal, our menu caters to health-conscious visitors and spiritual seekers alike.</p>",
+            "button_label": "",
+            "button_link": "",
+            "button_label_2": "",
+            "button_link_2": ""
+          }
+        },
+        "slide_fCkpxP": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Jaypee_Greens_Greater_Noida.webp",
+            "image_position": "left",
+            "subheading": "",
+            "heading": "Jaypee Greens, Greater Noida",
+            "text": "<p>Situated in the lush and upscale community of Jaypee Greens, Greater Noida, our fifth Honey Hut outlet is a charming and vibrant café adorned with lively bee-themed illustrations. Whether you're looking for a cozy spot to unwind or a quick grab-and-go option, our café offers a thoughtfully curated menu featuring wholesome and innovative treats. Indulge in our signature almond bee pollen croissants, delight in the rich flavors of our honey-misu—our special twist on the classic tiramisu—or sip on refreshing honey-infused beverages, all made from the nest natural ingredients.</p>",
+            "button_label": "",
+            "button_link": "",
+            "button_label_2": "",
+            "button_link_2": ""
+          }
+        },
+        "slide_47EqaP": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/NSL_Tech_Park_Noida_1.webp",
+            "image_position": "left",
+            "subheading": "",
+            "heading": "NSL Tech Park, Noida",
+            "text": "<p>Located in the heart of NSL Tech Park, Tower 2, Noida, this Honey Hut café is designed for moments that matter between meetings, during coffee breaks, or while winding down after a long workday.<br/>A modern, high-energy space rooted in natural goodness, we bring together wholesome flavours and mindful indulgence. From freshly brewed coffee sweetened naturally with honey to quick bites crafted using clean ingredients, our menu is curated to fuel both focus and comfort.<br/>Whether you’re grabbing your morning caffeine, hosting an informal catch-up, or stepping out for a mindful pause, Honey Hut NSL Tech Park offers a refreshing escape, where simplicity meets taste, and every sip feels just right.</p>",
+            "button_label": "",
+            "button_link": "",
+            "button_label_2": "",
+            "button_link_2": ""
+          }
+        },
+        "slide_yW4Ya6": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/O_P_Jindal_University_Sonipat.webp",
+            "image_position": "left",
+            "subheading": "",
+            "heading": "O P Jindal University, Sonipat",
+            "text": "<p>A buzzing hub for students and faculty alike, Cafe Honey Hut at O.P. Jindal University, Sonipat, is a favorite gathering spot for young minds seeking inspiration over a cup of coffee. The inviting and relaxed ambiance makes it an ideal place for brainstorming sessions, casual meet-ups, or quiet study breaks. Alongside a diverse menu of delicious honey-infused drinks and baked goodies, the café also features a<br/>selection of natural products.</p>",
+            "button_label": "",
+            "button_link": "",
+            "button_label_2": "",
+            "button_link_2": ""
+          }
+        },
+        "slide_KxkxNK": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/DLF_Cyber_City_Gurugram.webp",
+            "image_position": "left",
+            "subheading": "",
+            "heading": "DLF Cyber City, Gurugram",
+            "text": "<p>Located inside MODERN BAZAR at DLF Cyber City, Gurugram, this Honey Hut outlet is designed for life on the move. A compact, takeaway-focused space serving quick, feel-good bites and naturally sweetened beverages, perfect for busy workdays and coffee breaks in between.<br/>Grab a coffee before heading to the office or pick up a wholesome treat on the go, our menu offers familiar favourites crafted with clean ingredients and the goodness of honey. Simple, quick, and satisfying just the way a workday pick-me-up should be.<br/></p>",
+            "button_label": "",
+            "button_link": "",
+            "button_label_2": "",
+            "button_link_2": ""
+          }
+        },
+        "slide_Qq6NdR": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/namaste-darbar.jpg",
+            "image_position": "left",
+            "subheading": "",
+            "heading": "Namaste Dwaar, Muzaffarnagar",
+            "text": "<p>In 2026, Honey Hut brings its experience to Namaste Dwaar, Mansurpur, Muzaffarnagar — a popular destination for travellers along the Delhi–Haridwar highway. Set amidst a peaceful countryside setting, this new café offers guests a refreshing place to pause, relax, and enjoy the goodness of honey.</p><p>From naturally sweetened beverages and delicious bites to the warm, welcoming spirit of Honey Hut, our café adds a wholesome touch to every journey. Whether you're taking a break from the road, spending time with family, or exploring Namaste Dwaar, Honey Hut is here to make your stop a little sweeter.</p>",
+            "button_label": "",
+            "button_link": "",
+            "button_label_2": "",
+            "button_link_2": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_WWzabh",
+        "slide_b9t8q8",
+        "slide_BD4Hi7",
+        "slide_fCkpxP",
+        "slide_47EqaP",
+        "slide_yW4Ya6",
+        "slide_KxkxNK",
+        "slide_Qq6NdR"
+      ],
+      "custom_css": [],
+      "name": "Image Text Carousel",
+      "settings": {
+        "device_visibility": "all"
+      }
+    },
+    "custom_contact_form_CyfGXN": {
+      "type": "custom-contact-form",
+      "name": "Custom Contact Form",
+      "settings": {
+        "heading": "Apply For Franchise",
+        "subheading": "Fill in your details and we’ll connect with you soon."
+      }
+    },
+    "featured_collections_3_L3FHCX": {
+      "type": "featured-collections-3",
+      "blocks": {
+        "collection_Dm6qWC": {
+          "type": "collection",
+          "settings": {
+            "collection": "acacia-honey",
+            "image": "shopify://shop_images/image_9.png"
+          }
+        },
+        "collection_T6n49X": {
+          "type": "collection",
+          "settings": {
+            "collection": "bee-pollen",
+            "image": "shopify://shop_images/image_5.png"
+          }
+        },
+        "collection_wPWUQP": {
+          "type": "collection",
+          "settings": {
+            "collection": "skincare",
+            "image": "shopify://shop_images/image_7.png"
+          }
+        },
+        "collection_hDwNmy": {
+          "type": "collection",
+          "settings": {
+            "collection": "tea",
+            "image": "shopify://shop_images/image_8.png"
+          }
+        },
+        "collection_tdmiBr": {
+          "type": "collection",
+          "settings": {
+            "collection": "merch",
+            "image": "shopify://shop_images/image_39.png"
+          }
+        }
+      },
+      "block_order": [
+        "collection_Dm6qWC",
+        "collection_T6n49X",
+        "collection_wPWUQP",
+        "collection_hDwNmy",
+        "collection_tdmiBr"
+      ],
+      "custom_css": [],
+      "settings": {
+        "animation": "",
+        "setwidth": "container-fluid",
+        "bgsection": "#ffffff",
+        "title_top": "",
+        "title": "Our Collections",
+        "des": "",
+        "button_bottom": "Shop All",
+        "link_button_bottom": "shopify://collections/all",
+        "align-heading": "left",
+        "stylecollection": "nameanditem",
+        "size_image_col": "auto",
+        "color": "#000000",
+        "bg_overlay": "#222222",
+        "enable_gradient": false,
+        "opacity_overlay": 0,
+        "size_title": "h4",
+        "button_link": "shopify://collections",
+        "button": "Shop All",
+        "perviewDesktop": 5,
+        "spaceBetween": 10,
+        "nowrap": false,
+        "arrows": false,
+        "scrollbar": false,
+        "paddingsection": "0px 0px 80px 0px",
+        "paddingmobile": "00px 0px 40px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    },
+    "text_beside_image_hPtqrT": {
+      "type": "text-beside-image",
+      "name": "Image with Text",
+      "settings": {
+        "image": "shopify://shop_images/Mall_Road_Shimla.webp",
+        "subheading": "2007",
+        "heading": "Our First Flagship Store in Shimla",
+        "paragraph": "<p>Our journey began in the picturesque hill town of Shimla, a winter wonderland known for its breathtaking landscapes. In 2007, we opened our first flagship cafe, redefining the cafe experience by infusing honey into a variety of delightful treats. This marked the beginning of our mission to promote the goodness of natural honey through a cozy and inviting space.</p>",
+        "image_position": "left"
+      }
+    },
+    "text_beside_image_q9HAbB": {
+      "type": "text-beside-image",
+      "name": "Image with Text",
+      "settings": {
+        "image": "shopify://shop_images/Lakshman_Jhula_Rishikesh.webp",
+        "subheading": "2009",
+        "heading": "Expanding to Lakshman Jhula, Rishikesh",
+        "paragraph": "<p>In 2009, we opened our next experiential café near the iconic Lakshman Jhula, a spiritual and cultural hub visited by travelers and yoga enthusiasts from around the world. Nestled along the Ganges, this café became a haven for those seeking nourishing, honey-infused refreshments amidst serene surroundings</p>",
+        "image_position": "left"
+      }
+    },
+    "text_beside_image_mm3ja6": {
+      "type": "text-beside-image",
+      "name": "Image with Text",
+      "settings": {
+        "image": "shopify://shop_images/Ram_jhula_a9e01d61-2d29-4275-a289-c73bdb17c76a.webp",
+        "subheading": "2014",
+        "heading": "A New Destination at Ram Jhula, Rishikesh",
+        "paragraph": "<p>Continuing our growth in Rishikesh, we opened another outlet near Ram Jhula in 2014. This café not only served as a cozy retreat for locals and tourists but also embodied our commitment to offering high-quality, ethically sourced honey products. Whether it was travelers exploring spirituality or adventure seekers pausing for a break, our Ram Jhula café became a beloved stop for all.</p>",
+        "image_position": "left"
+      }
+    },
+    "text_beside_image_g4ezkk": {
+      "type": "text-beside-image",
+      "name": "Image with Text",
+      "settings": {
+        "image": "shopify://shop_images/O_P_Jindal_University_Sonipat.webp",
+        "subheading": "2022",
+        "heading": "Opening in Sonipat at O.P. Jindal University",
+        "paragraph": "<p>In 2022, we took the Honey Hut experience to the academic and cultural hub of O.P. Jindal University in Sonipat. Designed as a space where students and faculty could relax, unwind, and enjoy nutritious honey-based beverages and bites, this café quickly became a go-to destination. By introducing the concept of an experiential café within an educational setting, we reinforced our commitment to spreading awareness about the benefits of honey while providing a vibrant social space.</p>",
+        "image_position": "left"
+      }
+    },
+    "text_beside_image_Q6CaVF": {
+      "type": "text-beside-image",
+      "disabled": true,
+      "name": "Image with Text",
+      "settings": {
+        "image": "shopify://shop_images/NSL_Tech_Park_Noida_1.webp",
+        "subheading": "2025",
+        "heading": "NSL Tech Park, Noida",
+        "paragraph": "<p>Located in the heart of NSL Tech Park, Tower 2, Noida, this Honey Hut café is designed for moments that matter between meetings, during coffee breaks, or while winding down after a long workday.<br/>A modern, high-energy space rooted in natural goodness, we bring together wholesome flavours and mindful indulgence. From freshly brewed coffee sweetened naturally with honey to quick bites crafted using clean ingredients, our menu is curated to fuel both focus and comfort.<br/>Whether you’re grabbing your morning caffeine, hosting an informal catch-up, or stepping out for a mindful pause, Honey Hut NSL Tech Park offers a refreshing escape, where simplicity meets taste, and every sip feels just right.</p>",
+        "image_position": "left"
+      }
+    },
+    "text_beside_image_kWNFRx": {
+      "type": "text-beside-image",
+      "name": "Image with Text",
+      "settings": {
+        "image": "shopify://shop_images/DLF_Cyber_City_Gurugram.webp",
+        "subheading": "2026",
+        "heading": "DLF Cyber City, Gurugram",
+        "paragraph": "<p>Located inside MODERN BAZAR at DLF Cyber City, Gurugram, this Honey Hut outlet is designed for life on the move. A compact, takeaway-focused space serving quick, feel-good bites and naturally sweetened beverages, perfect for busy workdays and coffee breaks in between.<br/>Grab a coffee before heading to the office or pick up a wholesome treat on the go, our menu offers familiar favourites crafted with clean ingredients and the goodness of honey. Simple, quick, and satisfying just the way a workday pick-me-up should be.<br/>At Honey Hut DLF Cyber City, it’s all about great taste, zero fuss, and natural sweetness ready when you are.</p>",
+        "image_position": "left"
+      }
+    },
+    "text_beside_image_zPcgkq": {
+      "type": "text-beside-image",
+      "name": "Image with Text",
+      "settings": {
+        "image": "shopify://shop_images/namaste-darbar.jpg",
+        "subheading": "2026",
+        "heading": "Namaste Dwaar",
+        "paragraph": "<p>In 2026, Honey Hut brings its experience to Namaste Dwaar, Mansurpur, Muzaffarnagar — a popular destination for travellers along the Delhi–Haridwar highway. Set amidst a peaceful countryside setting, this new café offers guests a refreshing place to pause, relax, and enjoy the goodness of honey.</p><p>From naturally sweetened beverages and delicious bites to the warm, welcoming spirit of Honey Hut, our café adds a wholesome touch to every journey. Whether you're taking a break from the road, spending time with family, or exploring Namaste Dwaar, Honey Hut is here to make your stop a little sweeter.</p>",
+        "image_position": "left"
+      }
+    },
+    "17892119557313cfd6": {
+      "type": "_blocks",
+      "settings": {}
+    },
+    "image_content_6_RQMkXc": {
+      "type": "image-content-6",
+      "blocks": {
+        "text_block_PhqzbM": {
+          "type": "text_block",
+          "settings": {
+            "bgtext": "#ffffff",
+            "subtitle": "2025",
+            "title": "NSL Tech Park, Noida",
+            "size_text": "h2",
+            "text": "Located in the heart of NSL Tech Park, Tower 2, Noida, this Honey Hut café is designed for moments that matter between meetings, during coffee breaks, or while winding down after a long workday.\nA modern, high-energy space rooted in natural goodness, we bring together wholesome flavours and mindful indulgence. From freshly brewed coffee sweetened naturally with honey to quick bites crafted using clean ingredients, our menu is curated to fuel both focus and comfort.\nWhether you’re grabbing your morning caffeine, hosting an informal catch-up, or stepping out for a mindful pause, Honey Hut NSL Tech Park offers a refreshing escape, where simplicity meets taste, and every sip feels just right.",
+            "answer_content": "",
+            "button": "",
+            "link": "",
+            "align": "left"
+          }
+        },
+        "image_block_xVjp8M": {
+          "type": "image_block",
+          "settings": {
+            "w_image": 40,
+            "pos_image": 50,
+            "e_image": "left",
+            "image": "shopify://shop_images/image10.webp",
+            "enable_video": false,
+            "text_circle": "Fashion2 style store",
+            "video_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_block_PhqzbM",
+        "image_block_xVjp8M"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "img {width: 550px;}",
+        ".row.no-gutters {padding: 0 50px; border-radius: 50px; overflow: hidden; transition: all 0.3s ease; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);}",
+        " /* Hover Effect */.row.no-gutters:hover {transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3), 4px 6px 12px rgba(0, 0, 0, 0.18), -4px 6px 12px rgba(0, 0, 0, 0.18); cursor: pointer;}",
+        ".placeholder-svg {display: none;}"
+      ],
+      "name": "Image (Video) with text",
+      "settings": {
+        "animation": "fade-up",
+        "setwidth": "container-fluid",
+        "bgsection": "#ffffff",
+        "size": "50-50",
+        "enable_padding": false,
+        "align_center": true,
+        "paddingsection": "0px 0px 0px 0px",
+        "paddingmobile": "40px 0px 40px 0px",
+        "marginsection": "30px 0px 30px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    },
+    "image_content_6_KCBxjP": {
+      "type": "image-content-6",
+      "blocks": {
+        "image_block_aBJKMA": {
+          "type": "image_block",
+          "settings": {
+            "w_image": 40,
+            "pos_image": 50,
+            "e_image": "right",
+            "image": "shopify://shop_images/Frame_431_4_1_1_1.webp",
+            "enable_video": false,
+            "text_circle": "Fashion2 style store",
+            "video_url": ""
+          }
+        },
+        "text_block_xWp8bX": {
+          "type": "text_block",
+          "settings": {
+            "bgtext": "#ffffff",
+            "subtitle": "2024",
+            "title": "The Launch of Café Honey Hut in Greater Noida",
+            "size_text": "h2",
+            "text": "<p>Marking another milestone, we opened our fifth café in 2024 in the lush and upscale neighborhood of Jaypee Greens, Greater Noida. This café is a perfect blend of warmth and vibrancy, featuring bright bee illustrations, educational insights into beekeeping, and a menu crafted around honey as the star ingredient. Designed to be both an inviting social hub and an informative space, our Greater Noida outlet continues the Honey Hut tradition of offering a wholesome and immersive experience for honey lovers.</p>",
+            "answer_content": "",
+            "button": "",
+            "link": "",
+            "align": "left"
+          }
+        }
+      },
+      "block_order": [
+        "image_block_aBJKMA",
+        "text_block_xWp8bX"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "img {width: 550px;}",
+        ".row.no-gutters {padding: 0 50px; border-radius: 50px; overflow: hidden; transition: all 0.3s ease; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);}",
+        " /* Hover Effect */.row.no-gutters:hover {transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3), 4px 6px 12px rgba(0, 0, 0, 0.18), -4px 6px 12px rgba(0, 0, 0, 0.18); cursor: pointer;}",
+        ".placeholder-svg {display: none;}"
+      ],
+      "name": "Image (Video) with text",
+      "settings": {
+        "animation": "fade-up",
+        "setwidth": "container-fluid",
+        "bgsection": "#ffffff",
+        "size": "50-50",
+        "enable_padding": false,
+        "align_center": true,
+        "paddingsection": "0px 0px 0px 0px",
+        "paddingmobile": "40px 0px 40px 0px",
+        "marginsection": "30px 0px 30px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    },
+    "image_content_GibrDi": {
+      "type": "image-content",
+      "blocks": {
+        "text_block_tMahxC": {
+          "type": "text_block",
+          "settings": {
+            "width": "100%",
+            "bgtext": "#ffffff",
+            "title_color": "rgba(0,0,0,0)",
+            "subtitle": "",
+            "title": "TripAdvisor Travelers' Choice Award Winner",
+            "size_text": "h2",
+            "text": "",
+            "answer_content": "<p>We are honored to have been recognized as a Tripadvisor Travelers' Choice award winner for nine consecutive years, from 2015 to 2023. This reflects our unwavering commitment to delivering exceptional service and quality at our cafe.</p>",
+            "style_btn": "btn-underline btn-underline-white",
+            "button": "",
+            "link": "",
+            "enable_padding": false,
+            "align": "left"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_tMahxC"
+      ],
+      "settings": {
+        "animation": "",
+        "setwidth": "container-fluid",
+        "bgsection": "#ffffff",
+        "rangebg": 0,
+        "bgbefore": "rgba(0,0,0,0)",
+        "bg_pos": "left",
+        "enable_padding": true,
+        "align_center": true,
+        "paddingsection": "0px 0px 30px 0px",
+        "paddingmobile": "20px 15px 20px 15px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    },
+    "image_content_NQTnKY": {
+      "type": "image-content",
+      "blocks": {
+        "image_block_bVDcHg": {
+          "type": "image_block",
+          "settings": {
+            "image": "shopify://shop_images/tripadvisor-cafe_d060faeb-2ab5-46dd-a77b-2229161a37d3.png_1.png"
+          }
+        }
+      },
+      "block_order": [
+        "image_block_bVDcHg"
+      ],
+      "settings": {
+        "animation": "",
+        "setwidth": "container-fluid",
+        "bgsection": "#ffffff",
+        "rangebg": 0,
+        "bgbefore": "rgba(0,0,0,0)",
+        "bg_pos": "left",
+        "enable_padding": true,
+        "align_center": true,
+        "paddingsection": "0px 0px 0px 0px",
+        "paddingmobile": "00px 0px 20px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    },
+    "rich_text_W3NmBk": {
+      "type": "rich-text",
+      "blocks": {
+        "paragraph_EQHxAf": {
+          "type": "paragraph",
+          "settings": {
+            "subtext": "<a class=\"instagram-copyright\" href=\"https://www.instagram.com/cafehoneyhut\" target=\"_blank\" style=\"text-decoration:none;\">\n      <h3>Follow us on instagram</h3>\n<img src=\"https://cdn.shopify.com/s/files/1/0752/3519/7243/files/Icon_1.png?v=1726911631\" class=\"image-insta\"><img src=\"https://cdn.shopify.com/s/files/1/0752/3519/7243/files/Social_Icons.svg?v=1726898356\" class=\"image-hover-insta\">\n    </a>"
+          }
+        }
+      },
+      "block_order": [
+        "paragraph_EQHxAf"
+      ],
+      "settings": {
+        "animation": "",
+        "setwidth": "container-fluid",
+        "bgsection": "#ffffff",
+        "title_top": "",
+        "title": "",
+        "text": "",
+        "align-heading": "left",
+        "paddingsection": "0px 0px 0px 0px",
+        "paddingmobile": "0px 0px 5px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    },
+    "1731315964cb929cde": {
+      "type": "apps",
+      "blocks": {
+        "instafeed_app_block_Vyma6z": {
+          "type": "shopify://apps/instafeed/blocks/app-block/c447db20-095d-4a10-9725-b5977662c9d5",
+          "settings": {
+            "title": "",
+            "title_color": "",
+            "title_size_v2": 0,
+            "alignment": "center",
+            "instafeed_margin_top": 0,
+            "instafeed_margin_bottom": 0,
+            "instafeed_margin_sides": 0,
+            "show_instagram_link": false,
+            "link_alignment": "left",
+            "link_color": "#000000",
+            "background_color": "",
+            "feed_id": "",
+            "html_area": ""
+          }
+        }
+      },
+      "block_order": [
+        "instafeed_app_block_Vyma6z"
+      ],
+      "settings": {
+        "animation": "",
+        "paddingsection": "30px 0px 100px 0px",
+        "paddingmobile": "00px 0px 20px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px",
+        "bgsection": "#ffffff"
+      }
+    }
+  },
+  "order": [
+    "slider_new_AQbMbE",
+    "main",
+    "custom_contact_form_CyfGXN",
+    "image_content_NCk7fj",
+    "image_with_text_YH8a8h",
+    "featured_collections_3_L3FHCX",
+    "text_beside_image_hPtqrT",
+    "text_beside_image_q9HAbB",
+    "text_beside_image_mm3ja6",
+    "text_beside_image_g4ezkk",
+    "text_beside_image_Q6CaVF",
+    "text_beside_image_kWNFRx",
+    "text_beside_image_zPcgkq",
+    "17892119557313cfd6",
+    "image_content_6_RQMkXc",
+    "image_content_6_KCBxjP",
+    "image_content_GibrDi",
+    "image_content_NQTnKY",
+    "rich_text_W3NmBk",
+    "1731315964cb929cde"
+  ]
+}

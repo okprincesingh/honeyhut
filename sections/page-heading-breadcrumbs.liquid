@@ -1,0 +1,144 @@
+{% comment %}
+  Section: Page Heading with Breadcrumbs
+{% endcomment %}
+
+<div class="page-heading-wrapper customstyle{{ section.id }}">
+  
+  <!-- Breadcrumbs -->
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <a href="{{ routes.root_url }}">Home</a>
+
+    {% if template contains 'page' %}
+      <span class="breadcrumb-icon">›</span>
+      <span>{{ page.title }}</span>
+
+    {% elsif template contains 'collection' %}
+      <span class="breadcrumb-icon">›</span>
+      <a href="{{ collection.url }}">{{ collection.title }}</a>
+
+      {% if current_tags %}
+        <span class="breadcrumb-icon">›</span>
+        <span>{{ current_tags | join: ', ' }}</span>
+      {% endif %}
+
+    {% elsif template contains 'product' %}
+      {% if collection %}
+        <span class="breadcrumb-icon">›</span>
+        <a href="{{ collection.url }}">{{ collection.title }}</a>
+      {% endif %}
+      <span class="breadcrumb-icon">›</span>
+      <span>{{ product.title }}</span>
+
+    {% endif %}
+  </nav>
+
+  <!-- Page Heading -->
+  <h1 class="page-heading">
+    {% if template contains 'page' %}
+      {{ page.title }}
+    {% elsif template contains 'collection' %}
+      {{ collection.title }}
+    {% elsif template contains 'product' %}
+      {{ product.title }}
+    {% endif %}
+  </h1>
+
+</div>
+
+<style>
+      {% if section.settings.device_visibility == 'mobile' %}
+    @media (min-width:768px){
+    .customstyle{{ section.id }}{
+    display:none !important;
+    }
+    }
+    {% endif %}
+
+    {% if section.settings.device_visibility == 'desktop' %}
+    @media (max-width:767px){
+    .customstyle{{ section.id }}{
+    display:none !important;
+    }
+  }
+  {% endif %}
+.page-heading-wrapper {
+  padding: 30px 20px;
+  background: linear-gradient(135deg, #EBCF9B 0%, #F3C244 100%);
+  border-radius: 14px;
+  margin-bottom: 40px;
+}
+
+/* Breadcrumbs */
+.breadcrumbs {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.35);
+  padding: 6px 14px;
+  border-radius: 50px;
+  font-size: 13px;
+  color: #361214;
+  backdrop-filter: blur(6px);
+}
+
+.breadcrumbs a {
+  color: #361214;
+  text-decoration: none;
+  font-weight: 500;
+  transition: opacity 0.2s ease;
+}
+
+.breadcrumbs a:hover {
+  opacity: 0.7;
+}
+
+/* Icon between breadcrumbs */
+.breadcrumb-icon {
+  font-size: 14px;
+  color: #361214;
+  opacity: 0.6;
+}
+
+/* Heading */
+.page-heading {
+  margin-top: 18px;
+  font-size: 36px;
+  font-weight: 700;
+  color: #361214;
+  letter-spacing: -0.5px;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .page-heading-wrapper {
+    padding: 22px 16px;
+  }
+
+  .page-heading {
+    font-size: 28px;
+  }
+}
+</style>
+
+
+{% schema %}
+{
+  "name": "Heading & Breadcrumbs",
+  "settings": [{
+                "type": "select",
+                "id": "device_visibility",
+                "label": "Device Visibility",
+                "default": "all",
+                "options": [
+                  { "value": "all", "label": "Show on all devices" },
+                  { "value": "mobile", "label": "Mobile only" },
+                  { "value": "desktop", "label": "Desktop only" }
+                ]
+              }],
+  "presets": [
+    {
+      "name": "Heading + Breadcrumbs"
+    }
+  ]
+}
+{% endschema %}

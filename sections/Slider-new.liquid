@@ -1,0 +1,1096 @@
+
+<style>
+.slideshow .slick-dots li button::before{
+  border-color: {{ section.settings.color_dot_active }};
+}
+:root{
+  --slidebg-arrow:{{ section.settings.bg_arrow.red }},{{ section.settings.bg_arrow.green }},{{ section.settings.bg_arrow.blue }};
+ 
+  --slide-arrow-color:{{ section.settings.color_arrow }};
+  --slide-alpha : {{ section.settings.opacity_arrow }};
+  --slide-rotate: {{ section.settings.autorotate_speed }}s;
+  --slide-color-dot: {{ section.settings.color_dot_nav.red }},{{ section.settings.color_dot_nav.green }},{{ section.settings.color_dot_nav.blue }};
+  --slide-color-dotactive:{{ section.settings.color_dot_active.red }},{{ section.settings.color_dot_active.green }},{{ section.settings.color_dot_active.blue }};
+}
+.slideshow-wrapper {
+  position: relative;
+}
+
+.slideshow {
+  position: unset;
+  overflow: hidden;
+  margin-bottom: 0;
+  height: 100vh;
+  -webkit-transition: height .6s cubic-bezier(.44,.13,.48,.87);
+  -o-transition: height .6s cubic-bezier(.44,.13,.48,.87);
+  transition: height .6s cubic-bezier(.44,.13,.48,.87);
+}
+
+@media only screen and (min-width:750px) {
+  .slideshow {
+    position: relative;
+  }
+}
+
+.slideshow .slick-list,.slideshow .slick-track,.slideshow .slideshow__slide {
+  height: 100%;
+}
+
+.slideshow .slick-dots {
+  bottom: 30px;
+  position: absolute;
+    list-style: none;
+    display: block;
+    text-align: center;
+    padding: 0;
+    width: 100%;
+}
+@media only screen and (max-width:749px) {
+  .slideshow .slick-dots {
+    bottom: 10px;
+  }
+  .mobile--slideshow-250{
+    height: 250px !important;
+  }
+  .mobile--slideshow-300{
+    height: 300px !important;
+  }
+  .mobile--slideshow-400{
+    height: 400px !important;
+  }
+  .mobile--slideshow-500{
+    height: 500px !important;
+  }
+   .mobile--slideshow-600{
+    height: 600px !important;
+  }
+  .mobile--slideshow-full{
+    height: 100vh !important;
+  }
+  .img_mobile{
+    height: 100%;
+  }
+  .img_mobile img{
+    height: 100%;
+    object-fit: fill;
+  }
+}
+
+
+@media only screen and (min-width:750px) {
+  .slideshow--desktop-960{
+    height: 960px;
+  }
+  .slideshow--desktop-650{
+    height: 650px;
+  }
+  .slideshow--desktop-550{
+    height: 550px;
+  }
+  .slideshow--desktop-450{
+    height: 450px;
+  }
+  .slideshow--desktop-full{
+    height:calc(100vh - var(--height-announbar) - var(--height-header));
+  }
+  .slideshow--desktop-full-header{
+    height:calc(100vh - var(--height-announbar));
+  }
+}
+
+.slideshow__slide {
+  position: relative;
+  overflow: hidden;
+}
+
+.slideshow__link {
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+}
+
+.slideshow__link:active,.slideshow__link:focus {
+  opacity: 1;
+}
+
+
+.slideshow__image {
+  -webkit-transition: opacity .8s cubic-bezier(.44,.13,.48,.87);
+  -o-transition: opacity .8s cubic-bezier(.44,.13,.48,.87);
+  transition: opacity .8s cubic-bezier(.44,.13,.48,.87);
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  height: 100%;
+  width: 100%;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+  background-color: transparent;
+  z-index: 1;
+}
+.slideshow__image img{
+width:100% !important;
+}
+
+.no-js .slideshow__image,.slick-initialized .slideshow__image {
+  opacity: 1;
+}
+
+.slideshow__text-wrap {
+  height: 100%;
+  position: relative;
+}
+
+.slideshow__link .slideshow__text-wrap {
+  cursor: inherit;
+}
+
+.slideshow__text-wrap--mobile {
+  display: none;
+}
+
+@media only screen and (min-width:750px) {
+  .slideshow__text-content {
+    -webkit-transition: .6s cubic-bezier(.44,.13,.48,.87);
+    -o-transition: .6s cubic-bezier(.44,.13,.48,.87);
+    transition: .6s cubic-bezier(.44,.13,.48,.87);
+    -webkit-transition-delay: .3s;
+    -o-transition-delay: .3s;
+    transition-delay: .3s;
+  }
+}
+
+.slideshow__text-wrap--desktop .slideshow__text-content {
+  position: absolute;
+  width: 100%;
+  top: 53%;
+  opacity: 1;
+  z-index: 2;
+  padding: 0 50px;
+   -ms-transform: translateY(-50%);
+  -webkit-transform: translateY(-50%);
+  transform: translateY(-50%);
+}
+.slideshow__text-wrap--desktop .slideshow__text-content li,.slideshow__text-wrap--desktop .slideshow__text-content .slideshow__btn-wrapper{
+  overflow: hidden;
+}
+
+.slideshow__text-wrap--desktop .slideshow__text-content li .slideshow__toptitle,.slideshow__text-wrap--desktop .slideshow__text-content li .slideshow__title,.slideshow__text-wrap--desktop .slideshow__text-content li .slideshow__subtitle
+,.slideshow__text-wrap--desktop .slideshow__text-content .slideshow__btn{
+  transform: translateY(110%);
+}
+
+    @media only screen and (min-width:750px) {
+      .slideshow__text-content.slideshow__text-content--vertical-top {
+        top: 10%;
+        transform: translateY(0);
+      }
+    
+      .slideshow__text-content.slideshow__text-content--vertical-bottom {
+        top: auto;
+        bottom: 10%;
+        transform: translateY(0);
+      }
+    }
+    
+.no-js .slideshow__text-content,.slick-initialized .slick-active .slideshow__text-content {}
+.no-js .slideshow__text-content,.slick-initialized .slick-active .slideshow__text-content li .slideshow__toptitle,.slick-initialized .slick-active .slideshow__text-content li .slideshow__title,
+.slick-initialized .slick-active .slideshow__text-content li .slideshow__subtitle,.slick-initialized .slick-active .slideshow__text-content .slideshow__btn{
+  transform: translateY(0);
+  transition: transform 0.7s cubic-bezier(.29,.63,.44,1);
+  transition-delay: .1s;
+}
+.slick-initialized .slick-active .slideshow__text-content li .slideshow__title{
+  transition-delay: .3s;
+}
+.slick-initialized .slick-active .slideshow__text-content li .slideshow__subtitle{
+  transition-delay: .4s;
+}
+.slick-initialized .slick-active .slideshow__text-content .slideshow__btn{
+  transition-delay: .5s;
+  transition: background-color 0.4s ease 0s, color 0.4s ease 0s, border 0.4s ease 0s, transform 0.5s cubic-bezier(.29,.63,.44,1) .5s;
+}
+
+@media only screen and (max-width:749px) {
+  .slideshow__text-wrap--desktop .slideshow__text-content {
+    padding: 0;
+  }
+  /* Reserve the final carousel offset before JavaScript initializes it. */
+  html:not(.no-js) .slideshow {
+    margin-top: 100px;
+  }
+}
+
+
+html:not(.no-js) .slideshow{
+	opacity:1;
+  transform:scale(1);
+  transition: transform .5s cubic-bezier(.33,0,0,1),opacity .5s cubic-bezier(.33,0,0,1);
+}
+html:not(.no-js) .slideshow.slick-initialized{
+  transform:scale(1);
+	opacity:1;
+ 
+}
+html:not(.no-js) .slideshow .slideshow__slide{
+	display:none ;
+}
+
+html:not(.no-js) .slideshow .slideshow__slide:first-child{
+	display:block; visibility:visible;
+} 
+
+html:not(.no-js) .slideshow.slick-initialized .slideshow__slide{
+	display:block;visibility:visible!important;
+}
+
+
+@media (min-width:750px) {
+  .slideshow__text-content--mobile {
+    display: none!important;
+  }
+}
+
+.slideshow__text-content--mobile .container{
+  padding: 30px 20px;
+}
+
+.slideshow__arrows--mobile~.slideshow__text-content--mobile {
+  padding-top: 1.7rem;
+}
+
+@media only screen and (min-width:750px) {
+  .slideshow__arrows--mobile~.slideshow__text-content--mobile {
+    padding-top: 0;
+  }
+}
+
+@media only screen and (min-width:750px) {
+  .slideshow__text-content--mobile {
+    padding-top: 0;
+  }
+
+  .slideshow__text-content--mobile::after { 
+    display: none;
+  }
+}
+
+.slideshow__title {
+  font-weight: var(--g-slide-font-weight);
+  font-size: var(--g-slide-font-size);
+  line-height: var(--g-slide-font-lineheight);
+  letter-spacing:var(--g-slide-font-spacing);
+  text-transform: var(--g-slide-font-transform);
+}
+.mega-subtitle{
+  font-size: 16px;
+  line-height: 1.2;
+}
+@media (min-width:1500px) {
+  .slideshow__title {
+    font-size: 70px;
+  }
+}
+@media (min-width:992px) {
+  .mega-subtitle{
+    font-size: 24px;
+  }
+}
+@media (max-width:990px) {
+  .slideshow__title {
+    font-size: 55px;
+  }
+}
+
+@media (max-width:575px){
+  .slideshow__title{
+    font-size: 50px;
+  }
+}
+{%- unless section.settings.slideshow_mobile -%}
+@media only screen and (max-width:749px) {
+  .slideshow__subtitle,.slideshow__title,.slideshow__toptitle {
+    display: none;
+  }
+  .slideshow__btn {
+    display: none;
+  }
+}
+{%- endunless -%}
+
+
+.slideshow__title--mobile {
+  margin-bottom: 0;
+  font-size: calc(var(--g-font-size) + 30px);
+  font-weight: 400;
+}
+
+.slideshow__title--mobile~.slideshow__subtitle--mobile {
+  margin-top: 7px;
+  font-size: var(--g-font-size);
+}
+
+.slideshow__subtitle--mobile,.slideshow__title--mobile {
+  display: none;
+  color: #3d4246;
+}
+
+@media only screen and (max-width:749px) {
+  .slideshow__subtitle--mobile,.slideshow__title--mobile,.slideshow__toptitle--mobile {
+    display: block;
+  }
+}
+
+.slideshow__btn-wrapper {
+  border: none;
+  background-color: transparent;
+  display:flex;
+  column-gap:24px;
+}
+
+@media only screen and (min-width:750px) {
+  {% comment %} .slideshow__btn-wrapper--push {
+    margin-top: 50px;
+  } {% endcomment %}
+}
+
+
+.slideshow__btn--mobile {
+  display: none;
+  margin: 1.3rem auto 0;
+}
+
+@media only screen and (max-width:991px) {
+  .slideshow__btn--mobile {
+    display: inline-block;
+  }
+  .slideshow__btn-wrapper--push {
+    margin-top: 32px;
+  }
+}
+
+  .slideshow .slick-prev {
+    left: 15px;
+  }
+
+  .slideshow .slick-next {
+    right: 15px;
+  }
+
+@media (min-width:1500px) {
+  .slideshow .slick-prev {
+    left: 60px;
+  }
+
+  .slideshow .slick-next {
+    right: 60px;
+  }
+}
+.slideshow .slick-arrow {
+  width: 50px;
+  height: 50px;
+  border-radius: 100%;
+  color: #fff;
+  box-shadow: none;
+  background: rgba(var(--slidebg-arrow),var(--slide-alpha));
+}
+
+.slideshow .slick-arrow:before {
+  color: var(--slide-arrow-color);
+}
+
+{%- if dot == 'square' -%}
+
+  @keyframes animright {
+    0%   {width: 0%;}
+    100% {width: 100%;}
+  }
+  .dot-square.slideshow  .slick-dots li{
+    width: 64px;
+    height: 32px;
+  }
+  @media (max-width:749px) {
+    .dot-square.slideshow  .slick-dots li{
+      width: 32px;
+    }
+  }
+  .dot-square.slideshow .slick-dots li button{
+    width: 100%;
+    height: 100%;
+    border-radius: 0;
+    border:none;
+    background-color: transparent;
+    position: relative;
+  }
+  .dot-square.slideshow .slick-dots li button:before{
+    height: 2px;
+    width: 100%;
+    top: calc(50% - 1px);
+    background-color: rgba(var(--slide-color-dot),0.5);
+    content: "";
+    position: absolute;
+    left: 0;
+    transform:unset;
+    border-radius: 0;
+    border: none;
+  }
+  .dot-square.slideshow .slick-dots li.slick-active button::after{
+    height: 2px;
+    top: calc(50% - 1px);
+    background-color: rgba(var(--slide-color-dotactive), 1);
+    content: "";
+    position: absolute;
+    left: 0;
+    z-index: 1;
+   {%- if rotate -%}
+    animation:animright var(--slide-rotate) linear 1;
+    {%- else -%}
+    width:100%;
+    {%- endif -%}
+   
+
+  }
+{%- elsif dot == 'circle' -%}
+.dot-circle.slideshow .slick-dots li{
+  width: 20px;
+  height: 20px;
+  margin:0 3px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.dot-circle.slideshow .slick-dots li button{
+  background-color: rgba(var(--slide-color-dot),0.5);
+  border:none;
+  transform: scale(0.7);
+  transition: transform 0.3s cubic-bezier(0.23, 1, 0.320, 1);
+}
+.dot-circle.slideshow .slick-dots li.slick-active button{
+  background-color: rgba(var(--slide-color-dotactive),1);
+  transform: scale(1);
+}
+{%- endif -%}
+
+.slideshow__slide-split .slide_img_left{
+  left:0;
+} 
+.slideshow__slide-split .slide_img_right{
+  right:0;
+  left:auto
+} 
+
+@media (max-width:991px) {
+  .slideshow .slick-arrow {
+    display: none!important;
+  }
+}
+
+.slideshow[data-transit="slide-fade"] .slide{
+}
+.slideshow[data-transit="slide-fade"] .slide .slideshow__image{
+  will-change: transform, opacity;
+  transform: translateX(10vw);
+  opacity: 0;
+}
+.slideshow[data-transit="slide-fade"] .slide.slick-active .slideshow__image{
+  transition: transform 0.6s ease, opacity 0.6s;
+  opacity: 1;
+  transform: translateX(0);
+}
+.slideshow[data-transit="slide-fade"] .slide.slick-going .slideshow__image {
+  transition: transform 0.6s ease 60ms;
+  transform: translateX(-10vw);
+  opacity: 1;
+}
+
+.slideshow[data-transit="zoom"] .slide .slideshow__image{
+  transform: scale(1.2);
+  will-change: transform;
+  transition: transform 1.8s cubic-bezier(0.21, 0.6, 0.35, 1);
+}
+.slideshow[data-transit="zoom"] .slide.slick-active .slideshow__image{
+  transform: scale(1);
+}
+.collection-slide-show{
+  max-width: 24%;
+  width: 100%;
+  position: absolute;
+  top: 50%;
+  right: 5%;
+  transform: translateY(-50%);
+}
+.collection-slide-show .collection-card-1-infor{
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  text-align: center;
+ 
+}
+.collection-slide-show .collection-card-1-infor *{
+  color: #fff !important;
+}
+.collection-slide-show .collection-card-1-infor h4{
+  font-size: calc(var(--g-h4-font-size) + 8px);
+}
+.collection-slide-show .slick-prev,.collection-slide-show .slick-next{
+  opacity: 0;
+  visibility: hidden;
+  transition: all .3s ease;
+}
+.collection-slide-show .slick-prev{
+  transform: translateX(-10px);
+}
+.collection-slide-show .slick-next{
+  transform: translateX(10px);
+}
+.collection-slide-show:hover .slick-prev,.collection-slide-show:hover .slick-next{
+  opacity: 1;
+  visibility: visible;
+  transform: translate(0);
+}
+{% comment %} banner-slide {% endcomment %}
+.slide-style-2{
+  margin: 0px -15px;
+}
+.slide-style-2 > *{
+  padding: 0px 15px;
+}
+.banner-slide-image-box{
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+.banner-slide-image-box > img{
+  min-height: 385px;
+  width: auto;
+  max-width: unset;
+}
+.banner-slide-image-box .banner-content-position{
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        top: 0;
+        left: 0;
+        padding:10%;
+    }
+.banner-slide-item{
+  margin-bottom: 30px;
+}
+  .banner-slide-image-box .banner-slide-content .link-base{
+      padding-left: 0;
+      font-weight: 400;
+  }
+  .banner-slide-image-box .banner-slide-content .link-base:hover{
+      color: var(--g-main) !important;
+  }
+  .slide_img_child-1{
+    bottom: 0;
+    left: 0;
+    max-width: 25%;
+    top: unset;
+    height: auto;
+  }
+  .slide_img_child-2{
+    right: 0;
+    left: 0;
+    max-width: 40%;
+    top: unset;
+    bottom: 0;
+    left: unset;
+    height: auto;
+  }
+  .slideshow__image video,
+.img_mobile video{
+  width:100%;
+  height:100%;
+  object-fit:fill;
+}
+
+
+@media (min-width:992px) {
+  .slide-style-2{
+    display: flex;
+  }
+  .slide-style-2 .slide-main-content{
+    width: 61%;
+  }
+  .slide-style-2 .banner-slide-list{
+    width: 39%;
+  }
+}
+@media (max-width:991px) {
+  .slide-style-2 .slide-main-content{
+    margin-bottom: 30px;
+  }
+  .slide_img_child-2{
+    top: 0;
+    bottom: unset;
+  }
+}
+</style>
+<!-- slideshow-1.liquid -->
+{%- liquid
+  if section.settings.slideshow_height_adapt == 'adapt'
+    assign first_block = section.blocks[0]
+    if first_block.settings.image.aspect_ratio == blank
+      assign min_aspect_ratio = 2.0
+    else
+      assign min_aspect_ratio = first_block.settings.image.aspect_ratio
+    endif
+    assign wrapper_height = 100 | divided_by: min_aspect_ratio
+  endif
+-%}
+
+{%- assign has_collection = false -%}
+{%- for block in section.blocks -%}
+  {%- if block.type == 'collection_slide' -%}
+    {%- assign has_collection = true -%}
+  {%- endif -%}
+{%- endfor -%}
+
+<div class="{{ section.settings.setwidthout }}" data-section-id="{{ section.id }}" data-section-type="slideshow-section">
+  {%- if section.blocks.size > 0 -%}
+
+    <div id="SlideshowWrapper-{{ section.id }}" class="slideshow-wrapper" role="region" aria-label="slideshow" aria-describedby="slideshow-info" tabindex="-1">
+      
+      {%- if section.settings.style_section == 'style_2' -%}
+        <div class="slide-style-2">
+      {%- endif -%}
+
+      <div class="slide-main-content">
+        <div
+          class="transit-{{ section.settings.anim_slideshow }} dot-{{ section.settings.slide_dot }} slideshow
+          {% unless section.settings.slideshow_height_adapt == 'adapt' %} slideshow--desktop-{{ section.settings.slideshow_height_adapt }} {% endunless %}
+          mobile--slideshow-{{ section.settings.slideshow_height_mobile }}"
+          id="Slideshow-{{ section.id }}"
+          data-arrow="{{ section.settings.e_arrow }}"
+          data-dot="{{ section.settings.e_dot }}"
+          data-autorotate="false"
+          data-requested-autorotate="{{ section.settings.autorotate }}"
+          data-speed="{{ section.settings.autorotate_speed | times: 1000 }}"
+          data-adapt-height="{% if section.settings.slideshow_height_adapt == 'adapt' %}true{% else %}false{% endif %}"
+          data-slide-nav-a11y="{{ 'sections.slideshow.load_slide' | t: slide_number: '[slide_number]' }}"
+          data-transit="{{ section.settings.anim_slideshow }}"
+          {% if section.settings.slideshow_height_adapt == 'adapt' %}data-min-aspect-ratio="{{ min_aspect_ratio }}" style="height: {{ wrapper_height }}vw"{% endif %}
+        >
+
+          {%- for block in section.blocks -%}
+            {%- liquid
+              if forloop.first
+                assign slide_loading = 'eager'
+                assign slide_fetchpriority = 'high'
+              else
+                assign slide_loading = 'lazy'
+                assign slide_fetchpriority = 'auto'
+              endif
+            -%}
+            {%- case block.type -%}
+              {%- when 'video' -%}
+
+              <div class="slide slideshow__slide">
+
+                <!-- Desktop video -->
+                <div class="slideshow__image d-none d-lg-block">
+                  <video autoplay muted loop playsinline>
+                    <source src="{{ block.settings.video_desktop }}" type="video/mp4">
+                  </video>
+                </div>
+
+                <!-- Mobile video -->
+                <div class="img_mobile d-lg-none">
+                  <video autoplay muted loop playsinline>
+                    <source src="{{ block.settings.video_mobile }}" type="video/mp4">
+                  </video>
+                </div>
+
+              </div>
+              {%- when 'image' -%}
+                <div class="slide {% if block.settings.image2 != blank %}slideshow__slide-split{% endif %} slideshow__slide slideshow__slide--{{ block.id }}" {{ block.shopify_attributes }} style="background-color: {{ block.settings.bgwrap }};">
+                  
+                  {% if block.settings.image %}
+                    <a href="{{ block.settings.slider_link }}">
+                      <div class="d-lg-block d-none slideshow__image box ratio-container">
+                        <img
+                          src="{{ block.settings.image | image_url: width: 1600 }}"
+                          srcset="{{ block.settings.image | image_url: width: 750 }} 750w, {{ block.settings.image | image_url: width: 1200 }} 1200w, {{ block.settings.image | image_url: width: 1600 }} 1600w"
+                          sizes="100vw"
+                          alt="{{ block.settings.image.alt | escape }}"
+                          loading="{{ slide_loading }}"
+                          fetchpriority="{{ slide_fetchpriority }}"
+                          width="{{ block.settings.image.width }}"
+                          height="{{ block.settings.image.height }}"
+                        >
+                      </div>
+                    </a>
+
+                    {% if block.settings.image_mobile %}
+                      {% assign image_mb = block.settings.image_mobile %}
+                      <a href="{{ block.settings.slider_link }}" class="d-lg-none">
+                        <div class="img_mobile">
+                          <img
+                            src="{{ image_mb | image_url: width: 480 }}"
+                            srcset="{{ image_mb | image_url: width: 360 }} 360w, {{ image_mb | image_url: width: 480 }} 480w, {{ image_mb | image_url: width: 640 }} 640w"
+                            sizes="100vw"
+                            alt="{{ image_mb.alt | escape }}"
+                            loading="{{ slide_loading }}"
+                            fetchpriority="{{ slide_fetchpriority }}"
+                            width="{{ image_mb.width }}"
+                            height="{{ image_mb.height }}"
+                          >
+                        </div>
+                      </a>
+                    {% endif %}
+                  
+                  {% else %}
+                    <div class="slideshow__image">
+                      <div class="placeholder-background">
+                        {% capture current %}{% cycle 1, 2 %}{% endcapture %}
+                        {{ 'lifestyle-' | append: current | placeholder_svg_tag: 'placeholder-svg' }}
+                      </div>
+                    </div>
+                  {% endif %}
+                </div>
+            {%- endcase -%}
+          {%- endfor -%}
+
+        </div>
+      </div>
+
+      {%- if section.settings.style_section == 'style_2' -%}
+        </div> {# close slide-style-2 #}
+      {%- endif -%}
+      
+    </div>
+    
+  {%- else -%}
+    <div class="placeholder-noblocks">
+      {{ 'homepage.onboarding.no_content' | t }}
+    </div>
+  {%- endif -%}
+</div>
+{% if section.settings.autorotate %}
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var slider = document.getElementById('Slideshow-{{ section.id }}');
+      if (!slider || slider.dataset.requestedAutorotate !== 'true') return;
+
+      var startRotation = function () {
+        if (!window.jQuery || !jQuery.fn.slick || !jQuery(slider).hasClass('slick-initialized')) {
+          window.setTimeout(startRotation, 100);
+          return;
+        }
+        jQuery(slider).slick('slickSetOption', 'autoplay', true, true);
+        jQuery(slider).slick('slickPlay');
+      };
+
+      ['pointerdown', 'keydown', 'touchstart', 'scroll'].forEach(function (eventName) {
+        window.addEventListener(eventName, startRotation, { once: true, passive: true });
+      });
+    });
+  </script>
+{% endif %}
+{% schema %}
+{
+  "name": "Slideshow New",
+  "class": "index-section--slideshow",
+  "max_blocks": 8,
+  "settings": [
+    {
+      "type": "select",
+      "id": "setwidthout",
+      "label": "Width Slideshow",
+      "default": "full",
+      "options": [
+        {
+          "value": "container",
+          "label": "Box"
+        },
+        {
+          "value": "container-fluid",
+          "label": "Container Fluid"
+        },
+        {
+          "value": "full",
+          "label": "Full"
+        }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "slideshow_height_adapt",
+      "label": "Desktop Height",
+      "default": "960",
+      "options": [
+        {
+          "value": "adapt",
+          "label": "Adapt to first image"
+        },
+        {
+          "value": "450",
+          "label": "450px"
+        },
+        {
+          "value": "550",
+          "label": "550px"
+        },
+        {
+          "value": "650",
+          "label": "650px"
+        },
+        {
+          "value": "960",
+          "label": "960px"
+        },
+        {
+          "value": "full",
+          "label": "Full Screen"
+        },
+        {
+          "value": "full-header",
+          "label": "Full Screen Header Transparent"
+        }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "slideshow_height_mobile",
+      "label": "Mobile Height",
+      "default": "500",
+      "options": [
+        {
+          "value": "adapt",
+          "label": "Adapt to first image"
+        },
+        {
+          "value": "250",
+          "label": "250px"
+        },
+        {
+          "value": "300",
+          "label": "300px"
+        },
+        {
+          "value": "400",
+          "label": "400px"
+        },
+        {
+          "value": "500",
+          "label": "500px"
+        },
+        {
+          "value": "600",
+          "label": "600px"
+        },
+        {
+          "value": "full",
+          "label": "Full Screen"
+        }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "setwidth",
+      "label": "Width Inner Slideshow",
+      "default": "container",
+      "options": [
+        {
+          "value": "container",
+          "label": "Box"
+        },
+        {
+          "value": "container-fluid",
+          "label": "Container Fluid"
+        }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "style_section",
+      "label": "Style section",
+      "default": "style_1",
+      "options": [
+        {
+          "value": "style_1",
+          "label": "Style 1"
+        },
+        {
+          "value": "style_2",
+          "label": "Style 2"
+        }
+      ]
+    },
+    {
+      "type": "checkbox",
+      "id": "slideshow_mobile",
+      "label": "Show text look like Desktop",
+      "info": "Mobile",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "autorotate",
+      "label": "Auto-rotate slides",
+      "default": false
+    },
+    {
+      "type": "range",
+      "id": "autorotate_speed",
+      "label": "Change slides every",
+      "max": 9,
+      "min": 3,
+      "step": 2,
+      "unit": " s",
+      "default": 5
+    },
+    {
+      "type": "select",
+      "id": "anim_slideshow",
+      "label": "Transition",
+      "default": "fade",
+      "options": [
+        {
+          "value": "fade",
+          "label": "Fade"
+        },
+        {
+          "value": "zoom",
+          "label": "Zoom"
+        },
+        {
+          "value": "slide-fade",
+          "label": "Slide & Fade"
+        },
+        {
+          "value": "slide",
+          "label": "Slide"
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": "Arrow"
+    },
+    {
+      "type": "checkbox",
+      "id": "e_arrow",
+      "label": "Enable Arrow",
+      "default": false
+    },
+    {
+      "type": "color",
+      "id": "color_arrow",
+      "label": "Color Arrow",
+      "default": "#000"
+    },
+    {
+      "type": "color",
+      "id": "bg_arrow",
+      "label": "Background Arrow",
+      "default": "#fff"
+    },
+    {
+      "type": "range",
+      "id": "opacity_arrow",
+      "label": "Opacity Background Arrow",
+      "max": 1,
+      "min": 0,
+      "step": 0.1,
+      "unit": " op",
+      "default": 1
+    },
+    {
+      "type": "header",
+      "content": "Dot"
+    },
+    {
+      "type": "checkbox",
+      "id": "e_dot",
+      "label": "Enable Dot Nav",
+      "default": true
+    },
+    {
+      "type": "select",
+      "id": "slide_dot",
+      "label": "Style Dot",
+      "default": "square",
+      "options": [
+        {
+          "value": "square",
+          "label": "Square"
+        },
+        {
+          "value": "circle",
+          "label": "Circle"
+        }
+      ]
+    },
+    {
+      "type": "color",
+      "id": "color_dot_nav",
+      "label": "Color Dot",
+      "default": "#000"
+    },
+    {
+      "type": "color",
+      "id": "color_dot_active",
+      "label": "Color Dot Active",
+      "default": "#C99A5C"
+    }
+  ],
+  "blocks": [
+{
+  "type": "video",
+  "name": "Video slide",
+  "settings": [
+    {
+      "type": "url",
+      "id": "video_desktop",
+      "label": "Desktop Video URL"
+    },
+    {
+      "type": "url",
+      "id": "video_mobile",
+      "label": "Mobile Video URL"
+    }
+  ]
+},
+
+{
+  "type": "image",
+  "name": "Image slide",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Image desktop"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_mobile",
+      "label": "Image Mobile"
+    },
+    {
+      "type": "url",
+      "id": "slider_link",
+      "label": "Slider link"
+    }
+  ]
+}
+],
+
+   "presets": [
+    {
+      "name": "Slider Main",
+      "category": "Video"
+     
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,361 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_content_2_NngXAa": {
+      "type": "image-content-2",
+      "blocks": {
+        "image_block_r34Vpa": {
+          "type": "image_block",
+          "settings": {
+            "image": "shopify://shop_images/Mobile_Banner_1_2.png",
+            "linkimg": "",
+            "text_image": "",
+            "subtitle": "",
+            "title": "",
+            "size_text": "h2",
+            "text": "",
+            "button": "",
+            "link": "",
+            "style_btn": "btn-theme",
+            "show_reverse": false,
+            "mx_align": "mx-auto",
+            "text_align": "center",
+            "product": "",
+            "top": 69,
+            "left": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_block_r34Vpa"
+      ],
+      "settings": {
+        "animation": "",
+        "setwidth": "full",
+        "bgsection": "#ffffff",
+        "align_center": true,
+        "setbig": "left",
+        "width": "12",
+        "paddingsection": "0px 0px 0px 0px",
+        "paddingmobile": "50px 0px 0px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    },
+    "166340498714830ffb": {
+      "type": "parallax-banner",
+      "blocks": {
+        "image_dDrJja": {
+          "type": "image",
+          "settings": {
+            "img-in-hero": 200,
+            "image": "shopify://shop_images/Frame_303.png",
+            "image_link": ""
+          }
+        },
+        "449c4ba1-609f-49f7-9e5e-c85be12f11c2": {
+          "type": "sub_title",
+          "settings": {
+            "subtitle": "India’s First"
+          }
+        },
+        "aa316a40-0fd3-4aee-9b8f-94f9ce188d6c": {
+          "type": "heading",
+          "settings": {
+            "title": "HIVE-POWERED",
+            "size_text": "h1"
+          }
+        },
+        "4ca26696-8c69-457b-b768-8f4ea309d003": {
+          "type": "paragraph",
+          "settings": {
+            "subtext": "Personal Skincare Brand"
+          }
+        }
+      },
+      "block_order": [
+        "image_dDrJja",
+        "449c4ba1-609f-49f7-9e5e-c85be12f11c2",
+        "aa316a40-0fd3-4aee-9b8f-94f9ce188d6c",
+        "4ca26696-8c69-457b-b768-8f4ea309d003"
+      ],
+      "settings": {
+        "animation": "fade-up",
+        "setwidth": "full",
+        "bgsection": "#ffffff",
+        "parrallax_enable": true,
+        "image": "shopify://shop_images/image.webp",
+        "height_section": "750",
+        "height_section_mobile": "450",
+        "align": "left",
+        "position_text": "mid-left",
+        "bg_box": "rgba(0,0,0,0)",
+        "opacity_bgbox": 1,
+        "title_color": "#000000",
+        "bg_overlay": "#000000",
+        "gradient_bg": "",
+        "opacity_bg_overlay": 0.1,
+        "paddingsection": "0px 0px 0px 0px",
+        "marginsection": "0px 0px 0px 0px"
+      }
+    },
+    "service_3y3PxP": {
+      "type": "service",
+      "blocks": {
+        "service_9WbnhL": {
+          "type": "service",
+          "settings": {
+            "bgblock": "#fffef8",
+            "title": "Propolis",
+            "description": "Potent Immune Support",
+            "icon": "",
+            "image_icon": "shopify://shop_images/Group_163865.png"
+          }
+        },
+        "service_9XWmwD": {
+          "type": "service",
+          "settings": {
+            "bgblock": "#fffef8",
+            "title": "Royal Jelly",
+            "description": "Cognitive Superfood",
+            "icon": "",
+            "image_icon": "shopify://shop_images/Group_163866.png"
+          }
+        },
+        "service_xq8Vxt": {
+          "type": "service",
+          "settings": {
+            "bgblock": "#fffef8",
+            "title": "Acacia Honey",
+            "description": "Energy Powerhouse",
+            "icon": "",
+            "image_icon": "shopify://shop_images/Group_163867.png"
+          }
+        },
+        "service_98Ywen": {
+          "type": "service",
+          "settings": {
+            "bgblock": "#fffef8",
+            "title": "Bee Wax",
+            "description": "Energy Powerhouse",
+            "icon": "",
+            "image_icon": "shopify://shop_images/Group_163868.png"
+          }
+        }
+      },
+      "block_order": [
+        "service_9WbnhL",
+        "service_9XWmwD",
+        "service_xq8Vxt",
+        "service_98Ywen"
+      ],
+      "settings": {
+        "animation": "",
+        "setwidth": "container-fluid",
+        "bgsection": "#fffef8",
+        "title_top": "Utilizing potent ingredients from the hive, we partner with leading physicians to create powerful formulations for everyday health.",
+        "title": "",
+        "des": "",
+        "align-heading": "center",
+        "rows": "1",
+        "show": 4,
+        "paddingbox": "0px 0px 0px 0px",
+        "iconcolor": "#222222",
+        "titlecolor": "#222222",
+        "subcolor": "#999999",
+        "color_border": "rgba(0,0,0,0)",
+        "size": 50,
+        "service_heading": "h5",
+        "layout": "style-2",
+        "enable_carousel": true,
+        "arrows": false,
+        "draggable": true,
+        "dots": true,
+        "infinite": true,
+        "paddingsection": "50px 0px 50px 0px",
+        "paddingmobile": "20px 0px 40px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    },
+    "166340581364695c71": {
+      "type": "product-list-swiper",
+      "settings": {
+        "animation": "fade-up",
+        "setwidth": "container-fluid",
+        "bgsection": "#fffef8",
+        "title_top": "",
+        "title": "Shield, Soothe, Shine!",
+        "des": "",
+        "align-heading": "center",
+        "collection": "skincare",
+        "limit": 4,
+        "perviewDesktop": 4,
+        "spaceBetween": 30,
+        "nowrap": true,
+        "arrows": false,
+        "scrollbar": false,
+        "paddingsection": "40px 0px 30px 0px",
+        "paddingmobile": "40px 0px 40px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    },
+    "main": {
+      "type": "list-collections-template",
+      "blocks": {
+        "54d3153c-e00a-438c-a1b9-f2c68e68fce1": {
+          "type": "collection",
+          "settings": {
+            "collection": "accessories"
+          }
+        }
+      },
+      "block_order": [
+        "54d3153c-e00a-438c-a1b9-f2c68e68fce1"
+      ],
+      "disabled": true,
+      "settings": {
+        "display_type": "all",
+        "layout": "grid",
+        "sort": "alphabetical"
+      }
+    },
+    "16634028377c76965e": {
+      "type": "line",
+      "disabled": true,
+      "settings": {
+        "animation": "fade",
+        "paddingsection": "0px 0px 0px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "bgsection": "#ffffff",
+        "setwidth": "container",
+        "bgborder": "#dddddd",
+        "wborder": "1px"
+      }
+    },
+    "rich_text_Q7mgJL": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "animation": "",
+        "setwidth": "container",
+        "bgsection": "#fffef8",
+        "title_top": "",
+        "title": "Our Story",
+        "text": "",
+        "align-heading": "center",
+        "paddingsection": "20px 0px 20px 0px",
+        "paddingmobile": "40px 0px 0px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    },
+    "image_content_wabr7j": {
+      "type": "image-content",
+      "blocks": {
+        "image_block_VrqFbi": {
+          "type": "image_block",
+          "settings": {
+            "image": "shopify://shop_images/vaibhavgghans_An_artistic_close-up_portrait_of_a_serene_indian__617645ce-d92f-493a-91d2-f50683cfc1e7.png"
+          }
+        },
+        "text_block_Ljd46R": {
+          "type": "text_block",
+          "settings": {
+            "width": "100%",
+            "bgtext": "#fffef8",
+            "title_color": "rgba(0,0,0,0)",
+            "subtitle": "",
+            "title": "Propolis in your skincare",
+            "size_text": "h3",
+            "text": "<div class=\"benefits\">\n    <div class=\"benefit-item\">\n      <span class=\"icon-img\"><img src=\"https://cdn.shopify.com/s/files/1/0752/3519/7243/files/Group_163873.svg?v=1732867560\"></span>\n      <div class=\"benefit-content\">\n        <div class=\"benefit-title\">Hydrates and Plumps for a Radiant Glow</div>\n        <p class=\"benefit-description\">Boost your skin’s hydration levels, leaving it visibly plump, dewy, and glowing.</p>\n      </div>\n    </div>\n    <div class=\"benefit-item\">\n      <span class=\"icon-img\"><img src=\"https://cdn.shopify.com/s/files/1/0752/3519/7243/files/Group_163873.svg?v=1732867560\"></span>\n      <div class=\"benefit-content\">\n        <div class=\"benefit-title\">Improves Skin Barrier to Protect and Nourish</div>\n        <p class=\"benefit-description\">Strengthen your skin’s natural barrier to lock in moisture and shield against damage.</p>\n      </div>\n    </div>\n    <div class=\"benefit-item\">\n      <span class=\"icon-img\"><img src=\"https://cdn.shopify.com/s/files/1/0752/3519/7243/files/Group_163873.svg?v=1732867560\"></span>\n      <div class=\"benefit-content\">\n        <div class=\"benefit-title\">Helps Reduce Redness due to Acne</div>\n        <p class=\"benefit-description\">Calm irritated skin and minimize redness caused by acne for a clearer complexion.</p>\n      </div>\n    </div>\n    <div class=\"benefit-item\">\n      <span class=\"icon-img\"><img src=\"https://cdn.shopify.com/s/files/1/0752/3519/7243/files/Group_163873.svg?v=1732867560\"></span>\n      <div class=\"benefit-content\">\n        <div class=\"benefit-title\">Reduces Fine Lines and Wrinkles</div>\n        <p class=\"benefit-description\">Smooth out fine lines and wrinkles, unveiling a youthful, refreshed look.</p>\n      </div>\n    </div>\n    <div class=\"benefit-item\">\n      <span class=\"icon-img\"><img src=\"https://cdn.shopify.com/s/files/1/0752/3519/7243/files/Group_163873.svg?v=1732867560\"></span>\n      <div class=\"benefit-content last-child\">\n        <div class=\"benefit-title\">Protects from UV-Induced Skin Damage</div>\n        <p class=\"benefit-description\">Guard your skin against harmful UV rays to prevent premature aging and damage.</p>\n      </div>\n    </div>\n</div>",
+            "answer_content": "",
+            "style_btn": "btn-underline btn-underline-white",
+            "button": "",
+            "link": "",
+            "enable_padding": true,
+            "align": "left"
+          }
+        }
+      },
+      "block_order": [
+        "image_block_VrqFbi",
+        "text_block_Ljd46R"
+      ],
+      "settings": {
+        "animation": "",
+        "setwidth": "container-fluid",
+        "bgsection": "#fffef8",
+        "rangebg": 0,
+        "bgbefore": "rgba(0,0,0,0)",
+        "bg_pos": "left",
+        "enable_padding": true,
+        "align_center": true,
+        "paddingsection": "50px 0px 50px 0px",
+        "paddingmobile": "40px 0px 20px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    },
+    "image_content_bLtjwT": {
+      "type": "image-content",
+      "blocks": {
+        "text_block_UQhpTP": {
+          "type": "text_block",
+          "settings": {
+            "width": "100%",
+            "bgtext": "#fffef8",
+            "title_color": "rgba(0,0,0,0)",
+            "subtitle": "",
+            "title": "The Birth of Bee Natural: From Nature's Hive to Your Skin",
+            "size_text": "h2",
+            "text": "In the golden glow of a sunlit morning, as dew-kissed flowers awoke to the gentle hum of bees, a vision began to take shape—one that would intertwine the delicate art of beekeeping with the nurturing world of skincare. This vision was not merely a dream but a heartfelt commitment to honour nature's most diligent workers: Bees.<br> \n<br>\nThe journey of Bee Natural began two years ago, rooted in a deep admiration for the incredible benefits that honey and its byproducts offer. For too long, these gifts from the hive were seen merely as sweeteners or, worse, discarded remnants of traditional honey extraction. But a spark ignited within us; what if we could harness the potent powers of Propolis, Royal Jelly, Beeswax, and Bee Venom? What if we could create skincare products that not only nourished the skin but also supported the very communities that cared for the bees?\n\n<br><br>Through painstaking research and countless trials, we dedicated ourselves to perfecting the process of extracting these potent ingredients while ensuring the bees were treated with the utmost respect. We travelled across India, meeting small-scale beekeepers whose passion and knowledge were palpable. They shared with us their wisdom, their stories, and their dreams of a sustainable future. We listened closely, recognizing the importance of their work—not just for their livelihoods, but for the ecosystem at large. \n<br><br>What makes Bee Natural unique is our unwavering commitment to homegrown, natural ingredients. Each component of our skincare range is sourced, grown, and processed locally in India, reinforcing our dedication to sustainability and ethical practices. Even our packaging is crafted with care right here in India, a testament to our belief in supporting local artisans and reducing our environmental footprint. We envisioned a skincare line that celebrated the richness of nature while fostering a circular economy where nothing went to waste. Bee Natural is more than a skincare brand; it’s a movement towards ethical beauty. Every tube of our Hydrating Body Lotion, every drop of our Barrier Repair Face Serum, and every ounce of our SPF50 Sunscreen are infused with the spirit of the Indian earth, bringing the goodness of the hive directly to the consumer.\n\n<br> <br>Today, Bee Natural stands proudly as India’s first hive-powered skincare brand, a symbol of the extraordinary bond between humans and bees. It invites everyone to join in this celebration of nature, to cherish the power of the hive, and to contribute to the well-being of the communities that nurture it. You as a customer are not just using skincare; you are also partaking in a movement that honours the earth, uplifts beekeepers, and protects the bees that make it all possible. It reminds us that beauty can indeed be ethical, and through our collective efforts, we can create a future that is as bright as the honey in our jars.",
+            "answer_content": "",
+            "style_btn": "btn-underline btn-underline-white",
+            "button": "",
+            "link": "",
+            "enable_padding": true,
+            "align": "left"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_UQhpTP"
+      ],
+      "settings": {
+        "animation": "",
+        "setwidth": "container-fluid",
+        "bgsection": "#fffef8",
+        "rangebg": 0,
+        "bgbefore": "rgba(0,0,0,0)",
+        "bg_pos": "left",
+        "enable_padding": true,
+        "align_center": true,
+        "paddingsection": "50px 0px 100px 0px",
+        "paddingmobile": "40px 0px 40px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    }
+  },
+  "order": [
+    "image_content_2_NngXAa",
+    "166340498714830ffb",
+    "service_3y3PxP",
+    "166340581364695c71",
+    "main",
+    "16634028377c76965e",
+    "rich_text_Q7mgJL",
+    "image_content_wabr7j",
+    "image_content_bLtjwT"
+  ]
+}

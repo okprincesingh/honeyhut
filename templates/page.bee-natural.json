@@ -1,0 +1,278 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "parallax_banner_EWWGY8": {
+      "type": "parallax-banner",
+      "blocks": {
+        "image_PNkzYk": {
+          "type": "image",
+          "settings": {
+            "img-in-hero": 200,
+            "image": "shopify://shop_images/Frame_303.png",
+            "image_link": ""
+          }
+        },
+        "sub_title_Cw4Ati": {
+          "type": "sub_title",
+          "settings": {
+            "subtitle": "India’s First"
+          }
+        },
+        "heading_Pf3Vwi": {
+          "type": "heading",
+          "settings": {
+            "title": "HIVE-POWERED",
+            "size_text": "h2"
+          }
+        },
+        "paragraph_DWwGdY": {
+          "type": "paragraph",
+          "settings": {
+            "subtext": "Personal Skincare Brand"
+          }
+        }
+      },
+      "block_order": [
+        "image_PNkzYk",
+        "sub_title_Cw4Ati",
+        "heading_Pf3Vwi",
+        "paragraph_DWwGdY"
+      ],
+      "settings": {
+        "animation": "fade-up",
+        "setwidth": "full",
+        "bgsection": "#ffffff",
+        "parrallax_enable": true,
+        "image": "shopify://shop_images/image.webp",
+        "height_section": "750",
+        "height_section_mobile": "450",
+        "align": "center",
+        "position_text": "mid-left",
+        "bg_box": "rgba(0,0,0,0)",
+        "opacity_bgbox": 1,
+        "title_color": "transparent",
+        "bg_overlay": "#000",
+        "gradient_bg": "",
+        "opacity_bg_overlay": 0.1,
+        "paddingsection": "0px 0px 0px 0px",
+        "marginsection": "0px 0px 0px 0px"
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "settings": {}
+    },
+    "service_zn9keM": {
+      "type": "service",
+      "blocks": {
+        "service_VFGKB6": {
+          "type": "service",
+          "settings": {
+            "bgblock": "#ffffff",
+            "title": "Propolis",
+            "description": "Potent Immune Support",
+            "icon": "",
+            "image_icon": "shopify://shop_images/Group_163865.png"
+          }
+        },
+        "service_xtrUVn": {
+          "type": "service",
+          "settings": {
+            "bgblock": "#ffffff",
+            "title": "Royal Jelly",
+            "description": "Cognitive Superfood",
+            "icon": "",
+            "image_icon": "shopify://shop_images/Group_163866.png"
+          }
+        },
+        "service_76ECkb": {
+          "type": "service",
+          "settings": {
+            "bgblock": "#ffffff",
+            "title": "Acacia Honey",
+            "description": "Energy Powerhouse",
+            "icon": "",
+            "image_icon": "shopify://shop_images/Group_163867.png"
+          }
+        },
+        "service_eqaCM6": {
+          "type": "service",
+          "settings": {
+            "bgblock": "#ffffff",
+            "title": "Bee Wax",
+            "description": "Energy Powerhouse",
+            "icon": "",
+            "image_icon": "shopify://shop_images/Group_163868.png"
+          }
+        }
+      },
+      "block_order": [
+        "service_VFGKB6",
+        "service_xtrUVn",
+        "service_76ECkb",
+        "service_eqaCM6"
+      ],
+      "settings": {
+        "animation": "",
+        "setwidth": "container-fluid",
+        "bgsection": "#fffef8",
+        "title_top": "",
+        "title": "",
+        "des": "Utilizing potent ingredients from the hive, we partner with leading physicians to create powerful formulations for everyday health.",
+        "align-heading": "center",
+        "rows": "1",
+        "show": 4,
+        "paddingbox": "0px 0px 0px 0px",
+        "iconcolor": "#222222",
+        "titlecolor": "#222222",
+        "subcolor": "#999999",
+        "color_border": "transparent",
+        "size": 50,
+        "service_heading": "h5",
+        "layout": "style-2",
+        "enable_carousel": true,
+        "arrows": false,
+        "draggable": true,
+        "dots": true,
+        "infinite": true,
+        "paddingsection": "80px 0px 80px 0px",
+        "paddingmobile": "40px 0px 40px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    },
+    "product_list_swiper_irAdCA": {
+      "type": "product-list-swiper",
+      "settings": {
+        "animation": "",
+        "setwidth": "container",
+        "bgsection": "#fffef8",
+        "title_top": "",
+        "title": "Shield, Soothe, Shine!",
+        "des": "",
+        "align-heading": "center",
+        "collection": "",
+        "limit": 3,
+        "perviewDesktop": 3,
+        "spaceBetween": 30,
+        "nowrap": true,
+        "arrows": false,
+        "scrollbar": false,
+        "paddingsection": "60px 0px 30px 0px",
+        "paddingmobile": "40px 0px 40px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    },
+    "image_content_aDiFzc": {
+      "type": "image-content",
+      "blocks": {
+        "image_block_4yfmae": {
+          "type": "image_block",
+          "settings": {
+            "image": "shopify://shop_images/vaibhavgghans_An_artistic_close-up_portrait_of_a_serene_indian__617645ce-d92f-493a-91d2-f50683cfc1e7.png"
+          }
+        },
+        "text_block_FfAMJM": {
+          "type": "text_block",
+          "settings": {
+            "width": "100%",
+            "bgtext": "rgba(0,0,0,0)",
+            "title_color": "rgba(0,0,0,0)",
+            "subtitle": "",
+            "title": "Propolis in your skincare",
+            "size_text": "h2",
+            "text": "<p>Pair large text with an image to give focus to your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "answer_content": "",
+            "style_btn": "btn-underline btn-underline-white",
+            "button": "discover now",
+            "link": "",
+            "enable_padding": true,
+            "align": "left"
+          }
+        }
+      },
+      "block_order": [
+        "image_block_4yfmae",
+        "text_block_FfAMJM"
+      ],
+      "settings": {
+        "animation": "",
+        "setwidth": "container",
+        "bgsection": "#fffef8",
+        "rangebg": 0,
+        "bgbefore": "transparent",
+        "bg_pos": "left",
+        "enable_padding": true,
+        "align_center": true,
+        "paddingsection": "40px 0px 60px 0px",
+        "paddingmobile": "40px 0px 40px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    },
+    "image_content_Jt7Q48": {
+      "type": "image-content",
+      "blocks": {
+        "text_block_ariLgi": {
+          "type": "text_block",
+          "settings": {
+            "width": "100%",
+            "bgtext": "#fffef8",
+            "title_color": "rgba(0,0,0,0)",
+            "subtitle": "",
+            "title": "Hive Powered Skincare",
+            "size_text": "h2",
+            "text": "",
+            "answer_content": "<p>India’s first hive-powered personal skincare brand, Bee Natural by Honey Hut is here to amp up your beauty regime with the benefits of products from the hive. From propolis to royal jelly to beeswax to the elusive bee venom, every element from the hive does wonders for your skin. As a humectant, as a moisturiser and a shield for your skin, the benefits are innumerable. Creating science-backed and clean formulations with skin-friendly ingredients, Bee Natural will become your go-to brand for every skin concern and to retain that youthful glow.</p>",
+            "style_btn": "btn-underline btn-underline-white",
+            "button": "discover now",
+            "link": "",
+            "enable_padding": true,
+            "align": "left"
+          }
+        },
+        "image_block_FLx6Rw": {
+          "type": "image_block",
+          "settings": {
+            "image": "shopify://shop_images/Frame_383_213bcba3-7f89-468b-b390-f4c045afc576.png"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_ariLgi",
+        "image_block_FLx6Rw"
+      ],
+      "settings": {
+        "animation": "",
+        "setwidth": "container",
+        "bgsection": "#fffef8",
+        "rangebg": 0,
+        "bgbefore": "transparent",
+        "bg_pos": "left",
+        "enable_padding": true,
+        "align_center": true,
+        "paddingsection": "60px 0px 100px 0px",
+        "paddingmobile": "40px 0px 40px 0px",
+        "marginsection": "0px 0px 0px 0px",
+        "marginmobile": "0px 0px 0px 0px"
+      }
+    }
+  },
+  "order": [
+    "parallax_banner_EWWGY8",
+    "main",
+    "service_zn9keM",
+    "product_list_swiper_irAdCA",
+    "image_content_aDiFzc",
+    "image_content_Jt7Q48"
+  ]
+}

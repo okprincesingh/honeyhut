@@ -1,0 +1,258 @@
+<!doctype html>
+<html class="no-js " lang="{{ shop.locale }}">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="{{ settings.color_header_bg }}">
+    <link rel="preconnect" href="//cdn.shopify.com" crossorigin>
+    <link rel="dns-prefetch" href="//cdn.shopify.com">
+    <link rel="preconnect" href="//fonts.shopify.com" crossorigin>
+    <link rel="dns-prefetch" href="//fonts.shopify.com">
+    <link rel="canonical" href="{{ canonical_url }}">
+    <link rel="preconnect" href="https://fonts.shopifycdn.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+{% if request.page_type == 'product' %}
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet"></noscript>
+{% else %}
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+{% endif %}
+
+ <meta name="google-site-verification" content="sIUaQYh2x7MZ-M_yc9u1qTChDjsgEU1BxWm8KlW-i_4" />
+    {%- if settings.favicon != blank -%}
+      <link rel="shortcut icon" href="{{ settings.favicon | image_url: width: 32, height: 32 }}" type="image/png">
+    {%- endif -%}
+{% if current_tags %}
+  <meta name="robots" content="noindex, follow">
+{% endif %}
+{% if request.path == '/collections/vendors' and request.params.q == 'honey-hut' %}
+  <meta name="robots" content="noindex, nofollow">
+{% endif %}
+
+{% if canonical_url contains '/collections/vendors?q=honey-hut' %}
+  <meta name="robots" content="noindex, nofollow">
+{% endif %}
+
+   <title>
+  {{ page_title }}
+  {% if current_tags %}
+    {% assign meta_tags = current_tags | join: ', ' %}
+    &ndash;
+    {{ 'general.meta.tags' | t: tags: meta_tags }}
+  {% endif %}
+  {% if current_page != 1 %}
+    &ndash;
+    {{ 'general.meta.page' | t: page: current_page }}
+  {% endif %}
+  – Honey Hut
+</title>
+
+   
+  {% if request.page_type == 'list-collections' %}
+  <meta name="description" content="Explore Honey Hut’s hive-powered collections: honey, bee pollen, teas, skincare, merch & gift bundles crafted with care. Shop hive-to-home goodness today!" />
+{% elsif page_description %}
+  <meta name="description" content="{{ page_description | escape }}">
+  <meta property="og:description" content="{{ page_description | escape }}">
+{% else %}
+  <meta name="description" content="{{ settings.meta_description | escape }}">
+  <meta property="og:description" content="{{ settings.meta_description | escape }}">
+{% endif %}
+
+
+    {%- render 'social-meta-tags' -%}
+    {%- render 'header-css' -%}
+      <script src="{{ 'global.js' | asset_url }}" defer="defer"></script>
+    {{ content_for_header }}
+  {% capture boostersnippet %}{% include "booster-apps-common" %}{% endcapture %}{% unless boostersnippet contains "Liquid error" %}{{ boostersnippet }}{% endunless %}
+<!-- Google tag (gtag.js) --> <script async src="https://www.googletagmanager.com/gtag/js?id=G-8ECVXKPYGQ"></script> <script defer="defer"> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-8ECVXKPYGQ'); </script>
+ <!-- Google Tag Manager -->
+<script defer="defer">(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-WSGNVS3P');</script>
+<!-- End Google Tag Manager -->
+{{ 'diwali.css' | asset_url | stylesheet_tag }}
+  </head>
+  <body class="template-{{ template | replace: '.', ' ' | truncatewords: 1, '' | handle }} {% if template %}{{ template | replace: 'templates/', '' | replace: '.liquid', '' | replace: '.', '' }}{% endif %} body-theme {% if settings.productpage == 'product-2' or settings.productpage == 'product-6' or settings.productpage == 'product-7' %} product-hide-breadcrumb {% endif %} {% if collection %}collection-{{ collection.handle }}{% endif %}">
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WSGNVS3P"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+  {%- render 'loading' -%}
+    {%- section 'announcement-bar-slide' -%}
+    {%- section 'header' -%}
+    {%- section 'store-messages' -%}
+    <div class="page-container page-element is-moved-by-drawer">
+      {%- render 'breadcrumb' -%}
+      <main class="main-content" id="MainContent" role="main">
+        {%- if settings.enable_animationscroll -%}
+          <div id="js-scroll">
+          {% endif %}
+          {%- if settings.enable_animationscroll -%}
+            <div data-scroll-section>
+            {% endif %}
+            {%- render 'slideshow' -%}
+            {%- if settings.enable_animationscroll -%}
+            </div>
+          {% endif %}
+          {{ content_for_layout }}
+          {%- if settings.enable_animationscroll -%}
+          </div>
+        {% endif %}
+      </main>
+
+     {%- liquid
+      section 'banner-footer'
+      section 'newsletter-footer'
+      section 'footer'
+      if template == 'index' or request.design_mode
+      section 'pnewsletter'
+      endif
+      section 'product-suggest'
+      section 'custom-color'
+     -%}
+    </div>
+    {%- liquid
+      render 'back-to-top' 
+      render 'menu-mobile' 
+      render 'bottom-contents' 
+      render 'quickview' 
+      render 'popup-compare' 
+      render 'header-js' 
+    -%}
+   
+
+{% render 'custom-global-ui' %}
+
+
+{% if request.page_type == 'index' %}
+<style>
+/* =========================================
+   CUSTOM HEADER - HIDE AT TOP / SHOW ON SCROLL
+   Desktop + Mobile
+   ========================================= */
+
+/* Smooth visibility only.
+   Do NOT use transform because the theme header
+   contains search/cart drawer elements. */
+.site-header {
+  transition:
+    opacity 0.25s ease,
+    visibility 0.25s ease;
+}
+
+/* Header hidden when page is at the top */
+.site-header.custom-header-hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+/* Header visible after scrolling */
+.site-header.custom-header-visible {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+</style>
+
+<script>
+(function () {
+
+  function initCustomHeader() {
+
+    var header = document.querySelector('.site-header');
+
+    if (!header) {
+      return;
+    }
+
+    function updateHeader() {
+
+      if (window.scrollY <= 10) {
+
+        /* At top - hide header */
+        header.classList.add('custom-header-hidden');
+        header.classList.remove('custom-header-visible');
+
+      } else {
+
+        /* Scrolling - show header */
+        header.classList.remove('custom-header-hidden');
+        header.classList.add('custom-header-visible');
+
+      }
+
+    }
+
+    /* Initial state */
+    updateHeader();
+
+    /* Update on scroll */
+    window.addEventListener('scroll', updateHeader, {
+      passive: true
+    });
+
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initCustomHeader);
+  } else {
+    initCustomHeader();
+  }
+
+})();
+</script>
+{% else %}
+<style>
+/* Keep the header in the page flow and pinned while scrolling at every width. */
+body #shopify-section-header {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 999;
+}
+
+body #shopify-section-header .site-header,
+body #shopify-section-header .site-header.active {
+  position: relative !important;
+  top: 0 !important;
+  left: auto !important;
+  right: auto !important;
+  width: 100% !important;
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+/* The legacy mobile hide rule must not move headers on inner pages. */
+@media screen and (max-width: 767px) {
+  body:not(.template-product) #shopify-section-header .site-header {
+    transform: none !important;
+  }
+}
+</style>
+{% endif %}
+<script>
+document.addEventListener("click", function(e){
+
+  var btn = e.target.closest(".redirect-product");
+
+  if(btn){
+
+    var card = btn.closest(".product-card");
+    var link = card.querySelector(".product-card__name");
+
+    if(link){
+      window.location.href = link.href;
+    }
+
+  }
+
+});
+</script>
+
+
+</body>
+</html>
