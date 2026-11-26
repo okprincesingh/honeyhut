@@ -3933,7 +3933,9 @@ theme.passwordModalInit = function() {
 
 // CSS var ponyfill
 theme.cssVar = (function() {
-  cssVars();
+  if (!(window.CSS && window.CSS.supports && window.CSS.supports('(--a: 0)'))) {
+    cssVars();
+  }
 })()
 
 // Ajax search https://gist.github.com/awojtczyk/53d74c8af5f893841f33979b0cdcd6fe
@@ -5859,13 +5861,14 @@ theme.backToTop = (function(){
     var height = $(document).height() - $(window).height();
     var progress = pathLength - (scroll * pathLength / height);
     progressPath.style.strokeDashoffset = progress;
+    return scroll;
   }
   updateProgress();
-  $(window).scroll(updateProgress); 
   var offset = 50;
   var duration = 550;
   jQuery(window).on('scroll', function() {
-    if (jQuery(this).scrollTop() > offset) {
+    var scroll = updateProgress();
+    if (scroll > offset) {
       jQuery('.progress-wrap').addClass('active-progress');
     } else {
       jQuery('.progress-wrap').removeClass('active-progress');
