@@ -81,7 +81,11 @@ data-bgset="{% render 'bgset', image: section.settings.image_bg %}" loading="laz
             <div class="buy-now-product-slider">
               <div class="buy-now-product-image">
                 {% if block.settings.avatar %}
-                <img src="{{ block.settings.avatar | img_url: 'master' }}" alt="{{ block.settings.title }}">
+                {{ block.settings.avatar | image_url: width: 1600 | image_tag:
+                    widths: '360, 540, 720, 960, 1200, 1600',
+                    sizes: '(max-width: 767px) 82vw, 35vw',
+                    width: block.settings.avatar.width, height: block.settings.avatar.height,
+                    loading: 'lazy', alt: block.settings.title }}
 
                 {% endif %}
               </div>
@@ -100,7 +104,7 @@ data-bgset="{% render 'bgset', image: section.settings.image_bg %}" loading="laz
                     {% if block.settings.button_label and block.settings.button_link %}
                     <a href="{{ block.settings.button_link }}" class="button button--primary custom-btn-new btn-theme">
                       <span class="button-text"> {{ block.settings.button_label }}</span>
-                      <span class="button-icon"><img src="https://cdn.shopify.com/s/files/1/0752/3519/7243/files/chevron-left.png?v=1726653924"></span>
+                      <span class="button-icon"><img src="https://cdn.shopify.com/s/files/1/0752/3519/7243/files/chevron-left.png?v=1726653924" width="24" height="24" alt="" loading="lazy"></span>
                   </a>
                   {% endif %}
                  </div>

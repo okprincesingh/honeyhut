@@ -35,7 +35,7 @@
       }
     }
 </style>
-<div class="customstyle{{ section.id }} banner-singer position-relative" {% if section.settings.bg_section != blank %} style="background: url({{  section.settings.bg_section | img_url:'master' }}) center center no-repeat;background-size:cover;" {%endif %}>
+<div class="customstyle{{ section.id }} banner-singer position-relative" {% if section.settings.bg_section != blank %} style="background: url({{ section.settings.bg_section | image_url: width: 1920 }}) center center no-repeat;background-image: image-set(url({{ section.settings.bg_section | image_url: width: 1920 }}) 1x, url({{ section.settings.bg_section | image_url: width: 3840 }}) 2x);background-size:cover;" {%endif %}>
     {%- include 'style-section' -%}
     <div class="{{ section.settings.setwidth }}">
         <div class="banner-singer-text d-flex  {%- if section.settings.item_align == 'top' -%}{{ 'justify-content-start' | prepend: ' ' }}{%- elsif section.settings.item_align == 'center' -%}{{ 'justify-content-center' | prepend: ' ' }}{%- elsif section.settings.item_align == 'bottom' -%}{{ 'justify-content-end' | prepend: ' ' }}{%- endif -%}

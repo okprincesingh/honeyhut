@@ -634,6 +634,13 @@ html:not(.no-js) .slideshow.slick-initialized .slideshow__slide{
     bottom: unset;
   }
 }
+/* Reveal the first desktop image before Slick, without changing slide transitions. */
+@media (min-width: 992px) {
+  #Slideshow-{{ section.id }}:not(.slick-initialized) > .slideshow__slide:first-child .slideshow__image {
+    opacity: 1;
+    transition: none;
+  }
+}
 </style>
 <!-- slideshow-1.liquid -->
 {%- liquid
@@ -717,6 +724,8 @@ html:not(.no-js) .slideshow.slick-initialized .slideshow__slide{
                   {% if block.settings.image %}
                     <a href="{{ block.settings.slider_link }}">
                       <div class="d-lg-block d-none slideshow__image box ratio-container">
+                        <picture>
+                          <source media="(max-width: 991px)" srcset="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22/%3E">
                         <img
                           src="{{ block.settings.image | image_url: width: 1600 }}"
                           srcset="{{ block.settings.image | image_url: width: 750 }} 750w, {{ block.settings.image | image_url: width: 1200 }} 1200w, {{ block.settings.image | image_url: width: 1600 }} 1600w"
@@ -727,6 +736,7 @@ html:not(.no-js) .slideshow.slick-initialized .slideshow__slide{
                           width="{{ block.settings.image.width }}"
                           height="{{ block.settings.image.height }}"
                         >
+                        </picture>
                       </div>
                     </a>
 
@@ -734,6 +744,8 @@ html:not(.no-js) .slideshow.slick-initialized .slideshow__slide{
                       {% assign image_mb = block.settings.image_mobile %}
                       <a href="{{ block.settings.slider_link }}" class="d-lg-none">
                         <div class="img_mobile">
+                          <picture>
+                            <source media="(min-width: 992px)" srcset="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22/%3E">
                           <img
                             src="{{ image_mb | image_url: width: 480 }}"
                             srcset="{{ image_mb | image_url: width: 360 }} 360w, {{ image_mb | image_url: width: 480 }} 480w, {{ image_mb | image_url: width: 640 }} 640w"
@@ -744,6 +756,7 @@ html:not(.no-js) .slideshow.slick-initialized .slideshow__slide{
                             width="{{ image_mb.width }}"
                             height="{{ image_mb.height }}"
                           >
+                          </picture>
                         </div>
                       </a>
                     {% endif %}
@@ -781,13 +794,23 @@ html:not(.no-js) .slideshow.slick-initialized .slideshow__slide{
       var slider = document.getElementById('Slideshow-{{ section.id }}');
       if (!slider || slider.dataset.requestedAutorotate !== 'true') return;
 
+      var rotationRequested = false;
       var startRotation = function () {
-        if (!window.jQuery || !jQuery.fn.slick || !jQuery(slider).hasClass('slick-initialized')) {
-          window.setTimeout(startRotation, 100);
-          return;
+        if (rotationRequested || !slider.isConnected || !window.jQuery || !jQuery.fn.slick) return;
+        rotationRequested = true;
+        var play = function () {
+          if (!slider.isConnected || !jQuery(slider).hasClass('slick-initialized')) return;
+          jQuery(slider).slick('slickSetOption', 'autoplay', true, true);
+          jQuery(slider).slick('slickPlay');
+        };
+        if (jQuery(slider).hasClass('slick-initialized')) {
+          play();
+        } else {
+          jQuery(slider).one('init.honeyhutAutoplay', function () {
+            // Slick assigns its instance after the synchronous init event returns.
+            window.setTimeout(play, 0);
+          });
         }
-        jQuery(slider).slick('slickSetOption', 'autoplay', true, true);
-        jQuery(slider).slick('slickPlay');
       };
 
       ['pointerdown', 'keydown', 'touchstart', 'scroll'].forEach(function (eventName) {

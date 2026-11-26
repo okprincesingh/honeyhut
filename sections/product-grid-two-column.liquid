@@ -83,7 +83,11 @@ data-bgset="{% render 'bgset', image: section.settings.image_bg %}" loading="laz
             <div class="product-grid-two-column">
               <div class="product-image">
                 {% if block.settings.avatar %}
-                <img src="{{ block.settings.avatar | img_url: 'master' }}" alt="{{ block.settings.title }}">
+                {{ block.settings.avatar | image_url: width: 1600 | image_tag:
+                    widths: '360, 540, 720, 960, 1200, 1600',
+                    sizes: '(max-width: 767px) 100vw, 31vw',
+                    width: block.settings.avatar.width, height: block.settings.avatar.height,
+                    loading: 'lazy', alt: block.settings.title }}
                 {% endif %}
               </div>
                <div class="product-grid-detail">
@@ -98,20 +102,32 @@ data-bgset="{% render 'bgset', image: section.settings.image_bg %}" loading="laz
                 <p class="para-text">{{ block.settings.quote }}</p>
                 
                 {% if block.settings.badge_images %}
-                  <img src="{{ block.settings.badge_images | img_url: 'master' }}" alt="Badge Image" class="right-badge-images">
+                  {% assign badge_sizes = block.settings.badge_images.width | append: 'px' %}
+                  {{ block.settings.badge_images | image_url: width: 960 | image_tag:
+                    widths: '180, 360, 540, 720, 960',
+                    sizes: badge_sizes,
+                    width: block.settings.badge_images.width, height: block.settings.badge_images.height,
+                    class: 'right-badge-images',
+                    loading: 'lazy', alt: 'Badge Image' }}
                 {% endif %}
                 
                 {% if block.settings.button_label and block.settings.button_link %}
                   <a href="{{ block.settings.button_link }}" class="button button--primary custom-btn-new btn-theme">
                     <span class="button-text"> {{ block.settings.button_label }}</span>
-                    <span class="button-icon"><img src="https://cdn.shopify.com/s/files/1/0752/3519/7243/files/chevron-left.png?v=1726653924"></span>
+                    <span class="button-icon"><img src="https://cdn.shopify.com/s/files/1/0752/3519/7243/files/chevron-left.png?v=1726653924" width="24" height="24" alt="" loading="lazy"></span>
                 </a>
                 {% endif %}
                  
               </div>
             </div>
            {% if block.settings.badge_images1 %}
-              <img src="{{ block.settings.badge_images1 | img_url: 'master' }}" alt="Badge Image" class="mobile-badge">
+              {% assign mobile_badge_sizes = '(max-width: 767px) min(100vw, ' | append: block.settings.badge_images1.width | append: 'px), ' | append: block.settings.badge_images1.width | append: 'px' %}
+               {{ block.settings.badge_images1 | image_url: width: 960 | image_tag:
+                    widths: '180, 360, 540, 720, 960',
+                    sizes: mobile_badge_sizes,
+                    width: block.settings.badge_images1.width, height: block.settings.badge_images1.height,
+                    class: 'mobile-badge',
+                    loading: 'lazy', alt: 'Badge Image' }}
             {% endif %}
         </div>
         {%- endfor -%}
